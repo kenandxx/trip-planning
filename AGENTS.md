@@ -57,6 +57,12 @@ This is an index, not a copy: the detail lives in the sources named in each line
 - Do not overwrite the root `index.html` without explicit owner approval.
 - Preserve the existing UI unless the owner requests a redesign.
 - Follow the domain Skill for trip research, factual citations, navigation safety, timetable buffers, mobile UI, WeChat assets, and co-pilot behavior.
+- **Standard navigation layout (owner's baseline for all HTML UI; source: LifeOS `03-Domains/ui-and-product-taste.md`)** — applies to new pages and to any redesign the owner requests (existing UI is still preserved unless a redesign is requested):
+  - A fixed **bottom status bar (dock)** with the 4–5 most-used entries, each showing live status (progress ring, score, badge, done highlight); the rightmost can be "More".
+  - A **round floating button at the bottom-left (left-thumb, one-handed)**, sitting just above the bar; tapping it pops up a menu of **all pages** (with live status). Close with ✕, outside tap, or Esc. Only one of the two menus is open at a time.
+  - Use **both together**, never just one. Hide both on timer/focus screens to prevent mis-taps.
+  - Generate the nav from one config, not hand-written per page; buttons ≥ 44px; respect `safe-area-inset-bottom`; no horizontal scroll at 390px width.
+  - Reference implementation: `kenandxx/Genki-Fitness-Plan` → `assets/app.js` `buildNav()` and `assets/style.css`.
 - Follow the existing tool-agnostic project conventions. Do not introduce a vendor-specific dependency as a required runtime component.
 
 ## 6. Git and release workflow
