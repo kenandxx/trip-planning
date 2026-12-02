@@ -2,7 +2,7 @@
 # 🛡️ 个人偏好与工程准则（`trip-planning` 公开安全版）
 
 - **隐私安全级别**：`PUBLIC-SAFE`（本仓库为公开仓库，**绝不写入任何私人日记原文或私密标签内容**）
-- **当前生活阶段**：2026秋冬 · 高效生活自动化与个人定制工具链构建期 ｜ **内容指纹**：`5832c91eae6df4d7`
+- **当前生活阶段**：2026秋冬 · 高效生活自动化与个人定制工具链构建期 ｜ **内容指纹**：`7e9241723d857acc`
 
 > **🤖 AI Agent 必读工作流（最小权限原则）**：
 > 1. 本文件及 `.context/context.json` 只包含经筛选的 `PUBLIC-SAFE` 领域 Playbooks，不包含日记原文。
@@ -31,7 +31,7 @@
   - **推荐必附「时机理由」（全局规则）**：任何推荐（景点、店铺、路线、方案）都要写清楚**为什么是这个季节、这天的天气、这个日子（星期/活动/拥堵/休息日）**，并列出 2–3 个落选备选及落选原因，附信息来源和查询日期。
   - 日常主力随身设备为 **iPhone**（移动场景高频单手操作、口袋盲操、强提醒刚需），桌面主力为 **Mac**。
 
-### 多 AI 接手与 LifeOS 上下文读取准则（更新于 `2026-11-30`）
+### 多 AI 接手与 LifeOS 上下文读取准则（更新于 `2026-12-02`）
 
 - **🧱 开发大原则：只用所有 AI 都打得开的通用 HTML（所有者铁律，2026-11-29）**：
   1. 项目成品必须是**纯 HTML / CSS / JavaScript 静态文件**，放在仓库里，用浏览器直接打开就能跑。任何一个 AI（Claude / ChatGPT·Codex / Gemini / Cursor / Copilot …）接手，都能读、改、跑，不需要装任何东西。
@@ -73,6 +73,8 @@
   1. **按长板派工**：Gemini Pro 负责全仓通读、3 选项拆解与精准施工单；Claude Code Pro 拿施工单定点攻关核心 JS 状态机与测试（15 轮内收口）；ChatGPT 非付费版负责单文件 HTML/CSS/SVG 打样与合并前 `git diff` 异构 Code Review；Muse 非付费版负责公开网页情报检索与 JSON 素材清洗。
   2. **分支身份前缀**：任务分支统一采用 `gemini/*`、`claude/*`、`chatgpt/*`、`muse/*`，主干 `main` 统一由所有者 Squash Merge。
   3. **免费工具零信任红线**：ChatGPT 非付费版与 Muse 非付费版按公开不可信环境对待，严禁粘贴 `#secret` / `#private` / `MASTER_CONTEXT.md` / 真实个人财务数据或 Token。
+  4. **省 Token 施工 4 铁律**：① 施工单优先用**函数名 + 读写分离清单**定位，不把易漂移的行号作唯一锚点；② 已知边界与测试暗坑写入仓内 `docs/AI_BRIEF.md`（公开仓 `docs/INTEL_SOURCES.md`，≤60 行）；③ 验收脚本固化进 `scripts/test-ui.mjs`（用 `createRequire` 兼容全局 Playwright，默认静默仅输出 `FAIL` 与单行汇总，禁塞长串 `node -e`）；④ 同构机械替换 >15 处优先用一次性脚本批处理再核对 `git diff`。
+  5. **⚡ Token 浪费监测探针与 `#token-opt` 自进化闭环**：每次提交 PR 必附 ≤3 行探针结论——顺畅（绕路 `<2 轮`）只写 `⚡ Token 探针：0 摩擦`；若因 `BLIND_READ` / `TOOL_TRAP` / `SPEC_GAP` / `MASS_EDIT` / `MISSING_SCRIPT` 白绕 `≥2 轮`，**同一 PR 顺手补 1～2 行进本仓简报/脚本**，并运行 `./scripts/sync-life-context.sh push-insight "[症状] → [根因] → [防坑规则]" "#token-opt"`（无写权限则在 PR 贴出该单行命令）回流 LifeOS，由每日提炼器自动升格扇出至全矩阵。
 
 ### 晚间探店方案准则（更新于 `2026-11-28`）
 
