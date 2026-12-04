@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
   "hub_source": "kenandxx/ob-life-hub",
-  "content_hash": "60336d15e134a099",
+  "content_hash": "4638d0de947e4c24",
   "mode": "public-safe-shielded",
   "project": "trip-planning",
   "repo": "kenandxx/trip-planning",
@@ -77,9 +77,9 @@
         "ui",
         "dev"
       ],
-      "updated": "2026-11-30",
+      "updated": "2026-12-04",
       "source": "03-Domains/ui-and-product-taste.md",
-      "body": "- **清爽 3 步分区卡片 UI（渐进式披露）**：\n  - 核心操作区拆分为边界分明、一眼看懂的 **3 步闭环卡片**（如 `① 定目标 → ② 现地打卡/输入 → ③ 看结论与方案`），顶部配可折叠「3 步上手提示」。\n  - 低频高级设置、模拟演练与调试开关一律收进**底部可折叠工具箱抽屉**，拒绝首屏按钮堆砌杂乱。\n- **标准导航布局（今后所有 HTML 项目的默认基础）**：\n  - **底部横条（状态栏式 Dock）**：固定在屏幕底部，放 4–5 个最常用入口；每个入口带实时状态（进度圆环、分数、红点、完成高亮），一眼看到今天的进度。最右可放「更多」入口弹出其余页面。\n  - **左下角圆形浮动按钮（左手单手操作）**：放在底部横条上方的左侧，点一下就从左下方弹出**全部页面**的菜单卡片（同样带实时状态），再点 ✕ / 点外侧 / Esc 关闭。两个菜单同时只开一个。\n  - 两者**并用**：横条负责「看状态 + 常用跳转」，圆形按钮负责「左手够得到的全站菜单」。计时/专注等需要防误触的画面，横条和圆形按钮一起收起。\n  - 导航由一处配置（如 `data.js` 的 `nav`）统一生成，不在各个 HTML 里手写；按钮高度 ≥ 44px，适配 `safe-area-inset-bottom`。参考实现：`Genki-Fitness-Plan` 的 `assets/app.js` `buildNav()`。\n  - **圆形按钮外观（2026-11-29 定稿，以此为准）**：不用 ☰ 三本线文字。底色用项目品牌色渐变（如 rose `#d92d52` → orange `#f97316`）＋ 约 2.5px 白边 ＋ 带品牌色的柔和投影，直径约 54px；图标用 SVG「四格方块启动器」；展开时底色变深、图标旋转变 ✕，菜单卡片从左下角弹出；横条有未读/待办状态时，按钮右上角显示小黄点；`prefers-reduced-motion` 时关闭动画。参考实现：`happy-magazine-center` 的 `src/app.js` `buildNav()` 与 `styles/main.css` `.nav-fab`。\n- **移动端严苛品控（iPhone 390×844 基准）**：\n  - 全页面（含展开态弹窗、折叠面板、长表格）严禁任何横向滚动溢出（`scrollWidth <= innerWidth`）。\n  - 支持深色/浅色高对比度阅读，微信内打开顺畅，分享配备防缓存版本号的 `og-cover.png` 与高清一图流海报。\n- **零后端高可靠静态架构偏好**：\n  - 优先采用 **纯静态 HTML/CSS/JS + PWA Service Worker 离线缓存 + `localStorage` 本地状态持久化 + GitHub Pages 自动部署**，做到隧道/地下室断网可用、零服务器运维成本。\n  - **多设备同步的唯一例外**：需要 iPhone / iPad / Mac 共用同一份记录时，`localStorage` 仍是正本（离线可用），只允许同步到**所有者自己的 Cloudflare**（Worker + Durable Object，必须经 Cloudflare Access 只让本人进），按「单元 + 更新时刻」在浏览器里合并；不用 Firebase 等第三方服务。参考实现：`Genki-Fitness-Plan` 的 `worker/index.js` 与 `assets/app.js` `sync()` / `mergeDb()`。"
+      "body": "- **清爽 3 步分区卡片 UI（渐进式披露）**：\n  - 核心操作区拆分为边界分明、一眼看懂的 **3 步闭环卡片**（如 `① 定目标 → ② 现地打卡/输入 → ③ 看结论与方案`），顶部配可折叠「3 步上手提示」。\n  - 低频高级设置、模拟演练与调试开关一律收进**底部可折叠工具箱抽屉**，拒绝首屏按钮堆砌杂乱。\n- **标准导航布局（今后所有 HTML 项目的默认基础）**：\n  - **底部横条（状态栏式 Dock）**：固定在屏幕底部，放 4–5 个最常用入口；每个入口带实时状态（进度圆环、分数、红点、完成高亮），一眼看到今天的进度。最右可放「更多」入口弹出其余页面。\n  - **左下角圆形浮动按钮（左手单手操作）**：放在底部横条上方的左侧，点一下就从左下方弹出**全部页面**的菜单卡片（同样带实时状态），再点 ✕ / 点外侧 / Esc 关闭。两个菜单同时只开一个。\n  - 两者**并用**：横条负责「看状态 + 常用跳转」，圆形按钮负责「左手够得到的全站菜单」。计时/专注等需要防误触的画面，横条和圆形按钮一起收起。\n  - 导航由一处配置（如 `data.js` 的 `nav`）统一生成，不在各个 HTML 里手写；按钮高度 ≥ 44px，适配 `safe-area-inset-bottom`。参考实现：`Genki-Fitness-Plan` 的 `assets/app.js` `buildNav()`。\n  - **圆形按钮外观（2026-11-29 定稿，以此为准）**：不用 ☰ 三本线文字。底色用项目品牌色渐变（如 rose `#d92d52` → orange `#f97316`）＋ 约 2.5px 白边 ＋ 带品牌色的柔和投影，直径约 54px；图标用 SVG「四格方块启动器」；展开时底色变深、图标旋转变 ✕，菜单卡片从左下角弹出；横条有未读/待办状态时，按钮右上角显示小黄点；`prefers-reduced-motion` 时关闭动画。参考实现：`happy-magazine-center` 的 `src/app.js` `buildNav()` 与 `styles/main.css` `.nav-fab`。\n- **移动端严苛品控（iPhone 390×844 基准）**：\n  - 全页面（含展开态弹窗、折叠面板、长表格）严禁任何横向滚动溢出（`scrollWidth <= innerWidth`）。\n  - 支持深色/浅色高对比度阅读，微信内打开顺畅，分享配备防缓存版本号的 `og-cover.png` 与高清一图流海报。\n  - **主力设备是折叠屏 iPhone（iPhone Duo）**：悬浮入口（如圆形菜单按钮）要能拖动并自动吸边、贴边时半隐藏、透明度可调，避免挡住内容。（来源：2026-12-04 日记）\n- **零后端高可靠静态架构偏好**：\n  - 优先采用 **纯静态 HTML/CSS/JS + PWA Service Worker 离线缓存 + `localStorage` 本地状态持久化 + GitHub Pages 自动部署**，做到隧道/地下室断网可用、零服务器运维成本。\n  - **多设备同步的唯一例外**：需要 iPhone / iPad / Mac 共用同一份记录时，`localStorage` 仍是正本（离线可用），只允许同步到**所有者自己的 Cloudflare**（Worker + Durable Object，必须经 Cloudflare Access 只让本人进），按「单元 + 更新时刻」在浏览器里合并；不用 Firebase 等第三方服务。参考实现：`Genki-Fitness-Plan` 的 `worker/index.js` 与 `assets/app.js` `sync()` / `mergeDb()`。"
     },
     {
       "title": "日记中标记的规则（global）",
