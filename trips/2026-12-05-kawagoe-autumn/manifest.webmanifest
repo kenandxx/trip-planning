@@ -1,0 +1,24 @@
+{
+  "name": "12/05 川越 喜多院红叶＋本丸御殿｜10:00发车",
+  "short_name": "12/05川越",
+  "description": "滝不動10:00出发的川越・所沢日归自驾（1.20×缓冲＋Live Co-Pilot）",
+  "start_url": "./?copilot=1",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f0e7",
+  "theme_color": "#213843",
+  "icons": [
+    {
+      "src": "../../copilot/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "../../copilot/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
