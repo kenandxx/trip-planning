@@ -4,1267 +4,142 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#f5f0e7" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#161513" media="(prefers-color-scheme: dark)">
-<title>11/23 伊豆自驾一键导航＆绝景攻略｜09:00池袋接人・伊豆Skyline</title>
-<meta name="description" content="2026年11月23日07:55千叶滝不動出发→09:00 Hotel Starplaza Ikebukuro(池袋西口)接人→西池袋上C2→海老名SA名物→伊豆Skyline看富士山→修善寺＆弘法の湯。含新手防选错一键Google Maps导航、3家晚餐9实拍＆真实口碑。">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://kenandxx.github.io/trip-planning/">
-<meta property="og:title" content="11/23 伊豆自驾一键导航｜09:00池袋西口接人・伊豆Skyline富士山＆晚餐3选1">
-<meta property="og:description" content="已按 09:00 抵达 Hotel Starplaza Ikebukuro（池袋西口）全新规划！含新手防选错一键导航、西池袋/零隧道双入口、海老名SA名物、伊豆Skyline富士山＆3家晚餐9实拍。">
-<meta property="og:image" content="https://kenandxx.github.io/trip-planning/og-cover.png?v=0900">
+<meta name="theme-color" content="#0ea5e9">
+<title>旅行总表｜去过的、日历、接下来期待的</title>
+<link rel="stylesheet" href="copilot/trip-nav.css?v=1">
 <style>
-:root{
-  --paper:#f5f0e7; --card:#fcf9f4; --card2:#f0e9dc; --ink:#1f1c18; --soft:#6b6358; --line:#dfd7c8;
-  --accent:#c2542a; --accent-soft:#f5e1d6; --indigo:#2b4c59; --indigo-soft:#dde8ec;
-  --nav:#1a73e8; --nav-dark:#1558b0;
-  --ok:#256d49; --ok-bg:#e2f2e9; --warn:#a16207; --warn-bg:#f8ebd0; --err:#b91c1c; --err-bg:#fbe3e3;
-  --shadow:0 1px 2px rgba(55,40,18,.06),0 6px 18px rgba(55,40,18,.05);
-  --serif:"Noto Serif CJK SC","Songti SC","STSong",Georgia,serif;
-  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
-  --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
-}
-@media (prefers-color-scheme:dark){
-  :root{
-    --paper:#151412; --card:#1f1d1a; --card2:#282520; --ink:#ede7db; --soft:#a59d90; --line:#35312b;
-    --accent:#e57c52; --accent-soft:#3b271e; --indigo:#8fb7c7; --indigo-soft:#1f2e34;
-    --nav:#4a90f2; --nav-dark:#2f74d0;
-    --ok:#52b788; --ok-bg:#1b3326; --warn:#e6b655; --warn-bg:#382b12; --err:#f07171; --err-bg:#3a1d1d;
-    --shadow:0 2px 10px rgba(0,0,0,.35);
-  }
-}
+:root{--paper:#f0fbfb;--card:#fbffff;--card2:#dcf4f1;--ink:#14302f;--line:#bfe6e2;--accent:#0891b2;--indigo:#0e7490;--ok:#0d9488;--soft:#47706e;--warn:#a16207;--err:#b91c1c;--tn-brand1:#06b6d4;--tn-brand2:#22c55e;--shadow:0 1px 2px rgba(8,60,70,.07),0 6px 18px rgba(8,60,70,.07)}
+@media(prefers-color-scheme:dark){:root{--paper:#0d1717;--card:#132222;--card2:#1a2e2e;--ink:#e6f4f2;--line:#244040;--accent:#22d3ee;--indigo:#5eead4;--ok:#2dd4bf;--soft:#8fb5b2;--shadow:0 2px 10px rgba(0,0,0,.4)}}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.65 var(--sans);overflow-x:hidden;-webkit-font-smoothing:antialiased}
-a{color:var(--accent);text-decoration:none}
-button{font:inherit;color:inherit}
-img{display:block;max-width:100%}
-.wx-thumb{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
-.wrap{max-width:760px;margin:0 auto;padding:0 14px}
-
-/* Hero */
-.hero{background:linear-gradient(135deg,#213843 0%,#355460 52%,#7e442c 100%);color:#fff;padding:22px 16px 18px;position:relative;overflow:hidden}
-.hero::after{content:"";position:absolute;right:-40px;top:-40px;width:230px;height:230px;border-radius:50%;background:radial-gradient(circle,rgba(255,220,185,.24),transparent 70%);pointer-events:none}
-.hero .wrap{position:relative;z-index:1;padding:0}
-.kicker{font:600 11.5px/1.2 var(--mono);letter-spacing:.05em;opacity:.95;display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
-.kicker span{background:rgba(255,255,255,.16);padding:4px 9px;border-radius:99px}
-.kicker span.ok{background:rgba(82,183,136,.32);color:#e0faec}
-.hero h1{margin:0;font:600 22.5px/1.28 var(--serif);letter-spacing:.02em}
-.hero .sub{margin:7px 0 0;font-size:13px;opacity:.92;line-height:1.52}
-.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
-.hstat{background:rgba(0,0,0,.24);border:1px solid rgba(255,255,255,.16);border-radius:10px;padding:7px 9px}
-.hstat .l{font-size:11px;opacity:.82}
-.hstat .v{font:700 13.5px/1.3 var(--mono);margin-top:2px}
-
-/* Sticky nav */
-nav{position:sticky;top:0;z-index:30;background:var(--paper);background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;gap:6px;overflow-x:auto;padding:8px 14px;scrollbar-width:none}
-nav .wrap::-webkit-scrollbar{display:none}
-nav a{flex:none;font-size:13px;font-weight:600;color:var(--soft);padding:6px 11px;border-radius:99px;white-space:nowrap}
-nav a.on{background:var(--ink);color:var(--paper)}
-
-main{padding:16px 0 42px}
-section{margin-bottom:26px;scroll-margin-top:58px}
-.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:0 0 10px;flex-wrap:wrap}
-.sec-k{font:700 11px/1 var(--mono);letter-spacing:.12em;color:var(--accent);text-transform:uppercase}
-h2{margin:3px 0 0;font:600 19px/1.3 var(--serif)}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;box-shadow:var(--shadow)}
-.card+.card{margin-top:10px}
-
-/* Tags & Alerts */
-.tag{display:inline-block;font-size:11px;font-weight:600;padding:2px 8px;border-radius:99px;white-space:nowrap}
-.tag.ok{background:var(--ok-bg);color:var(--ok)}
-.tag.warn{background:var(--warn-bg);color:var(--warn)}
-.tag.err{background:var(--err-bg);color:var(--err)}
-.tag.blue{background:var(--indigo-soft);color:var(--indigo)}
-.alert{border-radius:12px;padding:11px 13px;font-size:13px;border:1px solid;line-height:1.55}
-.alert.err{background:var(--err-bg);border-color:color-mix(in srgb,var(--err) 35%,transparent)}
-.alert.err b.t{color:var(--err)}
-.alert.ok{background:var(--ok-bg);border-color:color-mix(in srgb,var(--ok) 35%,transparent)}
-.alert.warn{background:var(--warn-bg);border-color:color-mix(in srgb,var(--warn) 35%,transparent)}
-.alert ul{margin:6px 0 0;padding-left:18px}
-.alert li{margin:4px 0}
-
-/* Route Mode Switcher */
-.mode-tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}
-.mtab{text-align:left;background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;cursor:pointer;transition:.15s}
-.mtab.on{border-color:var(--nav);background:color-mix(in srgb,var(--nav) 8%,var(--card))}
-.mtab .mt{font-weight:700;font-size:13.5px;display:flex;align-items:center;justify-content:space-between;gap:4px}
-.mtab .md{font-size:11.5px;color:var(--soft);margin-top:3px;line-height:1.4}
-
-/* Novice Navigation Console */
-.hotel-bar{display:flex;gap:8px;align-items:center;background:var(--card2);border:1px solid var(--line);border-radius:11px;padding:9px 11px;margin-bottom:10px;flex-wrap:wrap}
-.hotel-bar label{font-size:12px;font-weight:700;color:var(--indigo);white-space:nowrap}
-.hotel-bar input{flex:1;min-width:170px;padding:7px 10px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:13.5px}
-.nav-card{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:13px 14px;margin-bottom:10px;box-shadow:var(--shadow)}
-.nav-card.highlight{border-color:var(--nav);background:color-mix(in srgb,var(--nav) 5%,var(--card))}
-.nav-card.scenic{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 5%,var(--card))}
-.nav-top{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px 8px;margin-bottom:6px}
-.nav-step{display:inline-flex;align-items:center;justify-content:center;font:700 11.5px/1 var(--mono);padding:4px 8px;border-radius:6px;background:var(--ink);color:var(--paper);flex-shrink:0}
-.nav-step.blue{background:var(--nav);color:#fff}
-.nav-step.green{background:var(--ok);color:#fff}
-.nav-step.orange{background:var(--accent);color:#fff}
-.nav-title{font-weight:700;font-size:15px;line-height:1.35;flex:1 1 100%;order:3}
-.nav-meta{font-size:12px;color:var(--soft);margin:2px 0 8px;line-height:1.5}
-.nav-tip{font-size:12px;background:var(--card2);border-radius:8px;padding:7px 10px;margin-bottom:8px;color:var(--ink);line-height:1.5}
-.nav-tip b{color:var(--accent)}
-.route-check{font-size:12px;line-height:1.5;padding:7px 10px;border-radius:8px;margin-bottom:9px;background:var(--ok-bg);border:1px solid color-mix(in srgb,var(--ok) 30%,transparent);color:var(--ink)}
-.route-check b{color:var(--ok)}
-.route-check .no{color:var(--err);font-weight:700}
-.nav-actions{display:grid;grid-template-columns:1fr auto;gap:8px}
-.nav-actions.tri{grid-template-columns:1fr 1fr;gap:8px}
-.gbtn{display:flex;align-items:center;justify-content:center;gap:5px;padding:10.5px 12px;border-radius:10px;font-size:13.5px;font-weight:700;background:var(--nav);color:#fff;text-align:center;box-shadow:0 2px 6px rgba(26,115,232,.25)}
-.gbtn:active{background:var(--nav-dark)}
-.gbtn.walk{background:var(--ok)}
-.gbtn.warm{background:var(--accent)}
-.pview{display:flex;align-items:center;justify-content:center;padding:10.5px 11px;border-radius:10px;font-size:12.5px;font-weight:600;border:1px solid var(--line);background:var(--card2);color:var(--ink);white-space:nowrap}
-details.more-nav{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin-top:8px}
-details.more-nav summary{font-weight:700;font-size:13.5px;cursor:pointer;color:var(--indigo)}
-.mini-nav-list{display:grid;gap:8px;margin-top:10px}
-.mini-nav{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 10px;border-radius:9px;background:var(--card2);font-size:13px}
-.mini-nav a{flex-shrink:0;padding:6px 11px;border-radius:8px;background:var(--nav);color:#fff;font-size:12px;font-weight:700}
-
-/* Photo Grids & Lightbox */
-.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:10px 0}
-.pitem{position:relative;border-radius:9px;overflow:hidden;background:var(--card2);aspect-ratio:4/3;cursor:zoom-in;border:1px solid var(--line)}
-.pitem img{width:100%;height:100%;object-fit:cover;transition:transform .25s}
-.pitem:active img{transform:scale(1.03)}
-.pitem .pcap{position:absolute;left:0;right:0;bottom:0;padding:14px 6px 4px;background:linear-gradient(transparent,rgba(0,0,0,.74));color:#fff;font-size:10.5px;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-
-/* Skyline & SA cards */
-.sky-points{display:grid;gap:8px;margin-top:10px}
-.skyp{background:var(--card2);border-radius:10px;padding:9px 11px;font-size:12.5px;line-height:1.55}
-.skyp b{color:var(--indigo)}
-.sa-grid{display:grid;grid-template-columns:1fr;gap:10px}
-@media(min-width:620px){.sa-grid{grid-template-columns:1fr 1fr}}
-.sa-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 14px;box-shadow:var(--shadow)}
-.sa-head{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;margin-bottom:8px}
-.sa-head h3{margin:0;font:700 15.5px/1.3 var(--serif)}
-.sa-img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;margin:6px 0 9px;cursor:zoom-in;border:1px solid var(--line)}
-.sa-list{margin:0;padding:0;list-style:none;font-size:12.5px}
-.sa-list li{padding:6px 0;border-bottom:1px dashed var(--line);line-height:1.5}
-.sa-list li:last-child{border-bottom:0}
-.sa-list b{color:var(--accent)}
-
-/* Dinner Restaurant Cards */
-.rest-card{background:var(--card);border:1.5px solid var(--line);border-radius:15px;padding:14px;margin-bottom:14px;box-shadow:var(--shadow)}
-.rest-card.top-pick{border-color:color-mix(in srgb,var(--accent) 55%,var(--line))}
-.rest-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;flex-wrap:wrap}
-.rest-name{margin:2px 0 0;font:700 17px/1.3 var(--serif)}
-.rest-rating{display:inline-flex;align-items:center;gap:4px;font:700 12.5px/1 var(--mono);background:var(--warn-bg);color:var(--warn);padding:4px 8px;border-radius:99px}
-.rest-meta{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:12px;color:var(--soft);margin:8px 0 6px;padding:8px 10px;background:var(--card2);border-radius:9px}
-.rest-meta span b{color:var(--ink)}
-.rest-desc{margin:6px 0;font-size:13px;line-height:1.55}
-.rev-box{margin-top:10px;display:grid;gap:7px}
-.rev{background:var(--card2);border-left:3px solid var(--indigo);border-radius:0 9px 9px 0;padding:8px 10px;font-size:12.5px;line-height:1.52}
-.rev .rh{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;font-size:11.5px;color:var(--soft);margin-bottom:4px}
-.rev .rh b{color:var(--ink)}
-.rev .rh span{white-space:nowrap;flex-shrink:0;background:var(--card);padding:1px 7px;border-radius:99px;font-size:10.5px;border:1px solid var(--line);color:var(--indigo);font-weight:600}
-.rest-btns{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}
-.rest-btns a{display:inline-flex;align-items:center;gap:4px;padding:8px 11px;border-radius:9px;font-size:12.5px;font-weight:700}
-.rb-nav{background:var(--nav);color:#fff}
-.rb-walk{background:var(--ok);color:#fff}
-.rb-map{background:var(--card2);color:var(--ink);border:1px solid var(--line)}
-.rb-tel{background:var(--indigo);color:#fff}
-
-/* Presets & Simulator */
-.presets{display:grid;grid-template-columns:1fr;gap:8px;margin-bottom:10px}
-@media(min-width:600px){.presets{grid-template-columns:repeat(3,1fr)}}
-.pbtn{text-align:left;background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:11px 12px;cursor:pointer;transition:.15s}
-.pbtn.on{border-color:var(--accent);background:var(--accent-soft)}
-.pbtn .top{display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:4px}
-.pbtn .name{font-weight:700;font-size:13.5px}
-.pbtn .desc{font-size:12px;color:var(--soft);line-height:1.45}
-.ctrl{display:grid;grid-template-columns:1fr;gap:10px;padding:12px;background:var(--card2);border-radius:11px;margin-bottom:12px;font-size:13px}
-@media(min-width:600px){.ctrl{grid-template-columns:1.15fr 1fr 1fr;align-items:center}}
-.ctrl label{display:flex;align-items:center;gap:6px;cursor:pointer}
-.ctrl input[type=range]{width:100%;accent-color:var(--accent);margin-top:4px}
-.ctrl select{width:100%;padding:7px 8px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:12.5px}
-.ctrl-row{display:flex;justify-content:space-between;align-items:center;font-size:12.5px}
-.mono{font-family:var(--mono)}
-.kpis{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-bottom:12px}
-@media(min-width:600px){.kpis{grid-template-columns:repeat(4,1fr)}}
-.kpi{background:var(--card2);border-radius:10px;padding:9px 10px}
-.kpi .kl{font-size:11.5px;color:var(--soft)}
-.kpi .kv{font:700 15px/1.3 var(--mono);margin-top:2px}
-.kpi .ks{font-size:11.5px;color:var(--soft);margin-top:2px}
-.gantt-wrap{margin:10px 0 12px}
-.gantt-axis{position:relative;height:18px;font:11px var(--mono);color:var(--soft);margin-bottom:4px}
-.gantt-track{position:relative;height:42px;border-radius:9px;background:var(--card2);overflow:hidden}
-.gseg{position:absolute;top:4px;bottom:4px;border-radius:6px;color:#fff;font-size:11px;font-weight:600;display:flex;align-items:center;justify-content:center;padding:0 4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.gline{position:absolute;top:0;bottom:0;width:2px;background:var(--err);z-index:5}
-.legend{display:flex;flex-wrap:wrap;gap:10px;font-size:11.5px;color:var(--soft);margin-top:7px}
-.legend span{display:inline-flex;align-items:center;gap:4px}
-.dot{width:9px;height:9px;border-radius:2px;display:inline-block}
-.tl{list-style:none;margin:0;padding:0}
-.tl li{display:grid;grid-template-columns:86px 1fr;gap:10px;padding:9px 0;border-bottom:1px dashed var(--line)}
-.tl li:last-child{border-bottom:0}
-.tl .tm{font:600 12.5px/1.5 var(--mono);color:var(--accent)}
-.tl .tm i{display:block;font-style:normal;font-size:11px;color:var(--soft);font-weight:400}
-.tl .ti{font-weight:600;font-size:14px}
-.tl .nt{font-size:12.5px;color:var(--soft);margin-top:2px}
-
-/* Congestion chart & Tables */
-.cchart{display:grid;grid-template-columns:repeat(12,1fr);gap:4px;align-items:end;height:138px;padding:12px 4px 0;border-bottom:1px solid var(--line)}
-.ccol{display:flex;align-items:flex-end;justify-content:center;gap:2px;height:100%;border-radius:6px 6px 0 0;padding:0 1px}
-.ccol.best{background:var(--ok-bg)}
-.cbar{width:46%;border-radius:3px 3px 0 0;display:flex;align-items:flex-start;justify-content:center;font:700 9.5px var(--mono);color:#fff;padding-top:2px}
-.caxis{display:grid;grid-template-columns:repeat(12,1fr);gap:4px;text-align:center;font:11px var(--mono);color:var(--soft);margin-top:4px}
-.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
-table{width:100%;border-collapse:collapse;font-size:13px;min-width:500px}
-th,td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
-th{font-size:11.5px;color:var(--soft);font-weight:600;background:var(--card2)}
-tr:last-child td{border-bottom:0}
-
-/* Buttons, Risks, Checklist */
-.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-.btn{display:inline-flex;align-items:center;gap:5px;padding:8px 13px;border-radius:9px;font-size:13px;font-weight:600;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
-.btn.pri{background:var(--accent);border-color:var(--accent);color:#fff}
-.risk{border:1px solid var(--line);border-radius:11px;padding:11px 12px;background:var(--card);margin-bottom:8px}
-.risk .rh{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-bottom:6px}
-.risk .rt{font-weight:700;font-size:13.5px}
-.risk .rb{font-size:12.5px;color:var(--soft);display:grid;gap:4px}
-.risk .rb b{color:var(--ink)}
-.chk{display:flex;align-items:flex-start;gap:10px;padding:9px 10px;border-radius:9px;background:var(--card2);margin-bottom:6px;cursor:pointer;font-size:13.5px}
-.chk input{margin-top:3px;width:17px;height:17px;accent-color:var(--accent);flex:none}
-.chk.done span{text-decoration:line-through;color:var(--soft)}
-
-/* Lightbox modal */
-.lb{position:fixed;inset:0;background:rgba(0,0,0,.88);z-index:200;display:none;flex-direction:column;align-items:center;justify-content:center;padding:18px}
-.lb.show{display:flex}
-.lb img{max-width:96vw;max-height:78vh;border-radius:10px;box-shadow:0 12px 36px rgba(0,0,0,.6)}
-.lb-cap{color:#f5f0e7;font-size:13.5px;margin-top:12px;text-align:center;max-width:640px}
-.lb-close{position:absolute;top:14px;right:16px;background:rgba(255,255,255,.16);color:#fff;border:0;border-radius:99px;padding:7px 14px;font-size:13px;font-weight:700;cursor:pointer}
-
-.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:var(--paper);padding:10px 18px;border-radius:99px;font-size:13px;font-weight:600;opacity:0;pointer-events:none;transition:.25s;z-index:99}
-.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
-footer{text-align:center;font-size:12px;color:var(--soft);padding:16px 0 36px;border-top:1px solid var(--line)}
-.hidden{display:none!important}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif;overflow-x:hidden;padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer}
+.wrap{max-width:820px;margin:0 auto;padding:0 16px}
+.hero{background:linear-gradient(135deg,#0ea5e9,#14b8a6 55%,#84cc16);color:#fff;padding:26px 16px 22px}
+.hero h1{margin:0;font-size:25px;line-height:1.3}.hero p{margin:6px 0 0;font-size:13.5px;opacity:.95}
+.stats{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}.stats span{background:rgba(255,255,255,.2);padding:4px 11px;border-radius:99px;font-size:12.5px;font-weight:600}
+section{padding-top:22px;scroll-margin-top:8px}
+.k{font:700 11px/1 ui-monospace,Menlo,monospace;letter-spacing:.12em;color:var(--accent)}
+h2{margin:4px 0 10px;font-size:20px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:8px 14px;min-height:44px;font-weight:600;font-size:13.5px}
+.chip[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+.grid{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:600px){.grid{grid-template-columns:1fr 1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.card.idea{opacity:.82;border-style:dashed}
+.ph{position:relative;aspect-ratio:16/9;background:linear-gradient(135deg,#0ea5e9,#14b8a6 55%,#84cc16);display:flex;align-items:center;justify-content:center;font-size:44px;overflow:hidden}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph .cr{position:absolute;right:0;bottom:0;max-width:100%;background:rgba(0,0,0,.55);color:#fff;font-size:10px;line-height:1.3;padding:2px 6px;border-top-left-radius:6px}
+.ph .cr a{text-decoration:underline}
+.body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:5px;flex:1}
+.meta{font-size:12.5px;color:var(--soft);display:flex;gap:8px;flex-wrap:wrap}
+.card h3{margin:0;font-size:16.5px;line-height:1.35}
+.card p{margin:0;font-size:13.5px;color:var(--soft)}
+.tag{display:inline-block;font-size:11.5px;font-weight:700;padding:2px 9px;border-radius:99px;background:var(--card2);color:var(--indigo)}
+.tag.ok{background:#d1fae5;color:#065f46}.tag.warn{background:#fef3c7;color:#92400e}
+@media(prefers-color-scheme:dark){.tag.ok{background:#134e4a;color:#99f6e4}.tag.warn{background:#3b2f0d;color:#fde68a}}
+.go{margin-top:auto;padding-top:6px;font-weight:700;color:var(--accent);font-size:13.5px}
+.cal-nav{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.cal-nav button{min-width:44px;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);font-size:18px}
+.cal-nav b{font-size:17px;flex:1;text-align:center}
+.months{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media(min-width:600px){.months{grid-template-columns:repeat(3,1fr)}}
+.mo{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px}
+.mo h4{margin:0 0 4px;font-size:13px;color:var(--indigo)}
+.dg{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;font-size:11px;text-align:center}
+.dg i{font-style:normal;color:var(--soft);font-size:10px}
+.dg span,.dg a,.dg button{border-radius:6px;line-height:26px;min-height:26px;padding:0;border:0;background:none;display:block}
+.dg .t{background:var(--accent);color:#fff;font-weight:700}.dg .t.pl{background:var(--ok)}.dg .t.id{background:var(--card2);color:var(--ink);outline:1px dashed var(--accent)}
+.dg .today{outline:2px solid var(--warn)}
+.pop{margin-top:10px;background:var(--card);border:1px solid var(--accent);border-radius:12px;padding:10px 12px;font-size:14px}
+.pop:empty{display:none}.pop a{display:block;padding:8px 0;font-weight:700;color:var(--accent);min-height:44px}
+.legend{font-size:12px;color:var(--soft);margin-top:8px}.legend b{display:inline-block;width:12px;height:12px;border-radius:4px;vertical-align:-2px;margin:0 3px 0 8px}
+.hope{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:600px){.hope{grid-template-columns:1fr 1fr}}
+.hope .slot{font:700 12px ui-monospace,Menlo,monospace;color:#fff;background:rgba(0,0,0,.4);position:absolute;left:8px;top:8px;padding:2px 8px;border-radius:99px;z-index:1}
+.hook{font-weight:700;color:var(--ink)!important;font-size:14px!important}
+.note{font-size:12px;color:var(--soft);margin-top:12px}
+footer{text-align:center;font-size:12px;color:var(--soft);padding:22px 16px}
 </style>
 </head>
-<body>
-<img class="wx-thumb" src="og-cover.png" alt="11/23 伊豆自驾一键导航">
-
-<header class="hero">
-  <div class="wrap">
-    <div class="kicker">
-      <span>2026.11.23 周一・勤劳感谢之日</span>
-      <span class="ok">伊豆快晴 0%（富士山绝佳）</span>
-      <span>09:00 池袋酒店接人</span>
-    </div>
-    <h1>东京 → 伊豆Skyline → 伊豆长冈 自驾总览</h1>
-    <p class="sub">千叶滝不動 07:55 发车（留余量可07:45）→ 09:00 池袋西口（Hotel Starplaza）接2位朋友 → 西池袋上C2 → 海老名SA名物 → 伊豆スカイライン富士山 → 修善寺＆弘法の湯</p>
-    <div class="hero-stats">
-      <div class="hstat"><div class="l">天气 / 气温</div><div class="v">晴 15°/5°</div></div>
-      <div class="hstat"><div class="l">日落 / 庭园闭园</div><div class="v">16:36 天黑</div></div>
-      <div class="hstat"><div class="l">晚餐推荐</div><div class="v">3家・9实拍</div></div>
-    </div>
-  </div>
-</header>
-
-<nav>
-  <div class="wrap">
-    <a href="#gonav" class="on">🧭 一键导航</a>
-    <a href="#skyline">🏔️ 伊豆Skyline</a>
-    <a href="#sapa">🥯 休息站名物</a>
-    <a href="#dinner">🍽️ 晚餐3选1</a>
-    <a href="#sim">⏱️ 时间轴</a>
-    <a href="#traffic">🚦 拥堵＆避坑</a>
-    <a href="#todo">✅ 行前清单</a>
-  </div>
-</nav>
-
+<body id="top">
+<header class="hero"><div class="wrap">
+  <h1>旅行总表</h1>
+  <p>去过的、日历上的、接下来期待的。出发地：<span id="home"></span>。</p>
+  <div class="stats" id="stats"></div>
+</div></header>
 <main class="wrap">
-
-  <!-- 0. ONE-TAP GOOGLE MAPS NAVIGATION CONSOLE -->
-  <section id="gonav">
-    <div class="sec-head">
-      <div><div class="sec-k">ONE-TAP GOOGLE MAPS</div><h2>新手一键导航控制台（按顺序点即可）</h2></div>
-      <button class="btn pri" id="copy-wx-btn" type="button">📋 复制微信群文案</button>
-    </div>
-
-    <div class="alert ok" style="margin-bottom:10px">
-      <b>🧭 新手跟导航防选错 3 条铁律：</b>
-      <ul>
-        <li><b>每段都有绿色「1秒选线核对」</b>：若 Google Maps 弹出 2–3 条线，只需核对那 1 个路名再点「开始」，绝不会误入封路或窄巷！</li>
-        <li><b>采用「安全停车点接力分段」，不在高速中间乱插经由点</b>：手机版 Google Maps 到达每个经由点都会暂停弹窗要你点「继续」，高速上点手机极危险！用真实免费停车点分段最稳，副驾快到前 1 公里直接点下一段无缝衔接即可。</li>
-        <li><b>微信打开若无法直唤 App</b>：点右上角 <b>「···」→「在默认浏览器（Safari / Chrome）中打开」</b>，再点下方蓝色按钮就能秒开语音导航！错过路口别急刹硬并线，3 秒内自动重算。</li>
-      </ul>
-    </div>
-
-    <!-- Confirmed Hotel Bar (Optional Override) -->
-    <div class="hotel-bar">
-      <label for="hotel-input">🏨 已锁定接人酒店：</label>
-      <input id="hotel-input" type="text" placeholder="默认：Hotel Starplaza Ikebukuro（池袋2-10-2，改点可输）">
-    </div>
-
-    <!-- Route Toggle for Navigation Steps -->
-    <div class="mode-tabs">
-      <button class="mtab on" data-navmode="skyline" type="button">
-        <div class="mt"><span>🏔️ 绝景推荐：伊豆Skyline线</span><span class="tag ok">推荐</span></div>
-        <div class="md">海老名SA吃名物 → 小田厚＋箱根新道 → 伊豆天际线看富士山（避开大井松田施工！）</div>
-      </button>
-      <button class="mtab" data-navmode="direct" type="button">
-        <div class="mt"><span>⚡ 零山路保底：新东名直达</span><span class="tag blue">备选</span></div>
-        <div class="md">足柄SA吃名物＆2F看富士山 → 新东名直奔伊豆（全高速无山路，雾天/疲劳秒切）</div>
-      </button>
-    </div>
-
-    <!-- LEG 1 (SHARED: TAKIFUDO -> HOTEL STARPLAZA IKEBUKURO) -->
-    <div class="nav-card">
-      <div class="nav-top">
-        <span class="nav-step">第 1 段</span>
-        <div class="nav-title" id="leg1-title">07:55 滝不動 → 09:00 Hotel Starplaza Ikebukuro（池袋西口）</div>
-        <span class="tag ok">约 65 分</span>
-      </div>
-      <div class="nav-meta"><b>東京都豊島区池袋2-10-2</b>（池袋西口C6出口步行1分，建议 <b>07:45–07:55</b> 滝不動发车稳保 <b>09:00</b> 抵达）。酒店仅3个预约车位，提前10分（<b>08:50</b>）叫朋友下楼到旁侧宽路「劇場通り」3分钟快装；若装车/等人超5分，直接点右侧停337m外<b>「東京芸術劇場駐車場」</b>（100台平面・07:00起・310円/30分・限高2.1m）。</div>
-      <div class="route-check"><b>✅ 1秒选线核对：</b>认准蓝线走 <b>「外環道 → C2中央環状線（西池袋出口）」</b>（避开C1最省心）或 <b>「京葉道路 → 7号小松川線 → 5号池袋線」</b>（均在彩虹大桥以北，完全不受11号台场线封路影响！）｜ <span class="no">❌ 绝不选含「湾岸線 / 11号台場線」的线</span>。</div>
-      <div class="nav-actions">
-        <a id="leg1-go" class="gbtn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E3%83%9B%E3%83%86%E3%83%AB%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%97%E3%83%A9%E3%82%B6%E6%B1%A0%E8%A2%8B+%E6%9D%B1%E4%BA%AC%E9%83%BD%E8%B1%8A%E5%B3%B6%E5%8C%BA%E6%B1%A0%E8%A2%8B2-10-2&travelmode=driving&dir_action=navigate">🧭 一键导至 Hotel Starplaza 池袋</a>
-        <a id="leg1-pre" class="pview" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E6%9D%B1%E4%BA%AC%E8%8A%B8%E8%A1%93%E5%8A%87%E5%A0%B4%E9%A7%90%E8%BB%8A%E5%A0%B4+%E6%9D%B1%E4%BA%AC%E9%83%BD%E8%B1%8A%E5%B3%B6%E5%8C%BA%E8%A5%BF%E6%B1%A0%E8%A2%8B1-8-1&travelmode=driving&dir_action=navigate">🅿️ 艺术剧场停车</a>
-      </div>
-    </div>
-
-    <!-- LEG 2A (SHARED: HOTEL STARPLAZA IKEBUKURO -> NISHI-IKEBUKURO C2 -> SA, OR ZERO-TUNNEL IKEJIRI) -->
-    <div class="nav-card highlight">
-      <div class="nav-top">
-        <span class="nav-step blue">第 2A 段・池袋上高速神技</span>
-        <div class="nav-title">09:10 酒店接2人出发 → 西池袋入口（首都高C2内回り・ETC专用）</div>
-        <span class="tag ok">约 6–8 分上高速</span>
-      </div>
-      <div class="nav-meta"><b>实操防坑：</b>切勿把地下隧道入口单独设成导航终点（进山手隧道 8.4km 无信号无法切导航，且坐标易贴到地面大和田桥错过入口）！在酒店停稳时<b>直接点下方主按钮导至下一站 SA</b>，系统会自动无缝引导经<b>要町通り→山手通り南行中央隔离带</b>钻入单向<b>「西池袋入口（C2内回り・ETC专用）」</b>（2026/11/23 已核实无施工封闭・<a href="https://www.shutoko.jp/driving/route/entrance-exit/nishiikebukuro/" target="_blank" rel="noopener" style="color:var(--nav);text-decoration:underline">首都高官方入口图↗</a>）。</div>
-      <div class="route-check"><b>✅ 1秒选线核对 &amp; 大橋JCT 2句口诀：</b>出发前扫一眼蓝线确认经 <b>「山手通り → 西池袋料金所（C2中央環状線）」</b>（<span class="no">❌ 若弹出「5号池袋線→C1」请换点C2那条</span>）；进山手隧道一路直开：① 过<b>富ヶ谷出口</b>见炫亮 LED 牌<b>「大橋JCT・3号渋谷線・東名」</b>提前靠右进螺旋匝道（别直走品川）；② 螺旋爬坡(40km/h)<b>死守左侧「🔵 蓝色车道（東名・用賀）」</b>（绝不走右侧红道去都心），出螺旋即直通东名！</div>
-      <div class="nav-tip"><b>🛡️ 极度怕钻8.4km山手隧道/螺旋？</b>点下方<b>「零隧道:地面导池尻」</b>（已锁 <code>avoid=highways</code> 强制全程走地面山手通り→国道246，约30分直达单向<b>「池尻入口・3号下り・ETC专用」</b>），到池尻入口前等红灯时再点第 2B 段上高速！</div>
-      <div class="nav-actions">
-        <a id="leg2a-go" class="gbtn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=EXPASA%E6%B5%B7%E8%80%81%E5%90%8D+%E4%B8%8B%E3%82%8A&travelmode=driving&dir_action=navigate">🧭 直导海老名SA（经西池袋C2）</a>
-        <a id="leg2a-pre" class="pview" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&origin=%E3%83%9B%E3%83%86%E3%83%AB%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%97%E3%83%A9%E3%82%B6%E6%B1%A0%E8%A2%8B+%E6%9D%B1%E4%BA%AC%E9%83%BD%E8%B1%8A%E5%B3%B6%E5%8C%BA%E6%B1%A0%E8%A2%8B2-10-2&destination=EXPASA%E6%B5%B7%E8%80%81%E5%90%8D+%E4%B8%8B%E3%82%8A&travelmode=driving">👀 预览蓝线</a>
-      </div>
-      <div class="nav-actions tri" style="margin-top:7px">
-        <a class="pview" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=35.724001,139.694077">📍 查西池袋入口定位</a>
-        <a class="pview" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=35.649185,139.681774&travelmode=driving&avoid=highways&dir_action=navigate">🛡️ 零隧道:地面导池尻</a>
-      </div>
-    </div>
-
-    <!-- ROUTE A: SKYLINE LEGS (NATURAL-STOP RELAY LOCK) -->
-    <div id="nav-skyline">
-      <div class="nav-card scenic">
-        <div class="nav-top">
-          <span class="nav-step orange">第 2B 段・SA名物</span>
-          <div class="nav-title">C2山手隧道 → 大橋JCT(蓝道) → 东名下行 → EXPASA海老名 SA（下り）</div>
-          <span class="tag warn">约 55–60 分</span>
-        </div>
-        <div class="nav-meta">神奈川県海老名市大谷南5-2-1（528小车位超宽敞，位于厚木IC前一站，零绕路！）。<b>若已在第 2A 段从酒店直导海老名SA，本段无需重按</b>；走池尻备选或中途重开时点此续导。</div>
-        <div class="route-check"><b>✅ 1秒选线核对：</b>认准全程 <b>「C2中央環状線 → 大橋JCT → 3号渋谷線 → 東名高速」</b> 直达 ｜ <span class="no">❌ 就算绫濑微堵(+11分)也别下高速绕「国道246」</span>，老实走高速最省心！</div>
-        <div class="nav-tip"><b>进站必吃：</b>① <b>ぽるとがる 哈密瓜面包</b> ② <b>小田原吉匠 炸竹荚鱼</b> ③ <b>えびえび焼き</b>！刚好休整 30 分钟。</div>
-        <div class="nav-actions">
-          <a class="gbtn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=EXPASA%E6%B5%B7%E8%80%81%E5%90%8D+%E4%B8%8B%E3%82%8A&travelmode=driving&dir_action=navigate">🧭 一键导至 海老名SA（下り）</a>
-          <a id="leg2b-sky-pre" class="pview" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&origin=%E3%83%9B%E3%83%86%E3%83%AB%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%97%E3%83%A9%E3%82%B6%E6%B1%A0%E8%A2%8B+%E6%9D%B1%E4%BA%AC%E9%83%BD%E8%B1%8A%E5%B3%B6%E5%8C%BA%E6%B1%A0%E8%A2%8B2-10-2&destination=EXPASA%E6%B5%B7%E8%80%81%E5%90%8D+%E4%B8%8B%E3%82%8A&travelmode=driving">👀 预览</a>
-        </div>
-      </div>
-
-      <div class="nav-card scenic">
-        <div class="nav-top">
-          <span class="nav-step green">第 3A 段・锁死小田厚</span>
-          <div class="nav-title">海老名SA → 道の駅 箱根峠（自动锁死小田厚＋箱根新道！）</div>
-          <span class="tag ok">约 50 分</span>
-        </div>
-        <div class="nav-meta"><b>接力防错妙招：</b>把终点设在箱根新道山顶的「道の駅 箱根峠」（免费停车＋看芦之湖），比走东名御殿场快 18 分钟，Google Maps 会<b>自动把蓝线锁死在「厚木IC → 小田原厚木道路 → 箱根新道（免费上坡）」</b>，完美绕开大井松田施工！</div>
-        <div class="route-check"><b>✅ 1秒选线核对：</b>认准蓝线含 <b>「小田原厚木道路 → 箱根新道」</b> ｜ <span class="no">❌ 绝不选「東名 → 御殿場」</span>。不想在箱根峠停车？快到前 1 公里让副驾直接点下方第 3B 段无缝衔接！</div>
-        <div class="nav-actions">
-          <a class="gbtn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E9%81%93%E3%81%AE%E9%A7%85+%E7%AE%B1%E6%A0%B9%E5%B3%A0+%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E7%AE%B1%E6%A0%B9%E7%94%BA%E7%AE%B1%E6%A0%B9381-22&travelmode=driving&dir_action=navigate">🧭 一键导至 道の駅 箱根峠</a>
-          <a class="pview" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E3%82%A2%E3%83%8D%E3%82%B9%E3%83%88%E5%B2%A9%E7%94%B0+%E3%82%B9%E3%82%AB%E3%82%A4%E3%83%A9%E3%82%A6%E3%83%B3%E3%82%B8+%E5%A4%A7%E8%A6%B3%E5%B1%B1&travelmode=driving&dir_action=navigate">🗻 经大观山(900円)</a>
-        </div>
-      </div>
-
-      <div class="nav-card scenic">
-        <div class="nav-top">
-          <span class="nav-step green">第 3B 段・直进天际线</span>
-          <div class="nav-title">箱根峠 → 滝知山展望台（经十国峠 → 熱海峠IC 交500円）</div>
-          <span class="tag ok">约 18 分 / 12km</span>
-        </div>
-        <div class="nav-meta">出箱根峠直走県道20号（经十国峠免费大停车场）→ 熱海峠收费站交 <b>500日元现金/ETCX（普通ETC不可用！）</b> → 仅开 3.1km 即达免费 45 车位<b>滝知山展望台</b>（拍富士山＋相模/骏河双海）！</div>
-        <div class="route-check"><b>✅ 1秒选线核对：</b><b>物理单线（県道20号 → 熱海峠IC → 伊豆スカイライン）</b>，几乎无岔路，闭眼点开始！</div>
-        <div class="nav-actions">
-          <a class="gbtn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E6%BB%9D%E7%9F%A5%E5%B1%B1%E5%B1%95%E6%9C%9B%E5%8F%B0+%E4%BC%8A%E8%B1%86%E3%82%B9%E3%82%AB%E3%82%A4%E3%83%A9%E3%82%A4%E3%83%B3&travelmode=driving&dir_action=navigate">🗻 一键导至 滝知山展望台</a>
-          <a class="pview" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&origin=%E9%81%93%E3%81%AE%E9%A7%85+%E7%AE%B1%E6%A0%B9%E5%B3%A0&destination=%E6%BB%9D%E7%9F%A5%E5%B1%B1%E5%B1%95%E6%9C%9B%E5%8F%B0+%E4%BC%8A%E8%B1%86%E3%82%B9%E3%82%AB%E3%82%A4%E3%83%A9%E3%82%A4%E3%83%B3&travelmode=driving">👀 预览</a>
-        </div>
-      </div>
-
-      <div class="nav-card scenic">
-        <div class="nav-top">
-          <span class="nav-step green">第 3C 段・山脊绝景出口</span>
-          <div class="nav-title">滝知山展望台 → スカイポート亀石駐車場（亀石峠IC出口）</div>
-          <span class="tag ok">约 18 分 / 13.4km</span>
-        </div>
-        <div class="nav-meta">沿天际线山脊继续南下，途经西丹那/池の向展望台均可靠边拍富士山；到<b>亀石峠IC</b>驶离收费道（旁边即免费停车场＋洗手间，餐厅已结业）。</div>
-        <div class="route-check"><b>✅ 1秒选线核对：</b><b>物理单线（全程沿着「伊豆スカイライン」直开）</b>，闭眼点开始！</div>
-        <div class="nav-actions">
-          <a class="gbtn walk" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E3%82%B9%E3%82%AB%E3%82%A4%E3%83%9D%E3%83%BC%E3%83%88%E4%BA%80%E7%9F%B3%E9%A7%90%E8%BB%8A%E5%A0%B4&travelmode=driving&dir_action=navigate">🚗 一键导至 亀石峠IC出口</a>
-          <a class="pview" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&origin=%E6%BB%9D%E7%9F%A5%E5%B1%B1%E5%B1%95%E6%9C%9B%E5%8F%B0+%E4%BC%8A%E8%B1%86%E3%82%B9%E3%82%AB%E3%82%A4%E3%83%A9%E3%82%A4%E3%83%B3&destination=%E3%82%B9%E3%82%AB%E3%82%A4%E3%83%9D%E3%83%BC%E3%83%88%E4%BA%80%E7%9F%B3%E9%A7%90%E8%BB%8A%E5%A0%B4&travelmode=driving">👀 预览</a>
-        </div>
-      </div>
-    </div>
-
-    <!-- ROUTE B: DIRECT TOMEI LEGS -->
-    <div id="nav-direct" class="hidden">
-      <div class="nav-card">
-        <div class="nav-top">
-          <span class="nav-step orange">第 2B 段・SA名物</span>
-          <div class="nav-title">C2山手隧道 → 大橋JCT(蓝道) → 东名下行 → EXPASA足柄 SA（下り）</div>
-          <span class="tag warn">约 80–90 分</span>
-        </div>
-        <div class="nav-meta">静岡県駿東郡小山町桑木603-18（511小车位，西馆2楼富士山展望露台＋足柄牛名物）。<b>若已在第 2A 段直接点导足柄SA，本段无需重按</b>；走池尻备选或中途重开时点此续导。</div>
-        <div class="route-check"><b>✅ 1秒选线核对：</b>认准全程 <b>「C2中央環状線 → 大橋JCT(蓝道) → 3号渋谷線 → 東名高速」</b> 直达 ｜ ⚠️ 大井松田IC〜足柄SIC 右线昼夜施工封闭，请提前靠左稳妥驶入足柄SA。</div>
-        <div class="nav-actions">
-          <a class="gbtn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=EXPASA%E8%B6%B3%E6%9F%84+%E4%B8%8B%E3%82%8A&travelmode=driving&dir_action=navigate">🧭 一键导至 足柄SA（下り）</a>
-          <a id="leg2b-dir-pre" class="pview" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&origin=%E3%83%9B%E3%83%86%E3%83%AB%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%97%E3%83%A9%E3%82%B6%E6%B1%A0%E8%A2%8B+%E6%9D%B1%E4%BA%AC%E9%83%BD%E8%B1%8A%E5%B3%B6%E5%8C%BA%E6%B1%A0%E8%A2%8B2-10-2&destination=EXPASA%E8%B6%B3%E6%9F%84+%E4%B8%8B%E3%82%8A&travelmode=driving">👀 预览</a>
-        </div>
-      </div>
-
-      <div class="nav-card">
-        <div class="nav-top">
-          <span class="nav-step">第 3 段・建议跳过</span>
-          <div class="nav-title">足柄SA → 沼津港（09:00接人到港已11:39正撞最高峰，强烈建议跳过）</div>
-          <span class="tag err">必撞午市峰值</span>
-        </div>
-        <div class="nav-meta">11/23叠加沼津秋祭，09:00酒店出发到足柄SA已约<b>10:44</b>，再绕沼津港会正撞11:30–13:30最猛排队潮（约2h），建议直接点下方第4段直奔修善寺！</div>
-        <div class="route-check"><b>✅ 1秒选线核对：</b>认准 <b>「新東名 → 長泉沼津IC → 伊豆縦貫道」</b>（全高速零山路）。</div>
-        <div class="nav-actions">
-          <a class="gbtn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E6%B2%BC%E6%B4%A5%E3%81%BF%E3%81%AA%E3%81%A8%E6%96%B0%E9%AE%AE%E9%A4%A8+%E9%9D%99%E5%B2%A1%E7%9C%8C%E6%B2%BC%E6%B4%A5%E5%B8%82%E5%8D%83%E6%9C%AC%E6%B8%AF%E7%94%BA128-1&travelmode=driving&dir_action=navigate">🧭 一键导至 沼津港</a>
-          <a class="pview" target="_blank" rel="noopener" href="#sim">看时间测算</a>
-        </div>
-      </div>
-    </div>
-
-    <!-- LEG 4 (SHARED SHUZENJI) -->
-    <div class="nav-card">
-      <div class="nav-top">
-        <span class="nav-step">第 4 段・一次停好</span>
-        <div class="nav-title">宽道下山直停修善寺 → 「月の庭駐車場」（吃午饭＋逛街零挪车）</div>
-        <span class="tag ok">50车位・专人引导</span>
-      </div>
-      <div class="nav-meta">全天500日元、平地宽道有管理员指挥停放。<b>约13:13一次停好</b>，步行在温泉街吃手打荞麦面/山葵丼，吃完<b>14:08</b>直接逛修善寺免去二次找车位！<b>绝不直接导「修禅寺」本堂</b>（避免钻窄巷）。</div>
-      <div class="route-check"><b>✅ 1秒选线核对：</b>从龟石峠出发认准往 <b>「大仁 / 伊豆の国 / 県道19号」</b> 宽敞双车道下山（路线B认准<b>「伊豆縦貫道 → 修善寺道路」</b>）｜ <span class="no">❌ 绝不往「伊東 / 宇佐美」方向！</span>下长坡挂 <b>低档/B档</b> 发动机制动控速。</div>
-      <div class="nav-tip"><b>现金提醒：</b>经伊豆中央道（200円）或修善寺道路（200円）普通ETC刷不了，副驾备好硬币走<b>「一般」通道</b>！先去 16:00 闭园的修禅寺庭园。</div>
-      <div class="nav-actions">
-        <a class="gbtn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E6%9C%88%E3%81%AE%E5%BA%AD%E9%A7%90%E8%BB%8A%E5%A0%B4+%E4%BF%AE%E5%96%84%E5%AF%BA&travelmode=driving&dir_action=navigate">🧭 一键导至 月の庭駐車場</a>
-        <a class="pview" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E5%B0%8F%E5%B1%B1%E9%A7%90%E8%BB%8A%E5%A0%B4+%E4%BF%AE%E5%96%84%E5%AF%BA&travelmode=driving&dir_action=navigate">备选：小山80位</a>
-      </div>
-    </div>
-
-    <!-- LEG 5 (SHARED INN) -->
-    <div class="nav-card">
-      <div class="nav-top">
-        <span class="nav-step">第 5 段</span>
-        <div class="nav-title">入住泡温泉 → 伊豆长冈温泉 弘法の湯 长冈店</div>
-        <span class="tag ok">约 15 分</span>
-      </div>
-      <div class="nav-meta">静岡県伊豆の国市長岡1110（免费室外停车34台，1房限1车，入住15:00起，含早不含晚）。</div>
-      <div class="route-check"><b>✅ 1秒选线核对：</b>短途约 15 分钟，闭眼选最快蓝线直达旅馆门口即可！</div>
-      <div class="nav-actions">
-        <a class="gbtn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=35.03003,138.93376&travelmode=driving&dir_action=navigate">🧭 一键导至 弘法の湯 长冈店</a>
-        <a class="pview" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E5%BC%98%E6%B3%95%E3%81%AE%E6%B9%AF+%E9%95%B7%E5%B2%A1%E5%BA%97">查看旅馆</a>
-      </div>
-    </div>
-
-    <!-- LEG 6 (3 DINNER QUICK LAUNCH) -->
-    <div class="nav-card">
-      <div class="nav-top">
-        <span class="nav-step orange">第 6 段・晚餐 3 选 1</span>
-        <div class="nav-title">晚餐一键导航（下方有 9 张实拍图＆9 条真实评价）</div>
-        <span class="tag ok">周一均营业</span>
-      </div>
-      <div class="mini-nav-list" style="margin-top:6px">
-        <div class="mini-nav">
-          <div><b>① ひょうたん寿司（步行9分・可小酌）</b><br><span style="font-size:11.5px;color:var(--soft)">16:30–20:00 (LO 19:30) ・ 4.2★(555)</span></div>
-          <a style="background:var(--ok)" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E3%81%B2%E3%82%87%E3%81%86%E3%81%9F%E3%82%93%E5%AF%BF%E5%8F%B8+%E4%BC%8A%E8%B1%86%E9%95%B7%E5%B2%A1%E6%9C%AC%E5%BA%97&travelmode=walking&dir_action=navigate">🚶 步行导航</a>
-        </div>
-        <div class="mini-nav">
-          <div><b>② さわやか 函南店（静冈汉堡排・车程12分）</b><br><span style="font-size:11.5px;color:var(--soft)">10:30–22:00 (LO 21:00) ・ 4.4★(3,946)</span></div>
-          <a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E7%82%AD%E7%84%BC%E3%81%8D%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3%E3%81%95%E3%82%8F%E3%82%84%E3%81%8B+%E5%87%BD%E5%8D%97%E5%BA%97&travelmode=driving&dir_action=navigate">🚗 驾车导航</a>
-        </div>
-        <div class="mini-nav">
-          <div><b>③ あまご茶屋 修善寺温泉店（逛完就近吃）</b><br><span style="font-size:11.5px;color:var(--soft)">11:00–19:00 (LO 18:30) ・ 4.5★(508)</span></div>
-          <a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E3%81%82%E3%81%BE%E3%81%94%E8%8C%B6%E5%B1%8B+%E4%BF%AE%E5%96%84%E5%AF%BA%E6%B8%A9%E6%B3%89%E5%BA%97&travelmode=driving&dir_action=navigate">🚗 驾车导航</a>
-        </div>
-      </div>
-    </div>
-
-    <!-- CO-PILOT LOCKED-ROUTE WITH WAYPOINTS & YAHOO CARNAVI -->
-    <details class="more-nav">
-      <summary>🔒 副驾专用：带经由点「单线锁死版」链接 ＆ 防选错神器推荐（展开）</summary>
-      <div class="alert warn" style="margin-top:10px;font-size:12px">
-        <b>⚠️ 为什么不能在高速高架上插经由点？</b><br>
-        手机版 Google Maps 会把每个经由点当成「经停站」，到达时会<b>暂停语音并弹窗要你手动点『继续』</b>，而且高架桥上的坐标极易吸附到桥下辅路或对向车道！<br>
-        👉 下方 2 条「锁死版」只选了<b>真实免费停车观景点</b>做经由点，点开<b>只有 1 条唯一蓝线</b>（到达经由点请由副驾点「继续」或直接停车拍照）。
-      </div>
-      <div class="mini-nav-list">
-        <div class="mini-nav">
-          <div><b>🔒 锁死全山景：海老名SA → 修善寺（经 箱根峠｜滝知山｜亀石峠）</b><br><span style="font-size:11.5px;color:var(--soft)">3个真实免费停车经由点，100% 锁死小田厚＋箱根新道＋伊豆Skyline＋大仁宽道！</span></div>
-          <div style="display:flex;flex-direction:column;gap:5px;flex-shrink:0;text-align:center">
-            <a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E6%9C%88%E3%81%AE%E5%BA%AD%E9%A7%90%E8%BB%8A%E5%A0%B4+%E4%BF%AE%E5%96%84%E5%AF%BA&waypoints=%E9%81%93%E3%81%AE%E9%A7%85+%E7%AE%B1%E6%A0%B9%E5%B3%A0%7C%E6%BB%9D%E7%9F%A5%E5%B1%B1%E5%B1%95%E6%9C%9B%E5%8F%B0+%E4%BC%8A%E8%B1%86%E3%82%B9%E3%82%AB%E3%82%A4%E3%83%A9%E3%82%A4%E3%83%B3%7C%E3%82%B9%E3%82%AB%E3%82%A4%E3%83%9D%E3%83%BC%E3%83%88%E4%BA%80%E7%9F%B3%E9%A7%90%E8%BB%8A%E5%A0%B4&travelmode=driving&dir_action=navigate">锁死导航</a>
-            <a style="background:var(--indigo)" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&origin=EXPASA%E6%B5%B7%E8%80%81%E5%90%8D+%E4%B8%8B%E3%82%8A&destination=%E6%9C%88%E3%81%AE%E5%BA%AD%E9%A7%90%E8%BB%8A%E5%A0%B4+%E4%BF%AE%E5%96%84%E5%AF%BA&waypoints=%E9%81%93%E3%81%AE%E9%A7%85+%E7%AE%B1%E6%A0%B9%E5%B3%A0%7C%E6%BB%9D%E7%9F%A5%E5%B1%B1%E5%B1%95%E6%9C%9B%E5%8F%B0+%E4%BC%8A%E8%B1%86%E3%82%B9%E3%82%AB%E3%82%A4%E3%83%A9%E3%82%A4%E3%83%B3%7C%E3%82%B9%E3%82%AB%E3%82%A4%E3%83%9D%E3%83%BC%E3%83%88%E4%BA%80%E7%9F%B3%E9%A7%90%E8%BB%8A%E5%A0%B4&travelmode=driving">👀 预览蓝线</a>
-          </div>
-        </div>
-        <div class="mini-nav">
-          <div><b>🔒 锁死大仁宽道下山：亀石峠 → 道の駅 伊豆のへそ → 修善寺</b><br><span style="font-size:11.5px;color:var(--soft)">100% 强制走県道19号大仁侧宽敞双车道，彻底杜绝误入陡急伊东侧！</span></div>
-          <a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E6%9C%88%E3%81%AE%E5%BA%AD%E9%A7%90%E8%BB%8A%E5%A0%B4+%E4%BF%AE%E5%96%84%E5%AF%BA&waypoints=%E9%81%93%E3%81%AE%E9%A7%85+%E4%BC%8A%E8%B1%86%E3%81%AE%E3%81%B8%E3%81%9D&travelmode=driving&dir_action=navigate">锁死导航</a>
-        </div>
-      </div>
-      <div class="alert ok" style="margin-top:10px;font-size:12px">
-        <b>🇯🇵 日本新手强烈建议再装一个免费「Yahoo!カーナビ」做双保险：</b><br>
-        Google Maps 在日本偶尔爱抄小巷，<b>Yahoo!カーナビ（完全免费，支持 CarPlay / Android Auto）</b>原生自带<b>「広い道優先（宽道优先）」</b>＋<b>首都高 JCT 3D 实景车道分叉图</b>！明天主驾用上面的一键导航，副驾手机开 Yahoo!カーナビ 看高速分叉口，完全不怕走错！
-      </div>
-    </details>
-
-    <!-- BONUS: DAY 4 & DAY 5 -->
-    <details class="more-nav">
-      <summary>🗺️ 11/24 西伊豆绝景 ＆ 11/25 羽田T3 一键导航（展开）</summary>
-      <div class="mini-nav-list">
-        <div class="mini-nav">
-          <div><b>达摩山高原展望台（富士山绝景）</b><br><span style="font-size:11.5px;color:var(--soft)">11/24 趁早上晴天先冲（午后可能转雨）</span></div>
-          <a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=34.97573,138.85103&travelmode=driving&dir_action=navigate">一键导航</a>
-        </div>
-        <div class="mini-nav">
-          <div><b>11/24 黄金崎公园（西伊豆断崖＋富士山）</b><br><span style="font-size:11.5px;color:var(--soft)">免费停车120台</span></div>
-          <a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=34.84164,138.76154&travelmode=driving&dir_action=navigate">一键导航</a>
-        </div>
-        <div class="mini-nav">
-          <div><b>11/24 堂岛・天窗洞</b><br><span style="font-size:11.5px;color:var(--soft)">免费停车500台・最晚15:00返程避夜路</span></div>
-          <a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=34.78271,138.76609&travelmode=driving&dir_action=navigate">一键导航</a>
-        </div>
-        <div class="mini-nav">
-          <div><b>11/25 羽田机场第3航站楼（JL089 16:45）</b><br><span style="font-size:11.5px;color:var(--soft)">建议10:00–10:30出发，约2小时5分</span></div>
-          <a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E7%BE%BD%E7%94%B0%E7%A9%BA%E6%B8%AF%E7%AC%AC3%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB&travelmode=driving&dir_action=navigate">一键导航</a>
-        </div>
-      </div>
-    </details>
+  <section id="trips">
+    <div class="k">TRIPS</div><h2>去过与规划中的行程（新→旧）</h2>
+    <div class="chips" id="yearChips" role="group" aria-label="按年份筛选"></div>
+    <div class="grid" id="tripGrid"></div>
   </section>
-
-  <!-- 1. IZU SKYLINE ANALYSIS -->
-  <section id="skyline">
-    <div class="sec-head">
-      <div><div class="sec-k">SCENIC ROUTE EVALUATION</div><h2>池袋 → 伊豆，能走「伊豆スカイライン」看富士山吗？</h2></div>
-      <span class="tag ok">结论：完全能走・超推荐 ◎</span>
-    </div>
-
-    <div class="card">
-      <div class="alert ok" style="margin-bottom:10px">
-        <b>✅ 为什么 11/23 走伊豆スカイライン是「神级决策」？</b>
-        <ul>
-          <li><b>锁死晴天富士山</b>：11/23 伊豆预报<b>全天快晴 0% 降水</b>，而 <b>11/24 午后开始转雨</b>！把富士山绝景提前放到 11/23 路上看，完全不赌次日天气！</li>
-          <li><b>反而躲开东名施工</b>：在<b>厚木IC</b>切入「小田原厚木道路 → 箱根新道 → 熱海峠IC」，<b>完美绕开东名下行「大井松田〜足柄」右线封闭施工</b>，且 11/23 小田厚下行无 NEXCO 拥堵预测！</li>
-          <li><b>09:00 接人依然从容不赶</b>：跳过沼津港排队 2 小时，换成海老名SA(30分)＋伊豆Skyline(50分)，<b>13:13 一次停好修善寺月の庭駐車場</b>吃午饭、<b>14:08 开逛修善寺</b>（距 16:00 庭园闭园还有近 2 小时，距 16:36 日落还有 2 小时 28 分钟！）。</li>
-        </ul>
-      </div>
-
-      <div class="pgrid">
-        <div class="pitem" data-cap="伊豆スカイライン「池の向展望台」远眺雪顶富士山与骏河湾（图源：静冈县道路公社）">
-          <img src="img/skyline-fuji.jpg" alt="伊豆スカイライン 池の向展望台 富士山" loading="lazy">
-          <div class="pcap">🗻 池の向展望台・富士山</div>
-        </div>
-        <div class="pitem" data-cap="伊豆スカイライン「滝知山展望台」俯瞰相模湾与蔚蓝海景（免费45车位）">
-          <img src="img/skyline-sea.jpg" alt="伊豆スカイライン 滝知山展望台 相模湾" loading="lazy">
-          <div class="pcap">🌊 滝知山展望台・双海</div>
-        </div>
-        <div class="pitem" data-cap="伊豆スカイライン山脊双车道实景：路面宽敞平整、标线清晰，白天晴天新手稳开完全没问题">
-          <img src="img/skyline-road.jpg" alt="伊豆スカイライン 路面实景" loading="lazy">
-          <div class="pcap">🛣️ 宽敞双车道实景</div>
-        </div>
-      </div>
-
-      <div class="sky-points">
-        <div class="skyp"><b>① 上山怎么选最稳？</b> 从小田原西IC接<b>「箱根新道（免费，16.4km/18分）」</b>一路上坡到箱根峠，再经県道20号（十国峠）至<b>熱海峠IC</b>。箱根新道只是下坡考刹车，<b>我们是去程上坡，自动挡非常好开！</b>想更少大车、多看芦之湖＋富士山全景，也可升级走<b>「アネスト岩田ターンパイク箱根 → 大観山展望台」</b>（普通车 900 日元现金/ETCX，弯更缓更爽）。</div>
-        <div class="skyp"><b>② 富士山＆双海停哪拍？</b> 进入熱海峠IC仅 3.1km 即达<b>「滝知山展望台 / 滝知山園地」</b>（免费45车位，东侧看热海相模湾、西侧看富士山＆骏河湾），继续开到<b>「西丹那駐車場」「池の向駐車場」</b>都有清晰富士山观景台。<b>⚠️ 注意：</b>「スカイポート亀石」餐厅已于2021年停业，目前仅留免费停车场、干净洗手间和自动贩卖机，<b>吃东西请在海老名SA解决！</b></div>
-        <div class="skyp"><b>③ 下山选哪个出口最适合新手？</b> 锁定<b>「亀石峠IC」</b>下山，走<b>「県道19号（宇佐美大仁道路・往大仁/伊豆长冈方向）」</b>！大仁侧原本是旧收费道，全程双向双车道宽敞好走（伊东宇佐美侧才陡急，千万别走错方向）。下长坡切记<b>挂低档/B档用发动机制动</b>控速 40–50 km/h，后方若有本地快车/机车，遇到避让带打左灯靠边让一下即可！</div>
-        <div class="skyp"><b>④ 2025年10月起最新收费＆天气保底：</b> 伊豆スカイライン已改为4收费站制，<b>熱海峠 ↔ 亀石峠 普通车 500日元</b>，支持<b>现金或提前注册的 ETCX（普通 ETC 不能刷！）</b>。如果明天临时起大雾/大风看不清山路，在「厚木IC」继续直走东名即可秒切<b>路线B（足柄SA＋新东名零山路）</b>！</div>
-      </div>
-    </div>
+  <section id="cal">
+    <div class="k">CALENDAR</div><h2>全年日历</h2>
+    <div class="cal-nav"><button id="prevY" aria-label="上一年">‹</button><b id="calY"></b><button id="nextY" aria-label="下一年">›</button></div>
+    <div class="months" id="months"></div>
+    <div class="legend"><b style="background:var(--accent)"></b>已出行<b style="background:var(--ok)"></b>已规划<b style="background:var(--card2);outline:1px dashed var(--accent)"></b>待规划<b style="outline:2px solid var(--warn)"></b>今天</div>
+    <div class="pop" id="pop" aria-live="polite"></div>
   </section>
-
-  <!-- 2. HIGHWAY SA SPECIALTIES -->
-  <section id="sapa">
-    <div class="sec-head">
-      <div><div class="sec-k">HIGHWAY SA GOURMET</div><h2>沿途高速休息站（SA）必吃名物清单</h2></div>
-      <span class="tag ok">已排入行程休整</span>
-    </div>
-
-    <div class="sa-grid">
-      <div class="sa-card">
-        <div class="sa-head">
-          <div>
-            <h3>🍈 EXPASA海老名（下り）</h3>
-            <div style="font-size:11.5px;color:var(--soft)">路线A必停 ・ 528小车位 ・ 厚木IC前一站</div>
-          </div>
-          <span class="tag ok">人气No.1</span>
-        </div>
-        <img class="sa-img" src="img/ebina-melonpan.jpg" alt="EXPASA海老名下り ぽるとがる 哈密瓜面包" data-cap="EXPASA海老名（下り）名物「ぽるとがる」窑烤海老名哈密瓜面包：酥脆饼干皮＋翠绿瓜香软芯" loading="lazy">
-        <ul class="sa-list">
-          <li><b>① ぽるとがる「窑烤海老名哈密瓜面包」</b>（6:00–20:00｜约300–500円）：创下48小时卖2.7万个吉尼斯纪录的全国级名物，外酥内绿香甜！</li>
-          <li><b>② 小田原吉匠「炸竹荚鱼（鯵の唐揚げ）」</b>（约300円/串）：就在哈密瓜面包店隔壁！日本唐扬最高金赏，连骨头酥脆吃完，推荐盐味/柚子胡椒/青苔味。</li>
-          <li><b>③ 海老名茶屋「えびえび焼き」</b>（约680円）：下り线限定名物，塞满整只Q弹大虾的章鱼烧风味热小吃！</li>
-          <li><b>④ Calbee Kitchen（7:00–21:00）</b>：现炸温热薯片（必试静冈限定樱花虾盐味），上车垫肚子神器。</li>
-        </ul>
-      </div>
-
-      <div class="sa-card">
-        <div class="sa-head">
-          <div>
-            <h3>🗻 EXPASA足柄（下り）</h3>
-            <div style="font-size:11.5px;color:var(--soft)">路线B必停 ・ 511小车位 ・ 御殿场山脚</div>
-          </div>
-          <span class="tag blue">零山路备选</span>
-        </div>
-        <ul class="sa-list">
-          <li><b>① 西馆 2F「富士山展望露台」</b>（免费）：走路线B不走天际线时，上午在2楼露台就能正对超大富士山合影！</li>
-          <li><b>② 足柄牛汉堡排＆御殿鸡蛋蛋包饭</b>：采用丹泽名水育成的神奈川品牌「足柄牛」与地元「御殿たまご」，美食广场24小时好停好吃。</li>
-          <li><b>③ 金太郎芝士热狗＆海鲜わっぱ饭</b>：足柄山传说主题限定小食，适合快速补给。</li>
-          <li><b>④ 足柄浪漫馆「あしがら湯」＆足汤咖啡</b>：长途驾驶若犯困可小憩泡足汤（10:00起）。</li>
-        </ul>
-        <div class="alert warn" style="margin-top:10px;font-size:12px">
-          <b>💡 选站提示：</b>走<b>伊豆Skyline线</b>从厚木IC就下东名了，不会经过足柄SA，所以直接在<b>海老名SA（下り）</b>吃名物＋上洗手间最顺路！走<b>新东名直达线</b>则在<b>足柄SA（下り）</b>休整。
-        </div>
-      </div>
-    </div>
+  <section id="hope">
+    <div class="k">LOOKING FORWARD</div><h2>期待：全年每半个月一个主题</h2>
+    <p class="note" style="margin:0 0 12px">只放灵感，不排行程。全部从滝不動出发单程约 90 分钟内、走路轻松（适合孕期慢走），驾车时间是概算，出发前用 Google Maps 确认；花期、活动日期每年会变，以官方为准。</p>
+    <div class="chips" id="monthChips" role="group" aria-label="按月份筛选"></div>
+    <div class="hope" id="hopeGrid"></div>
+    <p class="note">照片：来自 Wikimedia Commons，注明作者与授权；尚未取回的位置暂用色块占位。</p>
   </section>
-
-  <!-- 3. 3 DINNER RECOMMENDATIONS WITH 9 REAL PHOTOS & 9 REVIEWS -->
-  <section id="dinner">
-    <div class="sec-head">
-      <div><div class="sec-k">DINNER 3 PICKS · 9 PHOTOS · 9 REVIEWS</div><h2>伊豆长冈・晚餐 3 家精选（11/23 周一均营业）</h2></div>
-      <span class="tag ok">点击任意图片放大</span>
-    </div>
-
-    <div class="alert warn" style="margin-bottom:12px">
-      <b>🍴 3 家怎么选一眼看懂：</b>
-      ① 想<b>停好车步行吃饭、司机也能喝一杯</b> → 选 <b>ひょうたん寿司</b>（今晚电话订位）；
-      ② 想<b>打卡静冈限定神店＋泡完温泉晚点吃也不怕关门</b> → 选 <b>さわやか 函南店</b>（LO 21:00，提前用手机取号）；
-      ③ 想<b>逛完修善寺顺路吃 4.5★ 在地乡土名物</b> → 选 <b>あまご茶屋 修善寺温泉店</b>（17:00早晚餐，LO 18:30）。
-    </div>
-
-    <!-- RESTAURANT 1 -->
-    <article class="rest-card top-pick">
-      <div class="rest-top">
-        <div>
-          <span class="tag ok">推荐 ① ・ 步行9分可小酌</span>
-          <span class="tag blue">11/23 周一营业</span>
-          <h3 class="rest-name">ひょうたん寿司 伊豆長岡本店（老字号地鱼寿司）</h3>
-        </div>
-        <span class="rest-rating">★ 4.2（555 条评价）</span>
-      </div>
-
-      <div class="rest-meta">
-        <span>📍 <b>距弘法の湯：</b>步行 9 分钟 / 车程 2 分（停车23台）</span>
-        <span>🕒 <b>晚餐：</b>16:30–20:00（LO 19:30・周四休）</span>
-        <span>💴 <b>人均：</b>约 2,500–4,500 日元（支持刷卡/PayPay）</span>
-        <span>📞 <b>电话：</b>055-948-0733</span>
-      </div>
-
-      <p class="rest-desc">昭和35年（1960年）创业的温泉街老铺，以<b>赤醋寿司饭</b>和每日从<b>沼津港直送的新鲜地鱼</b>（活竹荚鱼アジ、金枪鱼中腹、星鳗、海胆）闻名。店内79席含日式庭园窗景座敷，停好车在旅馆泡完汤慢悠悠走过去，司机终于能放心喝一杯！</p>
-
-      <div class="pgrid">
-        <div class="pitem" data-cap="ひょうたん寿司：先代传承特制木盘「平安」豪华寿司＆刺身拼盘（官方实拍）">
-          <img src="img/hyoutan-1.jpg" alt="ひょうたん寿司 招牌平安拼盘" loading="lazy">
-          <div class="pcap">招牌「平安」寿司刺身盘</div>
-        </div>
-        <div class="pitem" data-cap="ひょうたん寿司：骏河湾新鲜地鱼赤醋握寿司，大块星鳗・金枪鱼・厚烧玉子（官方实拍）">
-          <img src="img/hyoutan-2.jpg" alt="ひょうたん寿司 地鱼握寿司" loading="lazy">
-          <div class="pcap">骏河湾地鱼赤醋握寿司</div>
-        </div>
-        <div class="pitem" data-cap="ひょうたん寿司：宽敞和式座敷与窗外日式坪庭，适合4人朋友聚餐（官方实拍）">
-          <img src="img/hyoutan-3.jpg" alt="ひょうたん寿司 窗景座敷" loading="lazy">
-          <div class="pcap">窗景和式座敷＆坪庭</div>
-        </div>
-      </div>
-
-      <div class="rev-box">
-        <div class="rev">
-          <div class="rh"><b>💬 食客评价 1 ｜ Tomomasa Dei（Retty・晚餐）</b><span>好评推荐</span></div>
-          外观木石剪定非常气派，原以为价格很高，进店宽敞舒适，窗边座敷还能欣赏日式坪庭。点了「店长おまかせ寿司（约3,500円）」含12贯握寿司＋鲜鱼骨汤＋茶碗蒸，水准很棒！
-        </div>
-        <div class="rev">
-          <div class="rh"><b>💬 食客评价 2 ｜ すけ / ムーミン３（4travel・★4.5–5.0）</b><span>高性价比</span></div>
-          离沼津港近，每天现采新鲜鱼货。晚饭点的「松寿司（约2,640円）」堪称绝品，而且所有寿司套餐都附茶碗蒸和清汤，有着料亭般的高级感但价格非常亲民。
-        </div>
-        <div class="rev">
-          <div class="rh"><b>💬 食客评价 3 ｜ mindoo（4travel・★4.0）</b><span>备选救星</span></div>
-          原本想去吃さわやか但排队太夸张，临时改来这家。17点刚过不用等就入座（离开时门口已开始排队）。店员热情亲切、对游客很友好，寿司好吃到非常满足！
-        </div>
-      </div>
-
-      <div class="rest-btns">
-        <a class="rb-walk" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E3%81%B2%E3%82%87%E3%81%86%E3%81%9F%E3%82%93%E5%AF%BF%E5%8F%B8+%E4%BC%8A%E8%B1%86%E9%95%B7%E5%B2%A1%E6%9C%AC%E5%BA%97&travelmode=walking&dir_action=navigate">🚶 一键步行导航</a>
-        <a class="rb-map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E3%81%B2%E3%82%87%E3%81%86%E3%81%9F%E3%82%93%E5%AF%BF%E5%8F%B8+%E4%BC%8A%E8%B1%86%E9%95%B7%E5%B2%A1%E6%9C%AC%E5%BA%97">📍 Google Maps</a>
-        <a class="rb-tel" href="tel:055-948-0733">📞 055-948-0733 订位</a>
-      </div>
-    </article>
-
-    <!-- RESTAURANT 2 -->
-    <article class="rest-card">
-      <div class="rest-top">
-        <div>
-          <span class="tag warn">推荐 ② ・ 静冈必吃国民神店・夜场最稳</span>
-          <span class="tag blue">11/23 周一营业</span>
-          <h3 class="rest-name">炭焼きレストラン さわやか 函南店（碳烤拳头汉堡排）</h3>
-        </div>
-        <span class="rest-rating">★ 4.4（3,946 条评价）</span>
-      </div>
-
-      <div class="rest-meta">
-        <span>📍 <b>距弘法の湯：</b>开车约 12–14 分钟（全平路・免费65车位）</span>
-        <span>🕒 <b>营业：</b>10:30–22:00（LO 21:00・周四休）</span>
-        <span>💴 <b>人均：</b>约 1,800–2,500 日元（支持刷卡）</span>
-        <span>📱 <b>手机取号：</b>支持官网/LINE「スマホで受付発券」</span>
-      </div>
-
-      <p class="rest-desc"><b>静冈县外绝吃不到</b>的传奇炭烤牛肉汉堡排！招牌<b>「げんこつハンバーグ 250g（¥1,680）」</b>由店员在桌边对半切开按在滚烫牛形铁板上滋滋冒烟，必配<b>洋葱酱（オニオンソース）</b>＋隐藏吃法<b>「天日塩＆きざみわさび（¥150）」</b>！营业到 22:00，先回旅馆泡完汤 19:30 再开车去也稳稳吃上。</p>
-
-      <div class="pgrid">
-        <div class="pitem" data-cap="炭焼きレストランさわやか：滋滋冒烟的招牌250g「げんこつハンバーグ」碳烤拳头汉堡排（官方图）">
-          <img src="img/sawayaka-1.jpg" alt="さわやか 拳头汉堡排铁板" loading="lazy">
-          <div class="pcap">招牌250g碳烤拳头汉堡排</div>
-        </div>
-        <div class="pitem" data-cap="さわやか函南店食客实拍：桌边现切粉嫩半熟100%牛肉切面＋淋满灵魂洋葱酱（4travel实拍）">
-          <img src="img/sawayaka-2.jpg" alt="さわやか 函南店 半熟切面洋葱酱" loading="lazy">
-          <div class="pcap">食客实拍：半熟爆汁切面</div>
-        </div>
-        <div class="pitem" data-cap="さわやか：300g厚切碳烤牛排（厚切りさわやかステーキ ¥3,800），配香甜烤蔬菜（官方图）">
-          <img src="img/sawayaka-3.jpg" alt="さわやか 厚切碳烤牛排" loading="lazy">
-          <div class="pcap">300g 厚切碳烤牛排</div>
-        </div>
-      </div>
-
-      <div class="rev-box">
-        <div class="rev">
-          <div class="rh"><b>💬 食客评价 1 ｜ Motoaki.K（Retty・2026/10 函南店实访）</b><span>手机排号超省心</span></div>
-          现在支持手机/QR实时看排到第几号，可以先去周边玩再掐点回来几乎零干等！100%牛肉半熟多汁又软嫩，和别家完全不在一个次元，还能和热情店员一起「干杯」气氛超棒。
-        </div>
-        <div class="rev">
-          <div class="rh"><b>💬 食客评价 2 ｜ N.HONMA（Retty・函南店晚餐）</b><span>洋葱酱灵魂搭配</span></div>
-          必点拳头汉堡排＋洋葱酱！上桌10分钟店员当面切开淋酱汁，肉感扎实爆汁，连配菜南瓜、胡萝卜、土豆、西兰花都很甜！提醒：祝日人气超旺，务必提前查官网实时等待时间。
-        </div>
-        <div class="rev">
-          <div class="rh"><b>💬 食客评价 3 ｜ 古谷真知子 / S.ITAKURA（Retty・2026/06）</b><span>点单秘籍</span></div>
-          酱汁可以选洋葱酱＋多蜜酱双拼，若不喜欢太生还能免费要一块烫石（ペレット）自己煎到喜欢的熟度；函南店通常比御殿场店好排得多，晚上错峰性价比拉满！
-        </div>
-      </div>
-
-      <div class="rest-btns">
-        <a class="rb-nav" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E7%82%AD%E7%84%BC%E3%81%8D%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3%E3%81%95%E3%82%8F%E3%82%84%E3%81%8B+%E5%87%BD%E5%8D%97%E5%BA%97&travelmode=driving&dir_action=navigate">🚗 一键驾车导航</a>
-        <a class="rb-map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E7%82%AD%E7%84%BC%E3%81%8D%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3%E3%81%95%E3%82%8F%E3%82%84%E3%81%8B+%E5%87%BD%E5%8D%97%E5%BA%97">📍 Google Maps</a>
-        <a class="rb-tel" target="_blank" rel="noopener" href="https://www.genkotsu-hb.com/shop/detail/236">📱 实时等位 / 手机取号</a>
-      </div>
-    </article>
-
-    <!-- RESTAURANT 3 -->
-    <article class="rest-card">
-      <div class="rest-top">
-        <div>
-          <span class="tag ok">推荐 ③ ・ 4.5★最高分・修善寺顺路早晚餐</span>
-          <span class="tag blue">11/23 周一营业</span>
-          <h3 class="rest-name">あまご茶屋 修善寺温泉店（红姬鳟鱼＆现磨本山葵）</h3>
-        </div>
-        <span class="rest-rating">★ 4.5（508 条评价）</span>
-      </div>
-
-      <div class="rest-meta">
-        <span>📍 <b>位置：</b>修善寺温泉街入口（免费6车位・距旅馆15分）</span>
-        <span>🕒 <b>营业：</b>11:00–19:00（LO 18:30・周三休）</span>
-        <span>💴 <b>人均：</b>约 1,800–2,600 日元（支持刷卡/QR）</span>
-        <span>📞 <b>电话：</b>0558-73-2388（19席建议预约）</span>
-      </div>
-
-      <p class="rest-desc">天城清流「下山养鱼场」直营专门店！主打静冈食精选认证<b>「伊豆天城 紅姫あまご（红姬鳟鱼）」</b>，完全没有川鱼腥味，油脂丰润如顶配三文鱼！招牌<b>红姬鳟鱼＆黄金鱼籽亲子盖饭（¥2,178）</b>与<b>现磨天城本山葵丼定食（¥2,057）</b>。<b>极佳动线：</b>16:36 日落逛完竹林刚好 17:00 直接吃早晚餐，吃完15分钟回旅馆泡汤到睡觉！</p>
-
-      <div class="pgrid">
-        <div class="pitem" data-cap="あまご茶屋：招牌「紅姫あまごの漬け丼（¥2,178）」清流红姬鳟鱼刺身＋爆汁黄金鱼籽（官方图）">
-          <img src="img/amago-1.jpg" alt="あまご茶屋 红姬鳟鱼漬け丼" loading="lazy">
-          <div class="pcap">红姬鳟鱼＆黄金鱼籽丼</div>
-        </div>
-        <div class="pitem" data-cap="あまご茶屋：「わさび丼定食（¥2,057）」附整根自家栽培天城本山葵现磨＋天妇罗（官方图）">
-          <img src="img/amago-2.jpg" alt="あまご茶屋 现磨天城本山葵丼定食" loading="lazy">
-          <div class="pcap">现磨天城本山葵丼定食</div>
-        </div>
-        <div class="pitem" data-cap="あまご茶屋 修善寺温泉店街景实拍：就在温泉街入口主街，旁边牙科后方备有免费停车位（伊豆市观光协会）">
-          <img src="img/amago-3.jpg" alt="あまご茶屋 修善寺温泉店外观" loading="lazy">
-          <div class="pcap">修善寺温泉店实景外观</div>
-        </div>
-      </div>
-
-      <div class="rev-box">
-        <div class="rev">
-          <div class="rh"><b>💬 食客评价 1 ｜ あつ（じゃらん・2026/02 实访・★5.0）</b><span>全都超好吃</span></div>
-          提前电话预约去的，稍微早到店员很贴心邀我们进店坐着等。点了红姬鳟鱼丼、鳟鱼荞麦面和蒲烧，每一道都非常美味！季节限定的山葵花天妇罗微辛惊艳，高峰易满座强烈建议预约。
-        </div>
-        <div class="rev">
-          <div class="rh"><b>💬 食客评价 2 ｜ kabincube（note・2026/10 实访・17:00晚餐）</b><span>17点错峰体验</span></div>
-          下午5点到店点招牌「红姫あまごの漬け丼」，鱼肉脂香丰盈发光，顶上的黄金鳟鱼籽浓郁爆汁，搭配自家农园本山葵绝配！还加点了山葵可乐饼和山葵奶昔，清爽解腻。
-        </div>
-        <div class="rev">
-          <div class="rh"><b>💬 食客评价 3 ｜ まさ / いりおもてやまねこ（4travel・★4.0）</b><span>地产地消满分</span></div>
-          看美食节目来打卡的！特制酱汁腌过的红姬鳟鱼毫无腥味，顶着亮晶晶的黄金鱼籽，自己手磨新鲜天城山葵拌饭，满满修善寺独一份的乡土满足感！
-        </div>
-      </div>
-
-      <div class="rest-btns">
-        <a class="rb-nav" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=%E3%81%82%E3%81%BE%E3%81%94%E8%8C%B6%E5%B1%8B+%E4%BF%AE%E5%96%84%E5%AF%BA%E6%B8%A9%E6%B3%89%E5%BA%97&travelmode=driving&dir_action=navigate">🚗 一键驾车导航</a>
-        <a class="rb-map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E3%81%82%E3%81%BE%E3%81%94%E8%8C%B6%E5%B1%8B+%E4%BF%AE%E5%96%84%E5%AF%BA%E6%B8%A9%E6%B3%89%E5%BA%97">📍 Google Maps</a>
-        <a class="rb-tel" href="tel:0558-73-2388">📞 0558-73-2388 订位</a>
-      </div>
-    </article>
-  </section>
-
-  <!-- 4. SCHEDULE SIMULATOR (09:00 HOTEL ARRIVAL ANCHOR) -->
-  <section id="sim">
-    <div class="sec-head">
-      <div><div class="sec-k">TIMELINE · 09:00 HOTEL PICKUP</div><h2>按 09:00 抵达池袋酒店｜行程时间轴模拟</h2></div>
-      <span id="verdict-pill" class="tag ok">余裕充足 ◎</span>
-    </div>
-
-    <div class="presets">
-      <button class="pbtn on" data-preset="planS" type="button">
-        <div class="top"><span class="name">方案 S：伊豆Skyline绝景</span><span class="tag ok">最推荐 ◎</span></div>
-        <div class="desc">07:55 滝不動 → 09:00 池袋西口接人 → 海老名SA名物 → 伊豆天际线富士山 → 13:13 修善寺午饭 → 14:08 开逛</div>
-      </button>
-      <button class="pbtn" data-preset="planC" type="button">
-        <div class="top"><span class="name">方案 C：新东名零山路</span><span class="tag ok">最省心 ◎</span></div>
-        <div class="desc">07:55 滝不動 → 09:00 池袋西口接人 → 足柄SA名物＆富士山 → 新东名直奔伊豆 → 13:09 修善寺 → 15:00 入住</div>
-      </button>
-      <button class="pbtn" data-preset="planA" type="button">
-        <div class="top"><span class="name">方案 A：硬塞沼津港对照</span><span class="tag err">偏紧 ✕</span></div>
-        <div class="desc">07:55 滝不動 → 09:00 接人 → 足柄SA → 11:39 沼津港撞祝日祭典峰值排2h → 15:00入住后再去修善寺天已黑</div>
-      </button>
-    </div>
-
-    <div class="card">
-      <div class="ctrl">
-        <div>
-          <div class="ctrl-row"><span>抵达池袋酒店时间（已按09:00设计）</span><b id="dep-out" class="mono">09:00</b></div>
-          <input id="dep-slider" type="range" min="515" max="600" step="5" value="540">
-          <div class="ctrl-row" style="font-size:11px;color:var(--soft)"><span>08:35</span><span>滝不動建议 <b id="sjk-hint">07:55</b> 发车</span><span>10:00</span></div>
-        </div>
-        <div>
-          <select id="route-mode">
-            <option value="skyline" selected>🏔️ 海老名SA＋伊豆Skyline富士山线</option>
-            <option value="direct">⚡ 足柄SA＋新东名直达（零山路）</option>
-            <option value="numazu">🐟 足柄SA＋绕道沼津港（易排队）</option>
-          </select>
-        </div>
-        <div style="display:grid;gap:6px">
-          <select id="traffic-mode">
-            <option value="nexco" selected>NEXCO官方预测（9–13时 绫濑轻堵）</option>
-            <option value="smooth">超顺畅（全线 +0分）</option>
-            <option value="accident">叠加事故/缓行（额外 +30分）</option>
-          </select>
-          <label><input id="opt-first" type="checkbox" checked> 15点前到则先逛修善寺</label>
-        </div>
-      </div>
-
-      <div class="kpis">
-        <div class="kpi"><div class="kl">池袋酒店接人</div><div id="k-sjk" class="kv">--:--</div><div id="k-dep-s" class="ks">07:55 滝不動发车</div></div>
-        <div class="kpi"><div class="kl">东名绫濑瓶颈</div><div id="k-tomei" class="kv">--</div><div id="k-tomei-s" class="ks">--</div></div>
-        <div class="kpi"><div class="kl">修善寺日落前</div><div id="k-light" class="kv">--</div><div id="k-garden" class="ks">--</div></div>
-        <div class="kpi"><div class="kl">累计驾驶 / 路线亮点</div><div id="k-drv" class="kv">--</div><div id="k-num" class="ks">--</div></div>
-      </div>
-
-      <div class="gantt-wrap">
-        <div class="gantt-axis" id="g-axis"></div>
-        <div class="gantt-track" id="g-track"></div>
-        <div class="legend">
-          <span><i class="dot" style="background:#2b6cb0"></i>驾驶</span>
-          <span><i class="dot" style="background:#b7791f"></i>接人/SA名物</span>
-          <span><i class="dot" style="background:#c2542a"></i>用餐</span>
-          <span><i class="dot" style="background:#2f855a"></i>观景/修善寺/旅馆</span>
-          <span><i class="dot" style="background:#b91c1c"></i>16:36 日落红线</span>
-        </div>
-      </div>
-
-      <ul class="tl" id="tl-list"></ul>
-    </div>
-  </section>
-
-  <!-- 5. HIGHWAY CONGESTION & RISKS -->
-  <section id="traffic">
-    <div class="sec-head">
-      <div><div class="sec-k">TRAFFIC &amp; RISKS</div><h2>11/23 官方高速拥堵预测＆新手避坑</h2></div>
-    </div>
-
-    <div class="alert err" style="margin-bottom:10px">
-      <b class="t">🚨 11/23 两大官方刚性管制（改去池袋反而更顺！）</b>
-      <ul>
-        <li><b>首都高 11号台场线（彩虹大桥）04:00–14:00 全线封路</b>（自行车赛）：千叶进池袋走<b>外环道→C2中央环状线（西池袋出口）</b>或<b>京叶道→7号小松川线→5号池袋线</b>，全程在彩虹大桥以北，<b>完全不受封路影响</b>！</li>
-        <li><b>东名高速下行「大井松田IC 〜 足柄SIC」右线昼夜连续封闭施工</b>（至12/18）：<b>走方案S（厚木IC切小田原厚木道路→伊豆Skyline）直接完美避开！</b>若走方案C直行东名，请提前靠左勿抢行。</li>
-      </ul>
-    </div>
-
-    <div class="card" style="margin-bottom:10px">
-      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:6px">
-        <b style="font-size:14px">东名高速 11/23 逐小时拥堵(km)：蓝＝去程下行 ｜ 红＝对向返程上行</b>
-        <span class="tag warn">11/21–23 不适用 ETC 休日割引</span>
-      </div>
-      <div class="cchart" id="c-chart"></div>
-      <div class="caxis" id="c-axis"></div>
-      <p style="margin:8px 0 0;font-size:12.5px;color:var(--soft)">
-        ✅ <b>09:00 接人依然很稳</b>：首都高官方评定 11/23 全天<b>「拥堵较少」</b>；07:55 发车 <b>09:00 抵池袋</b>，全员多睡 25 分钟！09:10 装完车经 6 分钟外的<b>西池袋入口</b>直入 C2→东名，约 <b>09:55 过绫濑</b>（仅微堵约 +13 分钟，仅比早半小时多 2 分钟！）；且 <b>小田原厚木道路下行</b> 无拥堵预测，30km 返程大堵车全在对向上行！
-      </p>
-    </div>
-
-    <div id="risk-wrap"></div>
-  </section>
-
-  <!-- 6. CHECKLIST -->
-  <section id="todo">
-    <div class="sec-head">
-      <div><div class="sec-k">CHECKLIST</div><h2>今晚 〜 明早 协同准备清单（可勾选）</h2></div>
-      <span id="chk-stat" class="tag ok">0 / 8</span>
-    </div>
-    <div class="card" id="chk-wrap"></div>
-  </section>
-
 </main>
-
-<footer>
-  <div class="wrap">
-    2026.11.23 东京 → 伊豆Skyline → 伊豆长冈自驾攻略 ｜ 数据参考 NEXCO中日本・首都高・静冈县道路公社及各餐厅官网<br>
-    行驶中请勿操作手机，切换下一段导航全部交给副驾操作
-  </div>
-</footer>
-
-<div class="lb" id="lightbox">
-  <button class="lb-close" id="lb-close" type="button">✕ 关闭</button>
-  <img id="lb-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="放大预览">
-  <div class="lb-cap" id="lb-cap"></div>
-</div>
-<div id="toast" class="toast">已复制微信群确认文案，去粘贴吧！</div>
-
+<footer>数据在 <code>hub/data.js</code> ・ 新增行程请更新它（见 trip-page-builder Skill）</footer>
+<script src="hub/data.js"></script>
+<script src="hub/photos.js"></script>
 <script>
-const CONGESTION = [
-  {h:'07时',d:0,u:0},{h:'08时',d:2,u:0},{h:'09时',d:6,u:0},{h:'10时',d:8,u:0},
-  {h:'11时',d:10,u:0},{h:'12时',d:8,u:0},{h:'13时',d:4,u:2},{h:'14时',d:0,u:5},
-  {h:'15时',d:0,u:15},{h:'16时',d:0,u:22},{h:'17时',d:0,u:28},{h:'18时',d:0,u:30}
-];
-
-const RISKS = [
-  {lvl:'err',tag:'高风险',cat:'大桥JCT＆山手隧道',t:'从西池袋进8.4km山手隧道后，在大橋JCT误直走去品川或误走红道去都心',p:'牢记2句口诀：①过富ヶ谷出口见「大橋JCT・3号渋谷線・東名」LED牌靠右进螺旋；②螺旋爬坡(40km/h)死守左侧「🔵蓝色车道（東名・用賀）」！若真怕钻隧道，点第2A段右侧「零隧道:池尻入口」沿山手通直下即可。'},
-  {lvl:'err',tag:'高风险',cat:'首都高ETC＆封路',t:'西池袋/池尻均为紫色ETC专用入口（现金不可进）＋ 11号彩虹大桥 04–14时封路',p:'发车前确认ETC卡插紧；滝不動→池袋全程在彩虹大桥以北（外环道→C2或京叶道→7号线→5号线），绝不走湾岸线！'},
-  {lvl:'err',tag:'高风险',cat:'现金收费站',t:'伊豆Skyline(500円) / 伊豆中央道(200円) / 修善寺道路(200円) 普通ETC不可用！',p:'中控台备足 2,500–3,000 日元（500円/100円硬币＋千円纸币），副驾专职递钱走「一般/现金」通道（若提前注册过ETCX可用）。'},
-  {lvl:'warn',tag:'中风险',cat:'山路下坡＆让车',t:'伊豆Skyline 龟石峠下山（県道19号大仁侧）长下坡＋本地快车',p:'大仁侧为宽敞双车道，下坡挂低档/B档用发动机制动控速 40–50km/h，勿长踩脚刹；遇后方快车在避让带靠边让行。大雾随时在厚木IC改走路线B（零山路）！'},
-  {lvl:'warn',tag:'中风险',cat:'池袋装车＆晚餐',t:'Hotel Starplaza 仅3个预约车位、装车超5分易违停 ＋ 祝日晚上无预约没位',p:'08:50 提前10分钟叫朋友下楼到「劇場通り」大路边3分钟快装；若等超5分钟直接拐进337m外「東京芸術劇場駐車場」（100台平面・310円/30分）；晚餐ひょうたん寿司/あまご茶屋今晚电话订位，さわやか明天手机取号！'},
-  {lvl:'warn',tag:'中风险',cat:'修善寺窄巷＆日落',t:'直接导修禅寺易钻窄巷 ＋ 16:36天黑・11/24午后转雨',p:'第4段已锁定平地宽敞＋管理员引导的「月の庭駐車場」（13:13 一次停好吃午饭＋逛街零挪车）；11/23快晴走Skyline先锁死富士山绝景，再赶16:00前逛完修禅寺庭园！'}
-];
-
-const TODOS = [
-  {id:'t1',who:'全员',tx:'确认集合点＆路线：09:00 Hotel Starplaza Ikebukuro（池袋2-10-2・C6口）→ 选【方案S 海老名SA＋伊豆Skyline富士山】还是【方案C 足柄SA＋零山路】'},
-  {id:'t2',who:'全员',tx:'拍板晚餐 3 选 1：① ひょうたん寿司(055-948-0733今晚订位) / ② さわやか函南店(明天手机取号) / ③ あまご茶屋(0558-73-2388)'},
-  {id:'t3',who:'友人',tx:'把2位朋友的雪杖长度＆箱子尺寸发群里；明早 08:50 提前退房下楼到酒店外「劇場通り」大路边等车！'},
-  {id:'t4',who:'司机',tx:'备好 2,500–3,000 日元现金（含500円/100円硬币）：用于伊豆Skyline 500円＋伊豆中央道200円＋修善寺道路200円（及可选ターンパイク900円）'},
-  {id:'t5',who:'司机',tx:'确认 ETC 卡插紧（西池袋/池尻入口均为紫色ETC专用）、装手机支架、加满油、清空后备箱；副驾建议免费装「Yahoo!カーナビ」辅助看首都高3D分叉'},
-  {id:'t6',who:'明早',tx:'07:45–07:55 滝不動发车（稳保 09:00 到酒店），出发前扫一眼第1段蓝线：走外环→C2或京叶道→7号线→5号线（绝不走湾岸线/彩虹大桥）'},
-  {id:'t7',who:'配合',tx:'09:10 酒店出发直接点第2A段主按钮直导海老名SA！进西池袋山手隧道牢记大橋JCT口诀：过富ヶ谷靠右进螺旋 → 死守左侧「🔵蓝色车道」去东名！（怕隧道可切地面导池尻）'},
-  {id:'t8',who:'休整',tx:'10:18 在 EXPASA海老名（下り）买哈密瓜面包＆炸竹荚鱼垫肚子（记住スカイポート亀石餐厅已结业，仅留洗手间）'}
-];
-
-const fmt = m => `${String(Math.floor(m/60)).padStart(2,'0')}:${String(Math.round(m%60)).padStart(2,'0')}`;
-
-// Hotel input live updater & Leg 2A/2B sync (Defaults to confirmed Hotel Starplaza Ikebukuro)
-const DEFAULT_HOTEL_ENC = '%E3%83%9B%E3%83%86%E3%83%AB%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%97%E3%83%A9%E3%82%B6%E6%B1%A0%E8%A2%8B+%E6%9D%B1%E4%BA%AC%E9%83%BD%E8%B1%8A%E5%B3%B6%E5%8C%BA%E6%B1%A0%E8%A2%8B2-10-2';
-const SA_DEST = {
-  skyline: {enc:'EXPASA%E6%B5%B7%E8%80%81%E5%90%8D+%E4%B8%8B%E3%82%8A', label:'海老名SA'},
-  direct:  {enc:'EXPASA%E8%B6%B3%E6%9F%84+%E4%B8%8B%E3%82%8A', label:'足柄SA'}
-};
-let curNavMode = 'skyline';
-const hotelInput = document.getElementById('hotel-input');
-function updateHotelNav(){
-  const val = hotelInput.value.trim();
-  const enc = encodeURIComponent;
-  const go = document.getElementById('leg1-go');
-  const title = document.getElementById('leg1-title');
-  const originEnc = val ? enc(val + ' 東京') : DEFAULT_HOTEL_ENC;
-  if(val){
-    go.href = `https://www.google.com/maps/dir/?api=1&destination=${originEnc}&travelmode=driving&dir_action=navigate`;
-    go.textContent = `🧭 一键导至 ${val}`;
-    title.textContent = `07:55 滝不動 → 09:00 ${val}`;
-  } else {
-    go.href = `https://www.google.com/maps/dir/?api=1&destination=${DEFAULT_HOTEL_ENC}&travelmode=driving&dir_action=navigate`;
-    go.textContent = '🧭 一键导至 Hotel Starplaza 池袋';
-    title.textContent = '07:55 滝不動 → 09:00 Hotel Starplaza Ikebukuro（池袋西口）';
-  }
-  const sa = SA_DEST[curNavMode];
-  const leg2aGo = document.getElementById('leg2a-go');
-  const leg2aPre = document.getElementById('leg2a-pre');
-  const leg2bSkyPre = document.getElementById('leg2b-sky-pre');
-  const leg2bDirPre = document.getElementById('leg2b-dir-pre');
-  if(leg2aGo){
-    leg2aGo.href = `https://www.google.com/maps/dir/?api=1&destination=${sa.enc}&travelmode=driving&dir_action=navigate`;
-    leg2aGo.textContent = `🧭 直导${sa.label}（经西池袋C2）`;
-  }
-  if(leg2aPre) leg2aPre.href = `https://www.google.com/maps/dir/?api=1&origin=${originEnc}&destination=${sa.enc}&travelmode=driving`;
-  if(leg2bSkyPre) leg2bSkyPre.href = `https://www.google.com/maps/dir/?api=1&origin=${originEnc}&destination=${SA_DEST.skyline.enc}&travelmode=driving`;
-  if(leg2bDirPre) leg2bDirPre.href = `https://www.google.com/maps/dir/?api=1&origin=${originEnc}&destination=${SA_DEST.direct.enc}&travelmode=driving`;
-}
-hotelInput.addEventListener('input', updateHotelNav);
-
-// Nav mode switcher (Skyline vs Direct)
-document.querySelectorAll('.mtab').forEach(btn => btn.addEventListener('click', () => {
-  document.querySelectorAll('.mtab').forEach(x => x.classList.remove('on'));
-  btn.classList.add('on');
-  curNavMode = btn.dataset.navmode;
-  document.getElementById('nav-skyline').classList.toggle('hidden', curNavMode !== 'skyline');
-  document.getElementById('nav-direct').classList.toggle('hidden', curNavMode !== 'direct');
-  updateHotelNav();
-}));
-
-function ayaseDelay(passMin, mode){
-  if(mode==='smooth') return 0;
-  let b = 0;
-  if(passMin>=540 && passMin<=780) b = Math.max(8, Math.round(18 - Math.abs(passMin-660)/120*10));
-  else if(passMin>=520 && passMin<540) b = 4;
-  return mode==='accident' ? b+30 : b;
-}
-
-function runSim(){
-  const sjk = +document.getElementById('dep-slider').value; // Hotel arrival time (default 540 = 09:00)
-  const dep = sjk - 65; // Back-calculated Takifudo departure (default 475 = 07:55)
-  const rmode = document.getElementById('route-mode').value;
-  const tmode = document.getElementById('traffic-mode').value;
-  const szFirst = document.getElementById('opt-first').checked;
-  document.getElementById('dep-out').textContent = fmt(sjk);
-  document.getElementById('sjk-hint').textContent = fmt(dep);
-
-  const list = [];
-  let t = dep, drv = 0, km = 0;
-
-  list.push({s:t,d:65,tp:'d',lb:'滝不動→池袋',ti:'第1段：滝不動駅 → Hotel Starplaza Ikebukuro（池袋西口，约40km）',nt:'建议留5–10分余量发车；走外环道→C2（西池袋出口）或京叶道→7号线→5号线，全程在彩虹大桥以北，完全不受11号台场线封路影响！'});
-  t+=65; drv+=65; km+=40;
-
-  list.push({s:t,d:17,tp:'r',lb:'池袋接人→西池袋',ti:'第2A段：Hotel Starplaza 接2人＆装车（10分）→ 西池袋入口（C2内回り・ETC专用）',nt:'提前10分叫朋友到劇場通り快装（超5分停337m外东京艺术剧场）；酒店停稳后直接点第2A段主按钮导下一站SA，约6分钟无缝进西池袋入口！'});
-  t+=17; drv+=7; km+=2;
-
-  const ayaseEst = t+38;
-  const delay = ayaseDelay(ayaseEst, tmode);
-  let highlightTxt = '', numBad = false;
-
-  if(rmode === 'skyline'){
-    const toEbina = 48 + delay;
-    list.push({s:t,d:toEbina,tp:'d',lb:delay>=10?`C2→东名(+${delay}分)`:'C2→海老名',ti:'第2B段：西池袋C2山手隧道 → 大橋JCT(🔵蓝道) → 3号涩谷线 → EXPASA海老名（下り，约48km）',nt:`约${fmt(ayaseEst)}过绫濑瓶颈（+${delay}分）。海老名SA位于厚木IC前一站，零绕路！`});
-    t+=toEbina; drv+=toEbina; km+=48;
-
-    list.push({s:t,d:30,tp:'r',lb:'海老名SA名物',ti:'EXPASA海老名（下り）上午茶休整＋名物补给',nt:'必吃：ぽるとがる 哈密瓜面包 ＋ 小田原吉匠 炸竹荚鱼 ＋ えびえび焼き（528小车位）。'});
-    t+=30;
-
-    list.push({s:t,d:65,tp:'d',lb:'小田厚→熱海峠',ti:'第3A段：厚木IC → 小田原厚木道路 → 箱根新道（免费上坡）→ 道の駅箱根峠 → 熱海峠IC（约53km）',nt:'完美绕开东名大井松田右线施工！11/23小田厚下行无拥堵预测；也可升级走ターンパイク大观山(900円)。'});
-    t+=65; drv+=65; km+=53;
-
-    list.push({s:t,d:50,tp:'s',lb:'伊豆Skyline富士山',ti:'第3B/3C段：伊豆スカイライン（熱海峠→滝知山→亀石峠 16.5km，含25分富士山拍照）',nt:'现金/ETCX 500日元！停「滝知山展望台（45车位）」＆「池の向展望台」拍正午晴天富士山＋相模/骏河双海！'});
-    t+=50; drv+=25; km+=17;
-
-    if(szFirst){
-      list.push({s:t,d:30,tp:'d',lb:'亀石峠→月の庭',ti:'第4段：亀石峠IC 宽道下山（県道19号大仁侧）→ 直停修善寺「月の庭駐車場」（约19km）',nt:'双向双车道好开（下坡挂低档/B档控速），50车位500日元/全天一次停好，吃午饭＋逛街免挪车！修善寺道路现金200円。'});
-      t+=30; drv+=30; km+=19;
-
-      list.push({s:t,d:55,tp:'f',lb:'修善寺午饭',ti:'修善寺温泉街轻松午饭（手打荞麦面 / 山葵丼等）',nt:'停好车步行即吃，避开沼津港大队，省下二次找车位时间！'});
-      t+=55;
-    } else {
-      list.push({s:t,d:28,tp:'d',lb:'亀石峠下山',ti:'亀石峠IC 宽道下山 → 県道19号（大仁侧）→ 伊豆长冈区域（约17km）',nt:'双向双车道好开！下长坡挂低档/B档发动机制动控速 40–50km/h。'});
-      t+=28; drv+=28; km+=17;
-
-      list.push({s:t,d:55,tp:'f',lb:'伊豆午饭',ti:'伊豆长冈周边轻松午饭',nt:'避开沼津港大队，准备等15:00入住。'});
-      t+=55;
-    }
-    highlightTxt = '锁死晴天富士山◎';
-  } else if(rmode === 'direct'){
-    const hw = 74 + delay;
-    list.push({s:t,d:hw,tp:'d',lb:delay>=10?`C2→东名(+${delay}分)`:'C2→东名下行',ti:'第2B段：西池袋C2山手隧道 → 大橋JCT(🔵蓝道) → 东名下行 → EXPASA足柄（下り，约93km）',nt:`约${fmt(ayaseEst)}过绫濑（+${delay}分）。大井松田IC〜足柄右线封闭施工，提前靠左。`});
-    t+=hw; drv+=hw; km+=93;
-
-    list.push({s:t,d:35,tp:'r',lb:'足柄SA富士山',ti:'EXPASA足柄（下り）2F展望台看富士山＋吃名物',nt:'足柄牛汉堡排 / 御殿鸡蛋蛋包饭 / 西馆2楼富士山露台（511小车位）。'});
-    t+=35;
-
-    list.push({s:t,d:40,tp:'d',lb:'新东名直奔伊豆',ti:'足柄SA → 长泉沼津IC → 伊豆纵贯道 → 伊豆长冈（约38km）',nt:'全程高速公路零山路！伊豆中央道现金200日元走一般道。'});
-    t+=40; drv+=40; km+=38;
-
-    list.push({s:t,d:55,tp:'f',lb:'伊豆午饭',ti:'伊豆长冈 / 修善寺周边午饭',nt:'零山路且跳过沼津港排队，全天最轻松！'});
-    t+=55;
-    highlightTxt = '零山路最省心◎';
-  } else {
-    const hw = 74 + delay;
-    list.push({s:t,d:hw,tp:'d',lb:delay>=10?`C2→东名(+${delay}分)`:'C2→东名下行',ti:'第2B段：西池袋C2 → 东名下行 → EXPASA足柄（下り，约93km）',nt:`约${fmt(ayaseEst)}过绫濑（+${delay}分），大井松田右线封闭请靠左。`});
-    t+=hw; drv+=hw; km+=93;
-    list.push({s:t,d:20,tp:'r',lb:'足柄SA',ti:'EXPASA足柄（下り）短暂休整',nt:'09:00接人到足柄SA已近10:45，强烈建议直接跳过沼津港！'});
-    t+=20;
-    list.push({s:t,d:35,tp:'d',lb:'往沼津港',ti:'第3段：足柄SA → 沼津港（约34km）',nt:'11/23叠加沼津秋祭，11:30–13:30为最猛饭点峰值。'});
-    t+=35; drv+=35; km+=34;
-    let stay = t >= 660 ? 115 : 85;
-    if(t >= 660){ numBad = true; highlightTxt = `${fmt(t)}到沼津(撞峰值2h)`; }
-    else { highlightTxt = `${fmt(t)}到沼津(轻排队)`; }
-    list.push({s:t,d:stay,tp:'f',lb:'沼津港午饭',ti:'沼津港海鲜午饭（含停车＋等位）',nt:numBad?'❌ 09:00接人到沼津港已正撞午市祝日＋秋祭峰值，强烈建议改走方案S！':'需抓紧时间。'});
-    t+=stay;
-    list.push({s:t,d:30,tp:'d',lb:'往伊豆',ti:'沼津港 → 伊豆长冈区域（约13km）',nt:'伊豆中央道现金200日元。'});
-    t+=30; drv+=30; km+=13;
-  }
-
-  let szStart = 0;
-  if(szFirst && t < 915){
-    if(rmode !== 'skyline'){
-      list.push({s:t,d:15,tp:'d',lb:'往修善寺',ti:'第4段：前往修善寺「月の庭駐車場」（平地宽敞・专人引导）',nt:'修善寺道路现金200日元；50车位500日元/天，绝不钻窄巷！'});
-      t+=15; drv+=15; km+=9;
-    }
-    szStart = t;
-    list.push({s:t,d:80,tp:'s',lb:'修善寺散步',ti:'修善寺温泉街（修禅寺庭园・独钴之汤・竹林小径）',nt:szStart<=915?'✅ 充裕赶上16:00闭园的修禅寺庭园＆明亮光线！':'⚠️ 优先进16:00闭园的修禅寺庭园。'});
-    t+=80;
-    list.push({s:t,d:15,tp:'d',lb:'回旅馆',ti:'第5段：修善寺 → 弘法の湯 长冈店（约9km）',nt:'停好车即完成全天主要驾驶！（若选あまご茶屋可在16:30–17:00修善寺吃完早晚餐再回）'});
-    t+=15; drv+=15; km+=9;
-    const ci = Math.max(t, 900);
-    list.push({s:ci,d:80,tp:'s',lb:'入住泡汤',ti:'弘法の湯 长冈店 入住・泡温泉＆岩盘浴',nt:ci>915?'完美错开15:00入住排队高峰！免费室外停车34台（1房限1车）。':'免费室外停车34台（1房限1车，15:00起入住）。'});
-    t = ci + 80;
-  } else {
-    const ci = Math.max(t, 900);
-    if(t < 900) list.push({s:t,d:900-t,tp:'r',lb:'等入住',ti:'旅馆周边小憩（等待15:00入住）',nt:'勾选「先逛修善寺」可赚回1.5小时白天观光。'});
-    list.push({s:ci,d:45,tp:'s',lb:'办入住',ti:'第5段：弘法の湯 长冈店 办理入住＆放行李',nt:'祝日15点前后车位略紧。'});
-    t = ci + 45;
-    list.push({s:t,d:15,tp:'d',lb:'往修善寺',ti:'第4段：旅馆 → 修善寺「月の庭駐車場」',nt:'修善寺道路现金200日元。'});
-    t+=15; drv+=15; km+=9;
-    szStart = t;
-    list.push({s:t,d:60,tp:'s',lb:'夜逛修善寺',ti:'修善寺温泉街（竹林小径点灯・足汤）',nt:szStart>=960?'❌ 已过16:00庭园闭园，16:36即天黑！':'⚠️ 距日落所剩无几。'});
-    t+=60;
-    list.push({s:t,d:15,tp:'d',lb:'夜驾回宿',ti:'修善寺 → 弘法の湯 长冈店（夜驾）',nt:'天黑行车注意减速。'});
-    t+=15; drv+=15; km+=9;
-  }
-
-  const din = Math.max(t, 1050);
-  list.push({s:din,d:80,tp:'f',lb:'晚餐3选1',ti:'第6段：晚餐 3 选 1（ひょうたん寿司 / さわやか函南店 / あまご茶屋）',nt:'寿司店步行9分(LO 19:30)；さわやか车程12分(LO 21:00，泡汤时手机取号)；あまご茶屋修善寺17:00早晚餐(LO 18:30)。'});
-
-  const light = Math.max(0, 996 - szStart);
-  document.getElementById('k-sjk').textContent = fmt(sjk);
-  document.getElementById('k-dep-s').textContent = `${fmt(dep)} 滝不動发车・西池袋上C2`;
-  const kt = document.getElementById('k-tomei');
-  kt.textContent = delay===0?'0 拥堵':`+${delay} 分`;
-  kt.style.color = delay===0?'var(--ok)':(delay<=18?'var(--warn)':'var(--err)');
-  document.getElementById('k-tomei-s').textContent = `约${fmt(ayaseEst)}过绫濑`;
-
-  const kl = document.getElementById('k-light');
-  kl.textContent = light>0?`${light} 分钟`:'已天黑';
-  kl.style.color = light>=60?'var(--ok)':(light>=30?'var(--warn)':'var(--err)');
-  document.getElementById('k-garden').textContent = szStart<=930?'赶得上庭园(〜16:00)':(szStart<960?'庭园略赶':'庭园已闭园');
-
-  document.getElementById('k-drv').textContent = `${Math.floor(drv/60)}h${String(drv%60).padStart(2,'0')}m / ${km}km`;
-  document.getElementById('k-num').textContent = highlightTxt;
-
-  const vp = document.getElementById('verdict-pill');
-  if(light>=60 && !numBad){vp.className='tag ok';vp.textContent='余裕充足 ◎';}
-  else if(light>=25 && !numBad){vp.className='tag warn';vp.textContent='略偏紧 △';}
-  else{vp.className='tag err';vp.textContent='偏紧・建议改方案S ✕';}
-
-  const minS=420, span=840, pct=m=>Math.max(0,Math.min(100,(m-minS)/span*100));
-  const ga=document.getElementById('g-axis'); ga.innerHTML='';
-  [480,600,720,840,960,1080,1200].forEach(m=>{
-    const s=document.createElement('span');
-    s.style.cssText=`position:absolute;left:${pct(m)}%;transform:translateX(-50%)`;
-    s.textContent=fmt(m); ga.appendChild(s);
-  });
-  const col={d:'#2b6cb0',r:'#b7791f',f:'#c2542a',s:'#2f855a'};
-  const gt=document.getElementById('g-track'); gt.innerHTML='';
-  list.forEach(x=>{
-    const l=pct(x.s), w=Math.max(1.5,pct(x.s+x.d)-l);
-    const e=document.createElement('div'); e.className='gseg';
-    e.style.cssText=`left:${l}%;width:${w}%;background:${col[x.tp]}`;
-    e.textContent=w>7?x.lb:''; e.title=`${fmt(x.s)}-${fmt(x.s+x.d)} ${x.ti}`;
-    gt.appendChild(e);
-  });
-  const gl=document.createElement('div'); gl.className='gline'; gl.style.left=pct(996)+'%'; gt.appendChild(gl);
-
-  const ul=document.getElementById('tl-list'); ul.innerHTML='';
-  list.forEach(x=>{
-    const li=document.createElement('li');
-    li.innerHTML=`<div class="tm">${fmt(x.s)}–${fmt(x.s+x.d)}<i>${x.d}分钟</i></div><div><div class="ti">${x.ti}</div><div class="nt">${x.nt}</div></div>`;
-    ul.appendChild(li);
-  });
-}
-
-function drawChart(){
-  const c=document.getElementById('c-chart'), a=document.getElementById('c-axis');
-  CONGESTION.forEach((x,i)=>{
-    const col=document.createElement('div');
-    col.className='ccol'+((i===2||i===3)?' best':'');
-    const dh=Math.max(x.d?12:3,Math.round(x.d/30*100));
-    const uh=Math.max(x.u?12:3,Math.round(x.u/30*100));
-    col.innerHTML=`<div class="cbar" style="height:${dh}%;background:${x.d?'#2b6cb0':'var(--line)'}">${x.d>=6?x.d:''}</div><div class="cbar" style="height:${uh}%;background:${x.u?'#b91c1c':'var(--line)'}">${x.u>=10?x.u:''}</div>`;
-    c.appendChild(col);
-    const l=document.createElement('div'); l.textContent=x.h.replace('时','');
-    if(i===2||i===3){l.style.color='var(--ok)';l.style.fontWeight='700';}
-    a.appendChild(l);
-  });
-}
-
-function drawRisks(){
-  const w=document.getElementById('risk-wrap');
-  RISKS.forEach(r=>{
-    const d=document.createElement('div'); d.className='risk';
-    d.innerHTML=`<div class="rh"><span class="tag ${r.lvl}">${r.tag}</span><span class="tag" style="background:var(--card2);color:var(--soft)">${r.cat}</span><span class="rt">${r.t}</span></div><div class="rb"><div><b>对策：</b>${r.p}</div></div>`;
-    w.appendChild(d);
-  });
-}
-
-const KEY='izu_wx_chk_v5';
-function drawTodos(){
-  let st={}; try{st=JSON.parse(localStorage.getItem(KEY)||'{}');}catch{}
-  const w=document.getElementById('chk-wrap'); w.innerHTML='';
-  let n=0;
-  TODOS.forEach(x=>{
-    const on=!!st[x.id]; if(on) n++;
-    const lb=document.createElement('label'); lb.className='chk'+(on?' done':'');
-    lb.innerHTML=`<input type="checkbox" ${on?'checked':''}><span><b class="mono" style="font-size:12px;color:var(--accent);margin-right:6px">[${x.who}]</b>${x.tx}</span>`;
-    lb.querySelector('input').addEventListener('change',e=>{
-      st[x.id]=e.target.checked;
-      try{localStorage.setItem(KEY,JSON.stringify(st));}catch{}
-      drawTodos();
-    });
-    w.appendChild(lb);
-  });
-  document.getElementById('chk-stat').textContent=`${n} / ${TODOS.length}`;
-}
-
-document.querySelectorAll('.pbtn').forEach(b=>b.addEventListener('click',()=>{
-  document.querySelectorAll('.pbtn').forEach(x=>x.classList.remove('on'));
-  b.classList.add('on');
-  const p=b.dataset.preset;
-  document.getElementById('dep-slider').value = 540;
-  if(p==='planS'){document.getElementById('route-mode').value='skyline';document.getElementById('opt-first').checked=true;}
-  if(p==='planC'){document.getElementById('route-mode').value='direct';document.getElementById('opt-first').checked=true;}
-  if(p==='planA'){document.getElementById('route-mode').value='numazu';document.getElementById('opt-first').checked=false;}
-  runSim();
-}));
-
-['dep-slider','route-mode','traffic-mode','opt-first'].forEach(id=>{
-  document.getElementById(id).addEventListener('input',runSim);
-  document.getElementById(id).addEventListener('change',runSim);
-});
-
-// Lightbox for all photos
-const lb=document.getElementById('lightbox'), lbImg=document.getElementById('lb-img'), lbCap=document.getElementById('lb-cap');
-function openLb(src, cap){ lbImg.src=src; lbCap.textContent=cap||''; lb.classList.add('show'); }
-document.querySelectorAll('.pitem').forEach(el=>el.addEventListener('click',()=>openLb(el.querySelector('img').src, el.dataset.cap)));
-document.querySelectorAll('.sa-img').forEach(el=>el.addEventListener('click',()=>openLb(el.src, el.dataset.cap)));
-document.getElementById('lb-close').addEventListener('click',()=>lb.classList.remove('show'));
-lb.addEventListener('click',e=>{if(e.target===lb) lb.classList.remove('show');});
-
-document.getElementById('copy-wx-btn').addEventListener('click',()=>{
-  const txt = `【11/23 周一・伊豆自驾最新攻略＆一键导航（09:00 池袋酒店接人版）】\n明天伊豆全天大晴天（15℃/5℃，日落16:36），24日午后可能转雨，所以我们明天直接冲富士山绝景线！页面含防选错一键Google Maps导航＋3家晚餐9张实拍👇\nhttps://kenandxx.github.io/trip-planning/\n\n🚗 最新时间安排（按 09:00 抵达酒店设计，全员多睡 25 分钟！）：\n・07:55 千叶滝不動出发（留余量可07:45）\n・09:00 抵达 Hotel Starplaza Ikebukuro（池袋2-10-2・西口C6）接2位朋友！请 08:50 提前退房下楼到酒店旁「劇場通り」大路边快装（超5分拐去337m外东京艺术剧场地下停车）\n・09:10 出发直导海老名SA（约6分无缝进西池袋C2山手隧道→大桥JCT蓝道→东名）\n・10:18 EXPASA海老名(下り)吃名物休整30分（哈密瓜面包・炸竹荚鱼・えびえび焼き）\n・11:53 走【伊豆スカイライン】拍正午晴天富士山＋相模/骏河双海！（避开大井松田施工，跳过沼津港排队2小时）\n・13:13 一次停好修善寺「月の庭駐車場」吃午饭，14:08 零挪车逛修善寺＆修禅寺庭园（16:00闭园，距日落还有2.5小时！）\n・15:43 丝滑入住弘法の湯长冈店（避开15:00高峰）泡温泉＆岩盘浴\n\n🍽️ 今晚请大家投票选 1 家晚餐（点网页看9张图＆评价）：\n① ひょうたん寿司（步行9分・老字号地鱼寿司・司机可小酌・LO 19:30）\n② さわやか 函南店（静冈限定碳烤拳头汉堡排・车程12分・LO 21:00 泡汤时手机取号）\n③ あまご茶屋 修善寺温泉店（4.5★红姬鳟鱼＆现磨山葵・17:00逛完直接吃・LO 18:30）\n\n麻烦报一下雪杖长度＆箱子尺寸，明早 08:50 池袋酒店楼下见！`;
-  if(navigator.clipboard){navigator.clipboard.writeText(txt).catch(()=>{});}
-  const t=document.getElementById('toast'); t.classList.add('show');
-  setTimeout(()=>t.classList.remove('show'),2400);
-});
-
-const navLinks=[...document.querySelectorAll('nav a')];
-const secs=navLinks.map(a=>document.querySelector(a.getAttribute('href')));
-window.addEventListener('scroll',()=>{
-  const y=window.scrollY+90;
-  let cur=0;
-  secs.forEach((s,i)=>{if(s && s.offsetTop<=y) cur=i;});
-  navLinks.forEach((a,i)=>a.classList.toggle('on',i===cur));
-},{passive:true});
-
-runSim(); drawChart(); drawRisks(); drawTodos();
+window.TRIP_NAV={storageKey:'trip_hub_nav',dock:['trips','cal','hope','top'],items:[
+ {id:'trips',target:'trips',icon:'🧳',label:'行程卡片墙',short:'行程',status(){return{text:HUB_DATA.trips.filter(t=>t.status!=='idea').length+' 趟'}}},
+ {id:'cal',target:'cal',icon:'📅',label:'全年日历',short:'日历'},
+ {id:'hope',target:'hope',icon:'✨',label:'期待（半月主题）',short:'期待',status(){return{text:'现在：'+(nextSpot()||{}).theme}}},
+ {id:'top',target:'top',icon:'⬆️',label:'回到顶部',short:'顶部'}
+]};
+const D=window.HUB_DATA,$=id=>document.getElementById(id),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const now=new Date(),TODAY=now.getFullYear()+'-'+String(now.getMonth()+1).padStart(2,'0')+'-'+String(now.getDate()).padStart(2,'0');
+function curSlot(){return now.getMonth()*2+(now.getDate()>15?1:0)}
+function nextSpot(){return D.spots[Math.min(curSlot(),D.spots.length-1)]}
+const fmt=d=>d.replace(/-/g,'.');
+const trips=D.trips.slice().sort((a,b)=>b.date.localeCompare(a.date)||a.slug.localeCompare(b.slug));
+function status(t){return t.status==='idea'?'待规划':t.date>=TODAY?'已规划':'已出行'}
+$('home').textContent=D.home;
+$('stats').innerHTML=['去过 '+trips.filter(t=>t.status==='done'&&t.date<TODAY).length+' 趟','规划中 '+trips.filter(t=>t.status==='planned'||(t.status==='done'&&t.date>=TODAY)).length+' 趟','期待 '+D.spots.length+' 个'].map(s=>'<span>'+s+'</span>').join('');
+/* 卡片墙 */
+let yf='all';
+const years=[...new Set(trips.map(t=>t.date.slice(0,4)))];
+function chips(){$('yearChips').innerHTML=['all',...years].map(y=>'<button class="chip" aria-pressed="'+(y===yf)+'" data-y="'+y+'">'+(y==='all'?'全部':y+'年')+'</button>').join('')}
+function tripCard(t){const st=status(t);
+ const img=t.cover?'<img src="'+esc(t.cover)+'" alt="" loading="lazy" onerror="this.remove()">':'';
+ return '<a class="card'+(t.status==='idea'?' idea':'')+'" href="'+esc(t.dir)+'"><div class="ph">'+t.emoji+img+'</div><div class="body"><div class="meta"><span>'+fmt(t.date)+'</span><span>'+esc(t.place)+'</span><span class="tag'+(st==='已出行'?' ok':st==='已规划'?' warn':'')+'">'+st+'</span></div><h3>'+esc(t.title)+'</h3><p>'+esc(t.summary)+'</p><div class="go">打开页面 →</div></div></a>'}
+function renderTrips(){chips();$('tripGrid').innerHTML=trips.filter(t=>yf==='all'||t.date.startsWith(yf)).map(tripCard).join('')}
+$('yearChips').onclick=e=>{const b=e.target.closest('[data-y]');if(b){yf=b.dataset.y;renderTrips()}};
+/* 日历 */
+let cy=now.getFullYear();
+function renderCal(){$('calY').textContent=cy+' 年';$('pop').innerHTML='';
+ const by={};trips.forEach(t=>{const s=new Date(t.date+'T00:00:00'),e=new Date((t.end||t.date)+'T00:00:00');for(let d=new Date(s);d<=e;d.setDate(d.getDate()+1)){const k=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');(by[k]=by[k]||[]).push(t)}});
+ let h='';for(let m=0;m<12;m++){const first=new Date(cy,m,1).getDay(),n=new Date(cy,m+1,0).getDate();
+  h+='<div class="mo"><h4>'+(m+1)+'月</h4><div class="dg">'+'日一二三四五六'.split('').map(x=>'<i>'+x+'</i>').join('')+'<span></span>'.repeat(first);
+  for(let d=1;d<=n;d++){const k=cy+'-'+String(m+1).padStart(2,'0')+'-'+String(d).padStart(2,'0'),ts=by[k],td=k===TODAY?' today':'';
+   if(ts){const t=ts[0],c=t.status==='idea'?'id':t.date>=TODAY?'pl':'';h+='<button class="t '+c+td+'" data-d="'+k+'" aria-label="'+(m+1)+'月'+d+'日 '+ts.length+'个行程">'+d+'</button>'}else h+='<span class="'+td.trim()+'">'+d+'</span>'}
+  h+='</div></div>'}
+ $('months').innerHTML=h;window._by=by}
+$('months').onclick=e=>{const b=e.target.closest('[data-d]');if(!b)return;const ts=window._by[b.dataset.d];
+ $('pop').innerHTML='<b>'+fmt(b.dataset.d)+'</b>'+ts.map(t=>'<a href="'+esc(t.dir)+'">'+t.emoji+' '+esc(t.title)+' →</a>').join('')};
+$('prevY').onclick=()=>{cy--;renderCal()};$('nextY').onclick=()=>{cy++;renderCal()};
+/* 期待 */
+let mf=0;
+function spotCard(s,i){const p=(window.HUB_PHOTOS||{})[s.id],cur=i===curSlot();
+ const img=p?'<img src="'+esc(p.file)+'" alt="'+esc(s.place)+'" loading="lazy" onerror="this.remove()"><span class="cr">'+esc(p.credit||'')+(p.license?' ・ '+esc(p.license):'')+'</span>':'';
+ return '<article class="card"><div class="ph"><span class="slot">'+s.m+'月'+s.h+(cur?' ・ 现在':'')+'</span>'+s.emoji+img+'</div><div class="body"><div class="meta"><span class="tag">'+esc(s.theme)+'</span><span>约'+s.drive+'分钟</span><span>'+(s.walk===1?'走路很轻松':'步行适中')+'</span></div><h3>'+esc(s.place)+'</h3><p class="hook">'+esc(s.hook)+'</p><p>最佳时期：'+esc(s.best)+'</p></div></article>'}
+function renderHope(){$('monthChips').innerHTML=['全年',...Array.from({length:12},(_,i)=>(i+1)+'月')].map((l,i)=>'<button class="chip" aria-pressed="'+(i===mf)+'" data-m="'+i+'">'+l+'</button>').join('');
+ $('hopeGrid').innerHTML=D.spots.map((s,i)=>[s,i]).filter(([s])=>!mf||s.m===mf).map(([s,i])=>spotCard(s,i)).join('')}
+$('monthChips').onclick=e=>{const b=e.target.closest('[data-m]');if(b){mf=+b.dataset.m;renderHope()}};
+renderTrips();renderCal();renderHope();
 </script>
+<script src="copilot/trip-nav.js?v=1"></script>
 </body>
 </html>

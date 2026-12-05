@@ -59,8 +59,7 @@ trip-planning/
 ├── sw.js                                         # 根作用域 Service Worker（海底隧道离线缓存＋PWA原生系统通知）
 ├── index.html                                    # 2026-11-23 Day 1 伊豆攻略（已发微信群，保持根目录不失效）
 ├── img/                                          # 2026-11-23 Day 1 伊豆本地实拍图
-├── og-cover.png                                  # 2026-11-23 Day 1 微信分享封面
-├── izu_1123_wechat_poster_0900.png               # 2026-11-23 Day 1 微信一图流高清长图（09:00接人版）
+├── index.html                                    # 旅行总表（站点根）；数据 hub/data.js
 ├── skills/japan-self-drive-trip-planner/SKILL.md # 跨 AI 通用规范 v2.0（供复制 / Raw 链接调用）
 ├── .agents/skills/japan-self-drive-trip-planner/ # 同款规范 v2.0（本地 Agent 工具自动识别）
 └── trips/
@@ -112,4 +111,4 @@ https://raw.githubusercontent.com/kenandxx/trip-planning/main/skills/japan-self-
 3. 交给 AI 生成完整 `index.html`、`img/`、`og-cover.png`、版本化 `poster_*.png`，并更新 `trips/index.html` 后推送到 `main`，GitHub Pages 即刻上线。
 
 ## 旅行总表（Hub）
-`hub/index.html`：全部行程卡片墙（新→旧、按年筛选）、全年日历、每半个月一个「期待」主题。数据只在 `hub/data.js`；新行程必须登记（CI 检查）。期待照片用 `python3 scripts/fetch-spot-photos.py` 从 Wikimedia Commons 取（需能访问 wikimedia.org）。
+根目录 `index.html`：全部行程卡片墙（新→旧、按年筛选）、全年日历、每半个月一个「期待」主题。数据只在 `hub/data.js`；新行程必须登记（CI 检查）。期待照片用 `python3 scripts/fetch-spot-photos.py` 从 Wikimedia Commons 取（需能访问 wikimedia.org）。
