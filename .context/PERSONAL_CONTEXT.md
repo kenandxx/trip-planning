@@ -2,7 +2,7 @@
 # 🛡️ 个人偏好与工程准则（`trip-planning` 公开安全版）
 
 - **隐私安全级别**：`PUBLIC-SAFE`（本仓库为公开仓库，**绝不写入任何私人日记原文或私密标签内容**）
-- **当前生活阶段**：2026秋冬 · 高效生活自动化与个人定制工具链构建期 ｜ **内容指纹**：`4638d0de947e4c24`
+- **当前生活阶段**：2026秋冬 · 高效生活自动化与个人定制工具链构建期 ｜ **内容指纹**：`e429f4edb659ad01`
 
 > **🤖 AI Agent 必读工作流（最小权限原则）**：
 > 1. 本文件及 `.context/context.json` 只包含经筛选的 `PUBLIC-SAFE` 领域 Playbooks，不包含日记原文。
@@ -44,7 +44,7 @@
   - **推荐必附「时机理由」（全局规则）**：任何推荐（景点、店铺、路线、方案）都要写清楚**为什么是这个季节、这天的天气、这个日子（星期/活动/拥堵/休息日）**，并列出 2–3 个落选备选及落选原因，附信息来源和查询日期。
   - 日常主力随身设备为 **iPhone**（移动场景高频单手操作、口袋盲操、强提醒刚需），桌面主力为 **Mac**。
 
-### 多 AI 接手与 LifeOS 上下文读取准则（更新于 `2026-12-02`）
+### 多 AI 接手与 LifeOS 上下文读取准则（更新于 `2026-12-05`）
 
 - **🧱 开发大原则：只用所有 AI 都打得开的通用 HTML（所有者铁律，2026-11-29）**：
   1. 项目成品必须是**纯 HTML / CSS / JavaScript 静态文件**，放在仓库里，用浏览器直接打开就能跑。任何一个 AI（Claude / ChatGPT·Codex / Gemini / Cursor / Copilot …）接手，都能读、改、跑，不需要装任何东西。
@@ -82,6 +82,7 @@
   3. 确认 `registry/projects.toml` 里的 `domains` 覆盖该项目实际会做的事（例如在出行项目里做夜间探店方案，就要订阅 `nightlife`）。
   4. 把新仓库加进 ob-life-hub 的 `HUB_FANOUT_PAT`（fine-grained token）的仓库列表，否则同步会失败（手顺见 ob-life-hub `protocols/FANOUT_TOKEN_SETUP.md`）。
 - **执行流程最低要求**（完整版见 ob-life-hub `protocols/AI_HANDOFF_PROTOCOL.md`）：使用任务分支并提交 PR；未获所有者对该操作的明确授权，不推送 main、不合并、不部署；区分本地测试、CI、浏览器 QA、真机 QA 与部署结果，不拿一种冒充另一种；收工前更新 `HANDOFF.md`（当前状态 / 已完成 / 验证证据 / 风险 / 下一步 / 作业日志）。
+- **交付结果必附预览网址（所有者规则，2026-12-05）**：每次推送分支、创建 PR 或向所有者交付网页/应用结果时，必须在回复中附带对应的**预览网址或上线网址**（如 Cloudflare Workers 分支预览 URL、GitHub Pages 页面 URL 等），并如实注明生效条件或当前部署状态（例如「Cloudflare 构建变为 Ready 后可访问」或「PR 合并并完成 GitHub Pages 部署后生效」），不得将未部署或未检查的链接说成已上线验证。
 - **多 AI 平权协作与省 Token 约定（PMBOK OPA 公有化原则）**（完整手册见 `protocols/MULTI_AI_DISPATCH_PLAYBOOK.md`，公共技能正本见 `ob-life-hub/skills/`）：
   1. **全 AI 同权、严禁私货**：所有共享技能（`ob-life-context`、`multi-ai-github-dispatch`、`japan-self-drive-trip-planner`）统一以纯 Markdown 存放在 `kenandxx/ob-life-hub/skills/`，任何获授权 AI 平等可读、可用、可提 PR 迭代。所有获仓库授权的 AI 拥有同等开发权限，**工序与模型品牌解耦**（派工台中的推荐 AI 仅作省配额参考，不设门派能力禁令）。
   2. **唯一硬边界 = 隐私分级**：未获私密仓库授权的免费外部对话（ChatGPT Free / Muse Free）按公开不可信环境对待，严禁粘贴 `#secret` / `#private` / `MASTER_CONTEXT.md` / 真实财务或 Token。
