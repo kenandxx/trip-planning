@@ -2,7 +2,7 @@
 # 🛡️ 个人偏好与工程准则（`trip-planning` 公开安全版）
 
 - **隐私安全级别**：`PUBLIC-SAFE`（本仓库为公开仓库，**绝不写入任何私人日记原文或私密标签内容**）
-- **当前生活阶段**：2026秋冬 · 高效生活自动化与个人定制工具链构建期 ｜ **内容指纹**：`e423ebaf2c387346`
+- **当前生活阶段**：2026秋冬 · 高效生活自动化与个人定制工具链构建期 ｜ **内容指纹**：`889c9b700651d2d5`
 
 > **🤖 AI Agent 必读工作流（最小权限原则）**：
 > 1. 本文件及 `.context/context.json` 只包含经筛选的 `PUBLIC-SAFE` 领域 Playbooks，不包含日记原文。
@@ -19,8 +19,7 @@
 - **推进节奏**：事件驱动（闲置时看板亮灰灯待命）
 - **创建于**：2026-11-22 ｜ **主要语言**：HTML（GitHub 自动识别）
 - **订阅领域**：`global`、`travel`、`nightlife`、`ui`、`dev`
-- **更新规则**（待确认）：**何时** 待确认 ｜ **怎么** 待确认（旁证：出行类事件驱动项目，无日常自动更新迹象） ｜ **在哪** 待确认：请在该仓库查看 `.github/workflows/`
-  - ⚠️ 此项尚未核实：AI 在本仓库看到真实的工作流 / Cloudflare 配置后，请到 ob-life-hub 提 PR 更新 `registry/dev-dashboard.toml` 的 `update_*` 字段；不要凭想象填写。
+- **更新规则**（已核实）：**何时** 无定时（事件驱动：出行前后手动更新）；push 到 main 触发 CI；改动 `trips/2026-11-24-nishi-izu/**` 时自动重生成 Day 2 素材 ｜ **怎么** 随 PR 合并（推 main 即由 GitHub Pages 上线）＋ GitHub Action（`trip-planning-ci.yml` 检查、`day2-assets-qa.yml` 生成素材）；没有 cron ｜ **在哪** `.github/workflows/trip-planning-ci.yml`、`day2-assets-qa.yml`；网站为 GitHub Pages（见该仓库 README 在线网址表）
 - **开发周看板**：本项目的 PR 与提交每天 05:00（东京）被中枢统计，每周一冻结归档；统计口径见下方「开发周看板：各项目如何被统计」。
 - **档案来源**：ob-life-hub `registry/projects.toml` + `registry/dev-dashboard.toml`。档案有误请在 ob-life-hub 提 PR，不要只改本文件（下次同步会被覆盖）。
 
