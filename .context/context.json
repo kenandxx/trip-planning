@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
   "hub_source": "kenandxx/ob-life-hub",
-  "content_hash": "fc98fb4a217d2401",
+  "content_hash": "e423ebaf2c387346",
   "mode": "public-safe-shielded",
   "project": "trip-planning",
   "repo": "kenandxx/trip-planning",
@@ -51,7 +51,7 @@
       ],
       "updated": "2026-12-04",
       "source": "03-Domains/dev-dashboard.md",
-      "body": "本项目已登记在 ob-life-hub 的 `registry/projects.toml`，因此自动出现在中枢的「开发周看板」里。完整规则只有一处：ob-life-hub `protocols/DEV_DASHBOARD.md`（所有者 2026-12-04 确认）。这里只写接手本项目的 AI 需要知道的部分。\n\n- **更新节奏**：每天 05:00（东京）自动刷新；一周 = 周一到周日（东京时间）。每周一 05:00 把上一周冻结归档，之后不再改写，并生成一份 Markdown 周报（在 ob-life-hub `06-Digest/dev/`，手机 Obsidian 可读）。\n- **精力分** = 3 × 活跃天 + 2 × 合并 PR + 0.5 × 有效提交。自动提交不计分：机器人作者、带 `[skip ci]`、以 `chore(dist)` / `vault backup` / `diary:` / `digest:` / `distill:` / `Merge ` 开头的提交。改动行数只展示不计分。\n- **健康灯**：14 天无活动为红；本周有合并且没有等了 3 天以上的待合并 PR 为绿；其余为黄；事件驱动项目闲置时为灰（待命）。\n- **对本项目的要求**：\n  1. **PR 标题就是周报**：看板用 PR 标题生成「每周一句话」和逐条 PR 列表。标题写成一句看得懂的成果（做了什么、给谁用），不要写 `update` / `fix` / `wip`。\n  2. 做完就合并，别让 PR 挂超过 3 天，否则灯会变黄。\n  3. 本仓库自动生成的提交请沿用上面的前缀或 `[skip ci]`，以免把机器的工作算成人的精力。\n  4. 项目「阶段」（启动 / 规划 / 执行 / 监控 / 收尾）只在 ob-life-hub `registry/dev-dashboard.toml` 由所有者填写，不在本仓库里维护。本项目的名称、定位、阶段等见本文件顶部「本项目档案」。\n- **数据从哪来**：中枢用 GitHub API 只读拉取本仓库的 PR 与提交，不在本仓库写入任何文件。提交统计在中枢配好读取权限后才开始计入，在那之前只按 PR 计算。"
+      "body": "本项目已登记在 ob-life-hub 的 `registry/projects.toml`，因此自动出现在中枢的「开发周看板」里。完整规则只有一处：ob-life-hub `protocols/DEV_DASHBOARD.md`（所有者 2026-12-04 确认）。这里只写接手本项目的 AI 需要知道的部分。\n\n- **更新节奏**：每天 05:00（东京）自动刷新；一周 = 周一到周日（东京时间）。每周一 05:00 把上一周冻结归档，之后不再改写，并生成一份 Markdown 周报（在 ob-life-hub `06-Digest/dev/`，手机 Obsidian 可读）。\n- **精力分** = 3 × 活跃天 + 2 × 合并 PR + 0.5 × 有效提交。自动提交不计分：机器人作者、带 `[skip ci]`、以 `chore(dist)` / `vault backup` / `diary:` / `digest:` / `distill:` / `Merge ` 开头的提交。改动行数只展示不计分。\n- **健康灯**：14 天无活动为红；本周有合并且没有等了 3 天以上的待合并 PR 为绿；其余为黄；事件驱动项目闲置时为灰（待命）。\n- **对本项目的要求**：\n  1. **PR 标题就是周报**：看板用 PR 标题生成「每周一句话」和逐条 PR 列表。标题写成一句看得懂的成果（做了什么、给谁用），不要写 `update` / `fix` / `wip`。\n  2. 做完就合并，别让 PR 挂超过 3 天，否则灯会变黄。\n  3. 本仓库自动生成的提交请沿用上面的前缀或 `[skip ci]`，以免把机器的工作算成人的精力。\n  4. 项目「阶段」（启动 / 规划 / 执行 / 监控 / 收尾）只在 ob-life-hub `registry/dev-dashboard.toml` 由所有者填写，不在本仓库里维护。本项目的名称、定位、阶段等见本文件顶部「本项目档案」。\n- **更新规则**：本项目何时、怎么、在哪里更新（定时 Action、Cloudflare、手动）写在「本项目档案」的「更新规则」一行。标着「推断」或「待确认」的，请在看到真实工作流 / Cloudflare 配置后到 ob-life-hub 提 PR 改 `registry/dev-dashboard.toml` 的 `update_*` 字段；不要凭想象填写，也不要只改本仓库。改了本仓库的 cron 或部署方式，同样要同步。\n- **数据从哪来**：中枢用 GitHub API 只读拉取本仓库的 PR 与提交，不在本仓库写入任何文件。提交统计在中枢配好读取权限后才开始计入，在那之前只按 PR 计算。"
     },
     {
       "title": "晚间探店方案准则",
@@ -107,6 +107,10 @@
     "phase": "监控",
     "cadence": "event",
     "started": "2026-11-22",
-    "language": "HTML"
+    "language": "HTML",
+    "update_when": "待确认",
+    "update_how": "待确认（旁证：出行类事件驱动项目，无日常自动更新迹象）",
+    "update_where": "待确认：请在该仓库查看 `.github/workflows/`",
+    "update_status": "待确认"
   }
 }
