@@ -29,7 +29,7 @@ h2{margin:4px 0 10px;font-size:20px}
 .card.idea{opacity:.82;border-style:dashed}
 .ph{position:relative;aspect-ratio:16/9;background:linear-gradient(135deg,#0ea5e9,#14b8a6 55%,#84cc16);display:flex;align-items:center;justify-content:center;font-size:44px;overflow:hidden}
 .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.ph .cr{position:absolute;right:0;bottom:0;max-width:100%;background:rgba(0,0,0,.55);color:#fff;font-size:10px;line-height:1.3;padding:2px 6px;border-top-left-radius:6px}
+.ph .cr{z-index:2;position:absolute;right:0;bottom:0;max-width:100%;background:rgba(0,0,0,.55);color:#fff;font-size:10px;line-height:1.3;padding:2px 6px;border-top-left-radius:6px}
 .ph .cr a{text-decoration:underline}
 .body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:5px;flex:1}
 .meta{font-size:12.5px;color:var(--soft);display:flex;gap:8px;flex-wrap:wrap}
@@ -86,7 +86,7 @@ footer{text-align:center;font-size:12px;color:var(--soft);padding:22px 16px}
     <p class="note" style="margin:0 0 12px">只放灵感，不排行程。全部从滝不動出发单程约 90 分钟内、走路轻松（适合孕期慢走），驾车时间是概算，出发前用 Google Maps 确认；花期、活动日期每年会变，以官方为准。</p>
     <div class="chips" id="monthChips" role="group" aria-label="按月份筛选"></div>
     <div class="hope" id="hopeGrid"></div>
-    <p class="note">照片：来自 Wikimedia Commons，注明作者与授权；尚未取回的位置暂用色块占位。</p>
+    <p class="note">照片：来自 Wikimedia Commons，图上标注作者与授权，点开可看原页面；个别照片是同一地点或同类景色的示意，不一定是当季；没有合适照片的暂用色块。</p>
   </section>
 </main>
 <footer>数据在 <code>hub/data.js</code> ・ 新增行程请更新它（见 trip-page-builder Skill）</footer>
@@ -133,7 +133,7 @@ $('prevY').onclick=()=>{cy--;renderCal()};$('nextY').onclick=()=>{cy++;renderCal
 /* 期待 */
 let mf=0;
 function spotCard(s,i){const p=(window.HUB_PHOTOS||{})[s.id],cur=i===curSlot();
- const img=p?'<img src="'+esc(p.file)+'" alt="'+esc(s.place)+'" loading="lazy" onerror="this.remove()"><span class="cr">'+esc(p.credit||'')+(p.license?' ・ '+esc(p.license):'')+'</span>':'';
+ const img=p?'<img src="'+esc(p.file)+'" alt="'+esc(s.place)+'" loading="lazy" onerror="this.remove()"><a class="cr" href="'+esc(p.url||'#')+'" target="_blank" rel="noopener">'+esc(p.credit||'')+(p.license?' ・ '+esc(p.license):'')+' ・ Wikimedia Commons</a>':'';
  return '<article class="card"><div class="ph"><span class="slot">'+s.m+'月'+s.h+(cur?' ・ 现在':'')+'</span>'+s.emoji+img+'</div><div class="body"><div class="meta"><span class="tag">'+esc(s.theme)+'</span><span>约'+s.drive+'分钟</span><span>'+(s.walk===1?'走路很轻松':'步行适中')+'</span></div><h3>'+esc(s.place)+'</h3><p class="hook">'+esc(s.hook)+'</p><p>最佳时期：'+esc(s.best)+'</p></div></article>'}
 function renderHope(){$('monthChips').innerHTML=['全年',...Array.from({length:12},(_,i)=>(i+1)+'月')].map((l,i)=>'<button class="chip" aria-pressed="'+(i===mf)+'" data-m="'+i+'">'+l+'</button>').join('');
  $('hopeGrid').innerHTML=D.spots.map((s,i)=>[s,i]).filter(([s])=>!mf||s.m===mf).map(([s,i])=>spotCard(s,i)).join('')}

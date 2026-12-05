@@ -41,10 +41,10 @@
 - Added root `index.html` + `hub/data.js` + `hub/photos.js`: card wall (all 12 trips, newest first, year filter), 12-month calendar (click a coloured day to open the trip), 24 half-month "期待" ideas (each ≤~90 min drive, easy walking). Standard nav + palette B. Skill §4 and CI (`validate-trip-project.sh`) require every trip to be registered in `hub/data.js`.
 - Owner approved (2026-12-05): hub is the site root `index.html` (data in `hub/`). Izu Day 1 moved to `trips/2026-11-23-izu-day1/` (index, img, og-cover, posters; og meta URLs updated). Old root URL now shows the hub, so old WeChat shares of the root point to the hub; Izu Day 1 is one tap away. The Izu Day 1 page is added to `scripts/nav-legacy-pages.txt` (previously unchecked at root); upgrade it to standard nav when touched.
 - Verification: validate script passed; Playwright (Chromium, file://) 390 and 720 px: scrollWidth == width, no console errors, 13 trip cards, 24 idea cards, calendar day click opens the trip link. No physical iPhone QA, no Pages check.
-- Gaps: "期待" real photos not fetched (cloud sandbox blocks wikimedia.org) → run `python3 scripts/fetch-spot-photos.py` where reachable and commit `hub/img/spots/` + `hub/photos.js`; drive minutes are estimates; no map yet; Kawagoe/Inage have no cover photo.
+- 期待 photos: 22 of 24 spots use Wikimedia Commons CC/PD photos (licence checked via the Commons API from the owner's browser on 2026-12-05), hot-linked through `Special:FilePath` with credit links in `hub/photos.js`; 07b and 10b have no photo yet; some are same-place/same-kind stand-ins (e.g. 02b is a Shinjuku Gyoen cherry photo, 07a a Chiba lotus photo). Optional: `scripts/fetch-spot-photos.py` downloads them locally. Gaps: drive minutes are estimates; no map yet; Kawagoe/Inage have no cover photo.
 
 ## Next steps
-- [ ] Run `scripts/fetch-spot-photos.py`, review photos/credits, commit them.
+- [ ] Find photos for 期待 07b / 10b; optionally localize photos with `scripts/fetch-spot-photos.py`.
 - [ ] 待升级: standard navigation (PERSONAL_CONTEXT ui, 2026-11-29 / 2026-12-04) on every page in `scripts/nav-legacy-pages.txt`; upgrade each when it is next touched and delete its line.
 - [ ] Physical foldable-iPhone check of the Kawagoe nav (drag, half-hide, opacity) after Pages deploy.
 - [x] LifeOS AI Handoff Protocol merged (PR #5).
