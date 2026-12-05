@@ -70,6 +70,7 @@ This is an index, not a copy: the detail lives in the sources named in each line
 - Use a task-specific branch and submit a PR to `main`.
 - Do not push directly to `main`, merge a PR, or deploy unless the owner explicitly authorizes that specific action.
 - Distinguish local tests, GitHub Actions CI, browser QA, physical iPhone QA, and GitHub Pages deployment. Never claim one proves another.
+- **Always include the preview / live URL in delivery replies (owner rule, 2026-12-05):** whenever pushing a branch, opening a PR, or delivering a trip page result, include the page's GitHub Pages URL (`https://kenandxx.github.io/trip-planning/trips/YYYY-MM-<slug>/`) and clearly state whether it is live yet (e.g., available after the PR is merged to `main` and GitHub Pages finishes deploying).
 
 ## 7. End-of-task handoff
 - Update [`HANDOFF.md`](HANDOFF.md) with current state, completed changes, exact verification evidence, unresolved risks, and actionable next steps.
