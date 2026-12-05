@@ -49,6 +49,13 @@ if stale:
 if missing:
     raise SystemExit("Standard navigation check failed (bottom status bar + left floating ball required):\n  " + "\n  ".join(missing))
 print(f"Standard navigation present on {len(trip_dirs) - len(legacy)} non-legacy trip page(s); {len(legacy)} legacy page(s) pending upgrade.")
+
+# Hub registration gate: every trip directory must be listed in hub/data.js (skills/trip-page-builder/SKILL.md §4).
+hub = Path("hub/data.js").read_text(encoding="utf-8")
+unreg = [t.name for t in trip_dirs if ("slug:'" + t.name + "'") not in hub]
+if unreg:
+    raise SystemExit("hub/data.js is missing trip(s): " + ", ".join(unreg) + " (add an entry; see trip-page-builder Skill section 4)")
+print("Hub lists all trip pages.")
 PY
 if compgen -G "copilot/*.js" > /dev/null; then
   for file in copilot/*.js; do node --check "$file"; done

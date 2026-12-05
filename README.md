@@ -110,3 +110,6 @@ https://raw.githubusercontent.com/kenandxx/trip-planning/main/skills/japan-self-
 1. 复制模板目录：`cp -r trips/template trips/YYYY-MM-你的行程名`（或直接启用现有的 3 个占位目录）。
 2. 编辑里面的 `brief.md`，填好日期、接人酒店、目的地与人数偏好。
 3. 交给 AI 生成完整 `index.html`、`img/`、`og-cover.png`、版本化 `poster_*.png`，并更新 `trips/index.html` 后推送到 `main`，GitHub Pages 即刻上线。
+
+## 旅行总表（Hub）
+`hub/index.html`：全部行程卡片墙（新→旧、按年筛选）、全年日历、每半个月一个「期待」主题。数据只在 `hub/data.js`；新行程必须登记（CI 检查）。期待照片用 `python3 scripts/fetch-spot-photos.py` 从 Wikimedia Commons 取（需能访问 wikimedia.org）。

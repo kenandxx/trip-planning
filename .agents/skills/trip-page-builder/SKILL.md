@@ -58,3 +58,10 @@ Build a cohesive, mobile-first (390px+), dark-mode-ready web app (`index.html`) 
    - Zero JS console/page errors and zero horizontal overflow (`scrollWidth <= innerWidth`), including when Co-Pilot replan cards, folds, and urgent modals are open!
    - Test Pre-Flight Gate, 1-tap delay replay scenario (verifying 3 Re-Plan options & `L.O.` guard render and sync with Gantt simulator), `.ics` calendar builder, and AI emergency prompt preview.
    - Finish on a task-specific branch and open a PR to `main`; do not push directly to `main` or merge without explicit owner approval. Verify GitHub Actions CI, browser QA, physical iPhone QA, and GitHub Pages deployment as separate evidence.
+
+## 4. Travel hub registration (mandatory for every new trip)
+The travel overview lives at `hub/index.html` (card wall, year calendar, half-month "期待" ideas) and reads one data file, `hub/data.js`.
+- When you add a trip page, add one entry to `HUB_DATA.trips`: `dir` (path relative to `hub/`, e.g. `../trips/<slug>/`), `slug` (the folder name), `date` (`YYYY-MM-DD`; add `end` for multi-day), `title`, `place`, `cover` (a real photo from the trip's `img/`, or `''`), `emoji`, one-to-two-sentence `summary` in zh-CN, and `status` (`done` | `planned` | `idea`).
+- `bash scripts/validate-trip-project.sh` fails if a `trips/` folder has no `slug` entry in `hub/data.js`.
+- "期待" photos must be properly licensed (Wikimedia Commons via `python3 scripts/fetch-spot-photos.py`, which records credit and license in `hub/photos.js`); never hotlink or copy unlicensed images. Every spot must be within about 90 min one-way by car from 滝不動駅 and easy to walk.
+- The hub reuses the standard navigation (§1) and palette B (§1c).

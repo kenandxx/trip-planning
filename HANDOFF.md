@@ -37,7 +37,14 @@
 - Verification: `bash scripts/validate-trip-project.sh` passed locally (negative test: removing a legacy entry fails CI as expected). Playwright (Chromium, file://) at 390×844 and 720×860: scrollWidth == innerWidth, no console errors, menu opens from ball and 「更多」 (one at a time), Esc/outside tap close, drag snaps to the right edge and persists, idle ball half-hides. No physical foldable-iPhone QA and no GitHub Pages check yet.
 - Palette (owner, 2026-12-05): Kawagoe page switched to "B 晴空青绿" (travel pages only; recorded in `skills/trip-page-builder/SKILL.md` §1c); nav open-state ball now uses `--tn-brand1/2`.
 
+## 2026-12-05 — Travel hub (`hub/`)
+- Added `hub/index.html` + `hub/data.js` + `hub/photos.js`: card wall (all 12 trips, newest first, year filter), 12-month calendar (click a coloured day to open the trip), 24 half-month "期待" ideas (each ≤~90 min drive, easy walking). Standard nav + palette B. Skill §4 and CI (`validate-trip-project.sh`) require every trip to be registered in `hub/data.js`.
+- Root `index.html` NOT changed (AGENTS §5); the hub is at `/hub/` and linked from `trips/index.html`. Making the hub the site root needs owner approval (move Izu Day 1 and redirect).
+- Verification: validate script passed; Playwright (Chromium, file://) 390 and 720 px: scrollWidth == width, no console errors, 13 trip cards, 24 idea cards, calendar day click opens the trip link. No physical iPhone QA, no Pages check.
+- Gaps: "期待" real photos not fetched (cloud sandbox blocks wikimedia.org) → run `python3 scripts/fetch-spot-photos.py` where reachable and commit `hub/img/spots/` + `hub/photos.js`; drive minutes are estimates; no map yet; Kawagoe/Inage have no cover photo.
+
 ## Next steps
+- [ ] Run `scripts/fetch-spot-photos.py`, review photos/credits, commit them.
 - [ ] 待升级: standard navigation (PERSONAL_CONTEXT ui, 2026-11-29 / 2026-12-04) on every page in `scripts/nav-legacy-pages.txt`; upgrade each when it is next touched and delete its line.
 - [ ] Physical foldable-iPhone check of the Kawagoe nav (drag, half-hide, opacity) after Pages deploy.
 - [x] LifeOS AI Handoff Protocol merged (PR #5).
