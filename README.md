@@ -7,6 +7,7 @@
   - 仓库浏览：[skills/japan-self-drive-trip-planner/SKILL.md](skills/japan-self-drive-trip-planner/SKILL.md)
   - 直链 Raw（可直接喂给 ChatGPT / Claude / Gemini）：
     `https://raw.githubusercontent.com/kenandxx/trip-planning/main/skills/japan-self-drive-trip-planner/SKILL.md`
+  - 网页搭建规范（标准导航必选）：[skills/trip-page-builder/SKILL.md](skills/trip-page-builder/SKILL.md) ・ Raw：`https://raw.githubusercontent.com/kenandxx/trip-planning/main/skills/trip-page-builder/SKILL.md`
 
 ---
 

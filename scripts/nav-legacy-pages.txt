@@ -1,0 +1,14 @@
+# Trip pages built before the standard navigation rule was enforced (2026-12-05).
+# CI skips the navigation check only for directories listed here.
+# When you touch one of these pages, upgrade it (see skills/trip-page-builder/SKILL.md §1)
+# and delete its line. Never add a new page to this list.
+2026-11-24-izu-day2
+2026-11-24-nishi-izu
+2026-11-25-izu-return
+2026-11-26-ikebukuro-night
+2026-11-28-ikebukuro-night
+2026-11-28-kameyama-autumn
+2026-11-29-kameyama-autumn
+2027-01-snow-trip
+2027-03-fuji-lakes
+2027-05-karuizawa-kusatsu

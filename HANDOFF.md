@@ -8,7 +8,8 @@
 - Shared runtime: `copilot/trip-copilot.js`, `copilot/trip-copilot.css`, and root `sw.js`.
 - Public context: `.context/PERSONAL_CONTEXT.md` contains approved PUBLIC-SAFE domain guidance only.
 - Default branch: `main`; changes should be developed on task-specific branches and proposed through PRs.
-- Canonical trip-planner Skill: `skills/japan-self-drive-trip-planner/SKILL.md`; the `.agents/skills/` copy is a generated mirror maintained by `scripts/sync-skills.sh`.
+- Canonical Skills: `skills/japan-self-drive-trip-planner/SKILL.md` (plan content) and `skills/trip-page-builder/SKILL.md` (page build + mandatory standard navigation, added 2026-12-05); `.agents/skills/` is a generated mirror maintained by `scripts/sync-skills.sh` (now mirrors every skill).
+- Shared standard navigation module: `copilot/trip-nav.{js,css}` (bottom status bar + left draggable, edge-snapping, half-hiding, opacity-adjustable floating ball), configured per page with `window.TRIP_NAV`.
 
 ## Completed baseline
 - LifeOS v2.0 documentation alignment merged through PR #4 in `kenandxx/ob-life-hub`.
@@ -29,7 +30,15 @@
 - Existing path-specific QA workflows remain specialized; the new generic PR CI is a baseline validator, not a replacement for trip-specific browser/device QA.
 - Preserve the privacy boundary: never write private LifeOS notes or personal identifiers into this public repository.
 
+## 2026-12-05 — Standard navigation enforced
+- Cause of the miss on the 12/05 Kawagoe page: the nav rule was in AGENTS.md §5 but the Skill (declared owner of UI) only required the Co-Pilot dock, §5 allowed "preserve existing UI", and no checklist/CI gate existed.
+- Fix: Skill split (content vs page builder), PERSONAL_CONTEXT ui declared the single source of UI preferences with priority newer-global > Skill > page, §3 UI gate, CI navigation check with a shrinking legacy list, template prompts point to the page-builder Skill.
+- Kawagoe page: top chip nav replaced by the shared standard navigation; 390px horizontal overflow (Co-Pilot grid at 406–422px) fixed in `copilot/trip-copilot.css`.
+- Verification: `bash scripts/validate-trip-project.sh` passed locally (negative test: removing a legacy entry fails CI as expected). Playwright (Chromium, file://) at 390×844 and 720×860: scrollWidth == innerWidth, no console errors, menu opens from ball and 「更多」 (one at a time), Esc/outside tap close, drag snaps to the right edge and persists, idle ball half-hides. No physical foldable-iPhone QA and no GitHub Pages check yet.
+
 ## Next steps
+- [ ] 待升级: standard navigation (PERSONAL_CONTEXT ui, 2026-11-29 / 2026-12-04) on every page in `scripts/nav-legacy-pages.txt`; upgrade each when it is next touched and delete its line.
+- [ ] Physical foldable-iPhone check of the Kawagoe nav (drag, half-hide, opacity) after Pages deploy.
 - [x] LifeOS AI Handoff Protocol merged (PR #5).
 - [x] Trip Planning pilot merged (PR #11).
 - [x] Add a canonical Skill source and generated mirror sync/check script.

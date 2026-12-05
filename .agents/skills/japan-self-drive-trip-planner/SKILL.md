@@ -72,7 +72,7 @@ Every navigation link MUST follow official Google Maps URLs v1 (`https://www.goo
 ---
 
 ## 4. Live Trip Co-Pilot, 4-Channel Strong Alerts & Auto-Replan Engine (v2.9 Core)
-Every trip page under `trips/YYYY-MM-<slug>/` MUST include `manifest.webmanifest`, link `../../copilot/trip-copilot.css?v=2.9` & `../../copilot/trip-copilot.js?v=2.9` (backed by root `sw.js`), mount `#copilot` as the top interactive section + sticky bottom dock, and configure `TripCopilot.init({...})` with:
+Every trip page under `trips/YYYY-MM-<slug>/` MUST include `manifest.webmanifest`, link `../../copilot/trip-copilot.css?v=2.9` & `../../copilot/trip-copilot.js?v=2.9` (backed by root `sw.js`), mount `#copilot` as the top interactive section + sticky bottom dock (page navigation: see `skills/trip-page-builder/SKILL.md` §1), and configure `TripCopilot.init({...})` with:
 1. **Self-Proving GPS Live Bar, Station-Name Deadline Back-Planner (`🧭 此刻护航` ｜ `⏰ 自由死线倒推`) & 1-Tap Check-in**:
    - **Always-Visible GPS Live Verification Bar**: Displays pulsing status (`🟢 GPS正常稼働中 · N秒前刷新 · 更新#次数 · 精度±米数 · 邻近站点距离` / `🟡 信号偏弱` / `⚪ 信号暂中断`), 1-tap **`🔄 立即测位`** active hardware ping test, and **`🗺️ 地图核对`** blue-dot verification link, plus a live GPS pill in the sticky bottom dock. Stale fixes (`≥ 30s` in tunnels/B1/subways) automatically pause from delay math while keeping `watchPosition` alive.
    - **Unified Smart Clock, Station-Name Search & Instant Reactive Sync**: Tab 1 (`🧭 此刻护航＆打卡`) unifies pre-trip/archive preview vs live clock vs replay simulation with interactive stop chips (`要去 → 📍在这 → ✔已去 → 不去`) and expandable exact-time check-in / delay bump buttons; Tab 2 (`⏰ 自由死线倒推`) supports **direct Japan station/place name input** (built-in 80+ station dictionary with Simplified Chinese / Japanese Kanji / Romaji instant autocomplete + nationwide Nominatim fallback + 1-tap station chips + Google Maps URL/coords), updating the result card, Walk/Transit/Car/Taxi ETA table, Tab 1 summary, and sticky dock instantaneously while clearing stale preset subtitles, plus `🔄 按当前位置＆现在时间重算提案` and 3 executable rescue proposals even when severely `Behind`.
@@ -94,29 +94,6 @@ Every trip page under `trips/YYYY-MM-<slug>/` MUST include `manifest.webmanifest
 
 ---
 
-## 5. Full Page Deliverables & Section Architecture
-Build a cohesive, mobile-first (390px+), dark-mode-ready web app (`index.html`) + PWA manifest + WeChat share kit:
-1. **Hero & Sticky Section Nav**: Trip date, weather/sunset/anchor badges, `#copilot` first tab + jump links.
-   - **`🌦️ 推荐理由` card (Global Rule §0)**: season / weather / day / driver fit / rejected alternatives, with sources.
-2. **Section 0 — 行中实时进度护航 ＆ 晚点自动重排副驾台 (`#copilot`)**: Powered by `TripCopilot.init(...)` + sticky bottom `.cp-dock`.
-3. **Section 1 — 沿途绝景 / 20分钟彩蛋 ＆ SA/PA 名物**: Real photos (with tap-to-zoom lightbox), priority tags (`核心` vs `可选弹性`), toll/cash tips, downhill advice.
-4. **Section 2 — 新手逐段一键导航 ＆ 老司机 Drive 要点**: Sequential relay cards, `1秒选线核对`, JCT lane mnemonics, zero-mountain backup, WeChat copy button.
-5. **Section 3 — 精选餐厅 3 选 1**: 3 cards × (3 real photos + 3 real reviews + exact `L.O.` badge + parking + driving/walking nav + `tel:` button).
-6. **Section 4 — 交互式行程时间轴模拟器 (`#sim`)**: Presets, departure/pickup slider, traffic/pace selector, optional-spot toggles (synced with `TripCopilot` `onApplyPlan`), KPI cards, horizontal Gantt bar with sunset/deadline lines, and leg-by-leg timetable.
-7. **Section 5 — 官方高速拥堵预测 ＆ 风险避坑矩阵**: Hourly congestion chart + High/Medium risk cards.
-8. **Section 6 — 行前协同清单**: Persisted in `localStorage` with a unique trip-scoped key.
-9. **WeChat Share Assets**:
-   - `og-cover.png` (1200×630) with cache-busting `?v=...`.
-   - Versioned high-DPI vertical summary poster PNG (440px logical width @ 2.5x, new filename on every edit e.g. `poster_v2.png`).
-
----
-
-## 6. Multi-Trip Monorepo & Verification Checklist
-1. **Monorepo Structure (`kenandxx/trip-planning`)**:
-   - Do **not** overwrite root `/` (hosts live 2026-11-23 Izu Day 1).
-   - Shared Co-Pilot runtime lives at `/copilot/trip-copilot.{css,js}`, `/copilot/icon-{192,512}.png`, and `/sw.js`.
-   - Create each new trip under `trips/YYYY-MM-<slug>/` (`brief.md`, `index.html`, `manifest.webmanifest`, `img/`, `og-cover.png`, `poster_*.png`) and update `trips/index.html` + `README.md`.
-2. **Playwright Mobile QA (390×844) Before Finishing**:
-   - Zero JS console/page errors and zero horizontal overflow (`scrollWidth <= innerWidth`), including when Co-Pilot replan cards, folds, and urgent modals are open!
-   - Test Pre-Flight Gate, 1-tap delay replay scenario (verifying 3 Re-Plan options & `L.O.` guard render and sync with Gantt simulator), `.ics` calendar builder, and AI emergency prompt preview.
-   - Finish on a task-specific branch and open a PR to `main`; do not push directly to `main` or merge without explicit owner approval. Verify GitHub Actions CI, browser QA, physical iPhone QA, and GitHub Pages deployment as separate evidence.
+## 5. Building the Trip Web Page → separate Skill
+This Skill owns **what to plan** (research, timing reasons, navigation safety, Co-Pilot configuration).
+**How to build the page** — section architecture, the mandatory standard navigation (bottom status bar + left draggable floating ball), mobile QA, monorepo layout — lives in [`skills/trip-page-builder/SKILL.md`](../trip-page-builder/SKILL.md). Open it before writing or changing any `trips/*/index.html`.
