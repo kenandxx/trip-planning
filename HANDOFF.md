@@ -52,3 +52,4 @@
 | 2026-11-28 | Claude | Created 11/28 池袋 night page (ミルキーパイ→Jewels, copilot GPS/Ahead-Behind/target times; Smart・チョコメロ excluded). Train times reuse 11/26 weekday values and are marked unverified for 土休日. Verified locally with headless Chromium at 400px (no console errors, no horizontal scroll); no physical iPhone QA or Pages check. | PR pending |
 | 2026-11-28 | Claude | Skill description now covers train-based and night-out plans; AGENTS.md §0 points every plan to the shared Skill directly (no vendor-specific skill folders) | PR pending |
 | 2026-11-28 | Claude | AGENTS.md: standing authorization to read ob-life-hub 01-Daily for planning, only via the firewall-filtered `scripts/read_daily_notes.py` | PR pending |
+| 2026-12-05 | Gemini | Created 12/05 Kawagoe 10:00 departure trip page (`trips/2026-12-05-kawagoe-autumn/`) with Live Co-Pilot v3.0, Pre-Flight 2-Lock Gate, 3 Saturday-open restaurants, and `1.20×` timeline | `gemini/2026-12-05-kawagoe-autumn` |
