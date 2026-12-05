@@ -42,7 +42,7 @@ body.has-tn .toast { bottom: calc(var(--tn-bottom) + 12px) !important; }
 }
 .tn-fab svg rect { fill: currentColor; }
 .tn-fab-ico { display: grid; place-items: center; transition: transform .25s; }
-.tn-fab.open { background: linear-gradient(135deg, #8f3a1b, #a85a22); opacity: 1; }
+.tn-fab.open { background: linear-gradient(135deg, var(--tn-brand1), var(--tn-brand2)); filter: brightness(.82); opacity: 1; }
 .tn-fab.open .tn-fab-ico { transform: rotate(90deg); }
 .tn-fab.tn-drag { transition: none; opacity: 1; }
 .tn-fab.tn-peek { opacity: calc(var(--tn-opa, 1) * .7); }

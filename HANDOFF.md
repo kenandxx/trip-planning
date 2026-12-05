@@ -35,6 +35,7 @@
 - Fix: Skill split (content vs page builder), PERSONAL_CONTEXT ui declared the single source of UI preferences with priority newer-global > Skill > page, §3 UI gate, CI navigation check with a shrinking legacy list, template prompts point to the page-builder Skill.
 - Kawagoe page: top chip nav replaced by the shared standard navigation; 390px horizontal overflow (Co-Pilot grid at 406–422px) fixed in `copilot/trip-copilot.css`.
 - Verification: `bash scripts/validate-trip-project.sh` passed locally (negative test: removing a legacy entry fails CI as expected). Playwright (Chromium, file://) at 390×844 and 720×860: scrollWidth == innerWidth, no console errors, menu opens from ball and 「更多」 (one at a time), Esc/outside tap close, drag snaps to the right edge and persists, idle ball half-hides. No physical foldable-iPhone QA and no GitHub Pages check yet.
+- Palette (owner, 2026-12-05): Kawagoe page switched to "B 晴空青绿" (travel pages only; recorded in `skills/trip-page-builder/SKILL.md` §1c); nav open-state ball now uses `--tn-brand1/2`.
 
 ## Next steps
 - [ ] 待升级: standard navigation (PERSONAL_CONTEXT ui, 2026-11-29 / 2026-12-04) on every page in `scripts/nav-legacy-pages.txt`; upgrade each when it is next touched and delete its line.

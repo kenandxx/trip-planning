@@ -25,6 +25,13 @@ Use the shared module — never hand-write nav markup per page:
 - [ ] Re-read PERSONAL_CONTEXT ui section and tick every rule against the page.
 - [ ] `bash scripts/validate-trip-project.sh` passes (it fails any non-legacy trip page without `copilot/trip-nav.js` + `window.TRIP_NAV`).
 
+## 1c. Travel page palette (owner choice 2026-12-05, travel pages only)
+New trip pages use palette "B 晴空青绿" by default. It does not apply to other projects.
+- Light `:root`: `--paper:#f0fbfb;--card:#fbffff;--card2:#dcf4f1;--line:#bfe6e2;--accent:#0891b2;--indigo:#0e7490;--ok:#0d9488;--soft:#47706e;--tn-brand1:#06b6d4;--tn-brand2:#22c55e` (keep `--ink`, `--warn`, `--err`).
+- Dark (`prefers-color-scheme:dark`): `--paper:#0d1717;--card:#132222;--card2:#1a2e2e;--line:#244040;--accent:#22d3ee;--indigo:#5eead4;--ok:#2dd4bf;--soft:#8fb5b2`.
+- `.hero` background: `linear-gradient(135deg,#0ea5e9,#14b8a6 55%,#84cc16)`; `<meta name="theme-color">` and manifest `theme_color`: `#0ea5e9`.
+- The nav ball's open state reads `--tn-brand1/--tn-brand2`, so every page must define them.
+
 ## 2. Full Page Deliverables & Section Architecture
 Build a cohesive, mobile-first (390px+), dark-mode-ready web app (`index.html`) + PWA manifest + WeChat share kit:
 1. **Hero**: Trip date, weather/sunset/anchor badges. Section jumps go through the standard navigation in §1 — **no top sticky chip nav**.
