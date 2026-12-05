@@ -6,7 +6,7 @@
   "scope": "./",
   "display": "standalone",
   "background_color": "#f5f0e7",
-  "theme_color": "#213843",
+  "theme_color": "#0ea5e9",
   "icons": [
     {
       "src": "../../copilot/icon-192.png",
