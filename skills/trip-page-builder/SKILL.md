@@ -51,10 +51,17 @@ Build a cohesive, mobile-first (390px+), dark-mode-ready web app (`index.html`) 
 
 ## 3. Multi-Trip Monorepo & Verification Checklist
 1. **Monorepo Structure (`kenandxx/trip-planning`)**:
-   - Do **not** overwrite root `/` (hosts live 2026-11-23 Izu Day 1).
+   - Root `/` is the travel hub (`index.html` + `hub/data.js`, see §4); never put a trip page there.
    - Shared Co-Pilot runtime lives at `/copilot/trip-copilot.{css,js}`, `/copilot/icon-{192,512}.png`, and `/sw.js`.
    - Create each new trip under `trips/YYYY-MM-<slug>/` (`brief.md`, `index.html`, `manifest.webmanifest`, `img/`, `og-cover.png`, `poster_*.png`) and update `trips/index.html` + `README.md`.
 2. **Playwright Mobile QA (390×844) Before Finishing**:
    - Zero JS console/page errors and zero horizontal overflow (`scrollWidth <= innerWidth`), including when Co-Pilot replan cards, folds, and urgent modals are open!
    - Test Pre-Flight Gate, 1-tap delay replay scenario (verifying 3 Re-Plan options & `L.O.` guard render and sync with Gantt simulator), `.ics` calendar builder, and AI emergency prompt preview.
    - Finish on a task-specific branch and open a PR to `main`; do not push directly to `main` or merge without explicit owner approval. Verify GitHub Actions CI, browser QA, physical iPhone QA, and GitHub Pages deployment as separate evidence.
+
+## 4. Travel hub registration (mandatory for every new trip)
+The travel overview is root `index.html` (card wall, year calendar, half-month "期待" ideas) and reads one data file, `hub/data.js`.
+- When you add a trip page, add one entry to `HUB_DATA.trips`: `dir` (path from the site root, e.g. `trips/<slug>/`), `slug` (the folder name), `date` (`YYYY-MM-DD`; add `end` for multi-day), `title`, `place`, `cover` (site-root-relative path of a real photo from the trip's `img/`, or `''`), `emoji`, one-to-two-sentence `summary` in zh-CN, and `status` (`done` | `planned` | `idea`).
+- `bash scripts/validate-trip-project.sh` fails if a `trips/` folder has no `slug` entry in `hub/data.js`.
+- "期待" photos must be properly licensed (Wikimedia Commons via `python3 scripts/fetch-spot-photos.py`, which records credit and license in `hub/photos.js`); never hotlink or copy unlicensed images. Every spot must be within about 90 min one-way by car from 滝不動駅 and easy to walk.
+- The hub reuses the standard navigation (§1) and palette B (§1c).

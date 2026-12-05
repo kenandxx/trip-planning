@@ -61,7 +61,7 @@ This is an index, not a copy: the detail lives in the sources named in each line
 
 ## 5. Project-specific requirements
 - Preserve the existing multi-trip architecture: each trip lives under `trips/YYYY-MM-<slug>/`; shared co-pilot logic remains in `/copilot/`.
-- Do not overwrite the root `index.html` without explicit owner approval.
+- The root `index.html` is the travel hub (owner decision, 2026-12-05; data in `hub/data.js`). Trip pages never live at the root. Do not replace the hub without explicit owner approval.
 - Existing pages keep their content, but **not** an outdated UI: when a page is touched and conflicts with a newer ui rule, upgrade it in the same change (see the priority rule in §1). Legacy pages awaiting the navigation upgrade are listed in `scripts/nav-legacy-pages.txt`; remove a line when you upgrade that page and never add new pages to it.
 - Follow the domain Skills for trip research, factual citations, navigation safety, timetable buffers, mobile UI, WeChat assets, and co-pilot behavior.
 - **Standard navigation layout** is mandatory on every trip page. The preference lives in PERSONAL_CONTEXT ui; the implementation (`copilot/trip-nav.js` + `copilot/trip-nav.css` + one `window.TRIP_NAV` config) lives in `skills/trip-page-builder/SKILL.md` §1. `scripts/validate-trip-project.sh` (CI) fails any non-legacy trip page without it.
