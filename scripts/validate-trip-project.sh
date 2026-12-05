@@ -28,6 +28,27 @@ for trip in trip_dirs:
     if manifest.exists():
         json.loads(manifest.read_text(encoding="utf-8"))
 print(f"Validated {len(trip_dirs)} trip page(s) and all present web manifests.")
+
+# Standard navigation gate (owner UI rule; see skills/trip-page-builder/SKILL.md §1).
+legacy = {
+    line.strip()
+    for line in Path("scripts/nav-legacy-pages.txt").read_text(encoding="utf-8").splitlines()
+    if line.strip() and not line.startswith("#")
+}
+missing = []
+for trip in trip_dirs:
+    if trip.name in legacy:
+        continue
+    text = (trip / "index.html").read_text(encoding="utf-8")
+    for needle in ("copilot/trip-nav.js", "copilot/trip-nav.css", "window.TRIP_NAV"):
+        if needle not in text:
+            missing.append(f"{trip}/index.html: missing {needle}")
+stale = sorted(legacy - {t.name for t in trip_dirs})
+if stale:
+    missing.append("scripts/nav-legacy-pages.txt lists unknown trip(s): " + ", ".join(stale))
+if missing:
+    raise SystemExit("Standard navigation check failed (bottom status bar + left floating ball required):\n  " + "\n  ".join(missing))
+print(f"Standard navigation present on {len(trip_dirs) - len(legacy)} non-legacy trip page(s); {len(legacy)} legacy page(s) pending upgrade.")
 PY
 if compgen -G "copilot/*.js" > /dev/null; then
   for file in copilot/*.js; do node --check "$file"; done

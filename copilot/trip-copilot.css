@@ -1778,3 +1778,9 @@ body.has-cp-dock .toast {
   margin-top: 0;
 }
 
+
+/* 390px overflow guard (2026-12-05): grid/flex children must be allowed to shrink */
+.cp-dlt-form, .cp-v3-stack { grid-template-columns: minmax(0, 1fr); }
+.cp-v3-stack > * { min-width: 0; }
+.cp-dlt-form > *, .cp-dlt-row > *, .cp-st-search-row > * { min-width: 0; }
+.cp-st-search-row input { min-width: 0; flex: 1 1 auto; }

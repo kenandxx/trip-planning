@@ -1,8 +1,10 @@
-const CACHE_NAME = 'trip-copilot-v3.0';
+const CACHE_NAME = 'trip-copilot-v3.1';
 const CORE_ASSETS = [
   './',
   './copilot/trip-copilot.css',
   './copilot/trip-copilot.js',
+  './copilot/trip-nav.css',
+  './copilot/trip-nav.js',
   './copilot/icon-192.png',
   './copilot/icon-512.png'
 ];

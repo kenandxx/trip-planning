@@ -4,7 +4,7 @@ This is the single project-level rule entry point for every AI and human contrib
 
 ## 0. Applies to every task — including chat-only plans
 - Any request for a plan or recommendation (trip, day out, night out in 池袋, restaurant, route, timetable) MUST complete the reading order in §1 and pass the checklist in §3 before the answer is sent, even when no repository file will change.
-- Every plan, including train-based and night-out plans, is built to the shared Skill in §1 item 5 (`skills/japan-self-drive-trip-planner/SKILL.md`): a `trips/YYYY-MM-DD-<slug>/` page with the Live Co-Pilot (GPS check-in, ahead/behind, target arrival times, rescue plans). Open that file directly; do not rely on a vendor-specific skill folder to discover it. Skills are kept only in the shared `skills/` source and its `.agents/skills/` mirror.
+- Every plan, including train-based and night-out plans, is built to the shared Skills in §1 item 5 (`skills/japan-self-drive-trip-planner/SKILL.md` for the content, `skills/trip-page-builder/SKILL.md` for the page and its mandatory standard navigation): a `trips/YYYY-MM-DD-<slug>/` page with the Live Co-Pilot (GPS check-in, ahead/behind, target arrival times, rescue plans). Open that file directly; do not rely on a vendor-specific skill folder to discover it. Skills are kept only in the shared `skills/` source and its `.agents/skills/` mirror.
 - Lesson (2026-11-28): a 池袋 night plan was produced without reading this file or `.context/PERSONAL_CONTEXT.md`, so it missed the timing reasons, rejected alternatives, sources, buffers, and alarms the owner requires. Do not repeat this.
 
 ## 1. Required reading order
@@ -15,17 +15,23 @@ This is the single project-level rule entry point for every AI and human contrib
    - Connecting only `trip-planning` gives you this slice and nothing else from ob-life-hub. Do not read `dist/MASTER_CONTEXT.md`, `00-Inbox/` or `99-Private/` without the owner's explicit authorization for the current task (see §2).
    - **Standing authorization for `01-Daily/` (owner, 2026-11-28):** for any planning task, if `kenandxx/ob-life-hub` is readable, read the recent daily notes **only through** `python3 scripts/read_daily_notes.py --days 14` run in the ob-life-hub clone (never open the files directly). The script applies the LifeOS privacy firewall, so `#secret` / `#private` / `#nosync` lines and sections and `#secret-file`, `secret: true`, `private: true`, `export: none` notes are already removed. Use only the travel and night-out related parts (dates, plans, places, constraints, reflections), apply them transiently in this session, and never copy note text into this public repository, its PRs, logs, or generated assets.
 4. [`notes/driver-memory.md`](notes/driver-memory.md) and relevant cards under [`notes/places/`](notes/places/).
-5. The canonical domain Skill: [`skills/japan-self-drive-trip-planner/SKILL.md`](skills/japan-self-drive-trip-planner/SKILL.md). This is the only source to edit. The `.agents/skills/` copy is a generated mirror.
+5. The canonical domain Skills (edit only under `skills/`; `.agents/skills/` is a generated mirror):
+   - [`skills/japan-self-drive-trip-planner/SKILL.md`](skills/japan-self-drive-trip-planner/SKILL.md) — **what** to plan (research, timing, navigation safety, Co-Pilot config).
+   - [`skills/trip-page-builder/SKILL.md`](skills/trip-page-builder/SKILL.md) — **how** to build the page (mandatory standard navigation, section architecture, 390px QA). Read it before touching any `trips/*/index.html`.
 6. The central [LifeOS AI Handoff Protocol](https://github.com/kenandxx/ob-life-hub/blob/main/protocols/AI_HANDOFF_PROTOCOL.md) for the execution lifecycle. It lives in a private repository; if you cannot open it, §5–§7 of this file are the minimum you must follow.
 
 ### Which file owns which rule
 | Topic | Authoritative source | Notes |
 |---|---|---|
 | Personal habits, decision style, language, home base, deadlines | `.context/PERSONAL_CONTEXT.md` (edited only in ob-life-hub; never hand-edit here) | Auto-generated; changes are overwritten by the sync. |
-| Planning output format, navigation safety, Co-Pilot, `.ics`, UI | Domain Skill | Edit `skills/…`, then run `bash scripts/sync-skills.sh`. |
+| UI **preferences** (what the owner wants: navigation layout, floating ball, mobile quality) | `.context/PERSONAL_CONTEXT.md` ui section (source: LifeOS `03-Domains/ui-and-product-taste.md`) | Global by default for every project. Never restate it in this repo; point to it. |
+| Planning content, navigation safety, Co-Pilot, `.ics` | `skills/japan-self-drive-trip-planner/SKILL.md` | Edit `skills/…`, then run `bash scripts/sync-skills.sh`. |
+| UI **implementation** (how: `copilot/trip-nav.{js,css}`, page sections, QA) | `skills/trip-page-builder/SKILL.md` | Same. |
 | Place-specific lessons, toll booths, revisit lists | `notes/driver-memory.md`, `notes/places/` | If it conflicts with PERSONAL_CONTEXT on a personal habit, PERSONAL_CONTEXT wins. |
 | Owner exclusions for this project | §4 of this file | |
 | Current state and next steps | `HANDOFF.md` | Status log, not a rulebook. |
+
+**Conflict priority (2026-12-05):** newer rule in PERSONAL_CONTEXT > project Skill > existing page. If PERSONAL_CONTEXT has a ui rule the Skills or `HANDOFF.md` do not cover yet, add a 「待升级」 line to `HANDOFF.md` §Next steps and apply it whenever the affected page is touched.
 
 ## 2. Context and privacy boundary
 - This is a **public** repository. Use the approved PUBLIC-SAFE `.context/PERSONAL_CONTEXT.md` by default.
@@ -47,6 +53,7 @@ This is an index, not a copy: the detail lives in the sources named in each line
 - [ ] Drives: Pre-Flight 2-Lock Gate (tolls/highways not avoided, ETC + coins) and SA/PA search wording. → PERSONAL_CONTEXT, Skill, driver-memory
 - [ ] Recent `01-Daily/` notes checked through the filtered reader when ob-life-hub is readable (§1.3).
 - [ ] §4 owner exclusions applied.
+- [ ] **UI gate** (any page change): every rule in PERSONAL_CONTEXT ui section ticked, incl. standard navigation (bottom status bar + left draggable / edge-snapping / half-hiding / opacity-adjustable floating ball, no top chip nav), 390px and unfolded-width checks. → trip-page-builder Skill §1–§1b; CI enforces the navigation part.
 
 ## 4. Owner exclusions
 - **池袋 night plans: never recommend 「Smart（スマート）」 or 「チョコメロ」** — not as a main pick, a swap, a fallback, or a rejected-alternative entry. (Owner instruction, 2026-11-28.)
@@ -55,14 +62,9 @@ This is an index, not a copy: the detail lives in the sources named in each line
 ## 5. Project-specific requirements
 - Preserve the existing multi-trip architecture: each trip lives under `trips/YYYY-MM-<slug>/`; shared co-pilot logic remains in `/copilot/`.
 - Do not overwrite the root `index.html` without explicit owner approval.
-- Preserve the existing UI unless the owner requests a redesign.
-- Follow the domain Skill for trip research, factual citations, navigation safety, timetable buffers, mobile UI, WeChat assets, and co-pilot behavior.
-- **Standard navigation layout (owner's baseline for all HTML UI; source: LifeOS `03-Domains/ui-and-product-taste.md`)** — applies to new pages and to any redesign the owner requests (existing UI is still preserved unless a redesign is requested):
-  - A fixed **bottom status bar (dock)** with the 4–5 most-used entries, each showing live status (progress ring, score, badge, done highlight); the rightmost can be "More".
-  - A **round floating button at the bottom-left (left-thumb, one-handed)**, sitting just above the bar; tapping it pops up a menu of **all pages** (with live status). Close with ✕, outside tap, or Esc. Only one of the two menus is open at a time.
-  - Use **both together**, never just one. Hide both on timer/focus screens to prevent mis-taps.
-  - Generate the nav from one config, not hand-written per page; buttons ≥ 44px; respect `safe-area-inset-bottom`; no horizontal scroll at 390px width.
-  - Reference implementation: `kenandxx/Genki-Fitness-Plan` → `assets/app.js` `buildNav()` and `assets/style.css`.
+- Existing pages keep their content, but **not** an outdated UI: when a page is touched and conflicts with a newer ui rule, upgrade it in the same change (see the priority rule in §1). Legacy pages awaiting the navigation upgrade are listed in `scripts/nav-legacy-pages.txt`; remove a line when you upgrade that page and never add new pages to it.
+- Follow the domain Skills for trip research, factual citations, navigation safety, timetable buffers, mobile UI, WeChat assets, and co-pilot behavior.
+- **Standard navigation layout** is mandatory on every trip page. The preference lives in PERSONAL_CONTEXT ui; the implementation (`copilot/trip-nav.js` + `copilot/trip-nav.css` + one `window.TRIP_NAV` config) lives in `skills/trip-page-builder/SKILL.md` §1. `scripts/validate-trip-project.sh` (CI) fails any non-legacy trip page without it.
 - Follow the existing tool-agnostic project conventions. Do not introduce a vendor-specific dependency as a required runtime component.
 
 ## 6. Git and release workflow
