@@ -63,3 +63,4 @@
 | 2026-11-28 | Claude | Skill description now covers train-based and night-out plans; AGENTS.md §0 points every plan to the shared Skill directly (no vendor-specific skill folders) | PR pending |
 | 2026-11-28 | Claude | AGENTS.md: standing authorization to read ob-life-hub 01-Daily for planning, only via the firewall-filtered `scripts/read_daily_notes.py` | PR pending |
 | 2026-12-05 | Gemini | Created 12/05 Kawagoe 10:00 departure trip page (`trips/2026-12-05-kawagoe-autumn/`) with Live Co-Pilot v3.0, Pre-Flight 2-Lock Gate, 3 Saturday-open restaurants, and `1.20×` timeline | `gemini/2026-12-05-kawagoe-autumn` |
+| 2026-12-05 | Claude | Added trips/2026-12-05-inage-seaside (稲毛海浜公園 海边轻松半日; standard nav, palette B, Co-Pilot, .ics double alarms). validate passed; Playwright 390/760px scrollWidth==viewport, no console errors. Root index/trips index not updated; not pushed. | local commit |
