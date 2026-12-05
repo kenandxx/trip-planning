@@ -1,0 +1,24 @@
+{
+  "name": "12/05 稲毛海浜公園 海边轻松半日",
+  "short_name": "12/05稲毛海边",
+  "description": "稲毛海浜公園 午饭看海半日自驾（1.20×缓冲＋Live Co-Pilot）",
+  "start_url": "./?copilot=1",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f0fbfb",
+  "theme_color": "#0ea5e9",
+  "icons": [
+    {
+      "src": "../../copilot/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "../../copilot/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
