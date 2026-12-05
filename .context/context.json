@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
   "hub_source": "kenandxx/ob-life-hub",
-  "content_hash": "e423ebaf2c387346",
+  "content_hash": "889c9b700651d2d5",
   "mode": "public-safe-shielded",
   "project": "trip-planning",
   "repo": "kenandxx/trip-planning",
@@ -108,9 +108,9 @@
     "cadence": "event",
     "started": "2026-11-22",
     "language": "HTML",
-    "update_when": "待确认",
-    "update_how": "待确认（旁证：出行类事件驱动项目，无日常自动更新迹象）",
-    "update_where": "待确认：请在该仓库查看 `.github/workflows/`",
-    "update_status": "待确认"
+    "update_when": "无定时（事件驱动：出行前后手动更新）；push 到 main 触发 CI；改动 `trips/2026-11-24-nishi-izu/**` 时自动重生成 Day 2 素材",
+    "update_how": "随 PR 合并（推 main 即由 GitHub Pages 上线）＋ GitHub Action（`trip-planning-ci.yml` 检查、`day2-assets-qa.yml` 生成素材）；没有 cron",
+    "update_where": "`.github/workflows/trip-planning-ci.yml`、`day2-assets-qa.yml`；网站为 GitHub Pages（见该仓库 README 在线网址表）",
+    "update_status": "已核实"
   }
 }
